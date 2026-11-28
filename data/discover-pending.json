@@ -482,5 +482,17 @@
   {
     "repo": "moistman42069/SilentHill3-Quest-VR",
     "reason": "Triage accepted it, but: Console \"pc\" is a Windows original; daily triage does not add it (Silent Hill 3)"
+  },
+  {
+    "repo": "yassinsolim/mw2-recomp",
+    "reason": "Triage accepted it, but: Tier \"playable\" for Call of Duty: Modern Warfare 2 cites a quote that is not in the README: \"Campaign ✅ Special Ops ✅ Multiplayer: System Link ✅ Multiplayer: Find Match, through the project's server (not Xbox LIVE\""
+  },
+  {
+    "repo": "sumadeumas/pso-plus-recomp",
+    "reason": "Triage accepted it, but: Draft entry is invalid: platforms may only contain linux, steamdeck, windows, macos, android, ios, arm, switch"
+  },
+  {
+    "repo": "OmegaElMegadivo/KAMO",
+    "reason": "Triage accepted it, but: Console \"gba\" is not in the catalog yet (Kirby & The Amazing Mirror)"
   }
 ]

@@ -2560,5 +2560,113 @@
     "title": "EA SPORTS UFC 3",
     "console": "ps4",
     "titleIds": []
+  },
+  {
+    "id": "super-mario-galaxy",
+    "title": "Super Mario Galaxy",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "super-mario-galaxy-2",
+    "title": "Super Mario Galaxy 2",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "super-mario-all-stars-25th-anniversary-edition",
+    "title": "Super Mario All-Stars (25th Anniversary Edition)",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "super-paper-mario",
+    "title": "Super Paper Mario",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "super-smash-bros-brawl",
+    "title": "Super Smash Bros. Brawl",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "mario-party-8",
+    "title": "Mario Party 8",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "mario-strikers-charged",
+    "title": "Mario Strikers Charged",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "mario-super-sluggers",
+    "title": "Mario Super Sluggers",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "mario-sports-mix",
+    "title": "Mario Sports Mix",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "call-of-duty-modern-warfare-3",
+    "title": "Call of Duty: Modern Warfare 3",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "call-of-duty-advanced-warfare",
+    "title": "Call of Duty: Advanced Warfare",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "call-of-duty-4-modern-warfare",
+    "title": "Call of Duty 4: Modern Warfare",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "shadow-tower-abyss",
+    "title": "Shadow Tower Abyss",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "resident-evil-code-veronica-x",
+    "title": "Resident Evil CODE:Veronica X",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "shinobido-way-of-the-ninja",
+    "title": "Shinobido: Way of the Ninja",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "otogi-2-immortal-warriors",
+    "title": "Otogi 2: Immortal Warriors",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "robert-ludlums-the-bourne-conspiracy",
+    "title": "Robert Ludlum's The Bourne Conspiracy",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "onimusha-warlords",
+    "title": "Onimusha: Warlords",
+    "console": "ps2",
+    "titleIds": []
   }
 ]

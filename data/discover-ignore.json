@@ -950,5 +950,21 @@
   {
     "repo": "kingpinzero/kz-release-tracker",
     "reason": "Triage: This is a general-purpose release tracker tool for GitHub and similar hosts, not a game port."
+  },
+  {
+    "repo": "aashiqkhan9568-ctrl/project-leonida-gta-vi-port",
+    "reason": "Triage: This is a hoax repository for a nonexistent GTA VI port; the README fabricates a static recompilation project that does not exist."
+  },
+  {
+    "repo": "kylepelham/El1xr",
+    "reason": "Triage: This is a runtime emulator/HLE project for an unreleased console game, not a native port via static recompilation or bbport-style runtime for a released console title."
+  },
+  {
+    "repo": "rogeriojunior31/CerberusLauncher",
+    "reason": "Triage: This is a game launcher application, not a native port of any console game."
+  },
+  {
+    "repo": "Edunknown/native-hub",
+    "reason": "Triage: It is a launcher/catalog tool for many native ports and recompilations, not a port itself."
   }
 ]

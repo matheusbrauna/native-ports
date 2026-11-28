@@ -5259,12 +5259,12 @@
       {
         "id": "drakengard",
         "tier": "ingame",
-        "source": "README: The native diagnostic runner progresses beyond the Chapter I mission briefing and renders Caim with his weapon, terrain, objects, radar and HUD."
+        "source": "README: Chapter I runs on Windows. You can move Caim and attack with a controller. Combat tests have confirmed an infantry defeat and damage to a marked commander. The frame rate remains below playable speed. Sustained combat, uninterrupted audio, in-game saving and recovery still need testing."
       }
     ],
     "notes": {
-      "en": "Static recompilation project for the European PAL release of Drakengard on PS2, targeting Windows. It renders Caim, terrain, objects, and HUD elements past the Chapter I briefing, with verified analog character movement.",
-      "pt-br": "Projeto de recompilação estática para a versão europeia (PAL) de Drakengard do PS2, focado em Windows. Renderiza Caim, terreno, objetos e elementos de HUD após a instrução do Capítulo I, com movimento analógico do personagem verificado."
+      "en": "Static recompilation of the European PS2 release now reaches Chapter I gameplay: Caim can move, attack, and partially defeat enemies, but runs far below playable speed (around 3.5 FPS). Audio, saving and sustained combat remain unverified.",
+      "pt-br": "Recompilação estática da versão europeia de PS2 agora chega ao gameplay do Capítulo I: Caim pode se mover, atacar e derrotar parcialmente inimigos, mas roda bem abaixo da velocidade jogável (cerca de 3,5 FPS). Áudio, salvamento e combate sustentado ainda não foram verificados."
     }
   },
   {
@@ -5961,13 +5961,13 @@
     "games": [
       {
         "id": "guitar-hero-metallica",
-        "tier": "ingame",
-        "source": "README: Songs have been played from start to finish with an Xbox 360 guitar, on guitar and bass parts, and sung with a PC microphone (new and experimental)."
+        "tier": "playable",
+        "source": "README: Version 1.0. Songs have been played from start to finish with an Xbox 360 guitar, on guitar and bass parts, sung with a PC microphone, and played online with friends."
       }
     ],
     "notes": {
-      "en": "Xbox 360 static recompilation of Guitar Hero: Metallica for Windows using ReXGlue and Vulkan. Features high frame rate options, ultrawide support, DLC support, and fixes for audio sync issues.",
-      "pt-br": "Recompilação estática de Guitar Hero: Metallica do Xbox 360 para Windows usando ReXGlue e Vulkan. Inclui suporte a altas taxas de quadros, telas ultrawide, DLCs e correções de sincronia de áudio."
+      "en": "Xbox 360 static recompilation of Guitar Hero: Metallica for Windows using ReXGlue and Vulkan. Now at version 1.0 with songs fully completed from start to finish, including online multiplayer; adds high frame rate options, ultrawide support, DLC support, and audio sync fixes.",
+      "pt-br": "Recompilação estática de Guitar Hero: Metallica do Xbox 360 para Windows usando ReXGlue e Vulkan. Agora na versão 1.0 com músicas completadas do início ao fim, incluindo multiplayer online; inclui suporte a altas taxas de quadros, telas ultrawide, DLCs e correções de sincronia de áudio."
     }
   },
   {
@@ -8308,13 +8308,13 @@
     "games": [
       {
         "id": "guitar-hero-van-halen",
-        "tier": "playable",
-        "source": "README: Songs have been played from start to finish with an Xbox 360 guitar, on guitar and bass parts."
+        "tier": "ingame",
+        "source": "README: Version 1.0. Songs have been played from start to finish with an Xbox 360 guitar, on guitar and bass parts, and online with friends."
       }
     ],
     "notes": {
-      "en": "Static recompilation of Guitar Hero: Van Halen (Xbox 360) for Windows using ReXGlue, featuring Vulkan rendering, high frame rate options, ultrawide support, and Xbox 360 guitar compatibility.",
-      "pt-br": "Recompilação estática de Guitar Hero: Van Halen (Xbox 360) para Windows usando ReXGlue, com renderização em Vulkan, suporte a altas taxas de quadros, monitores ultrawide e guitarras de Xbox 360."
+      "en": "Static recompilation of Guitar Hero: Van Halen (Xbox 360) for Windows using ReXGlue, with Vulkan rendering, high frame rates, ultrawide support, Xbox 360 guitar compatibility, and many gameplay and graphics fixes from prior Metallica and Warriors of Rock ports. Drums, singing and non-NVIDIA/AMD GPUs are not fully tested yet.",
+      "pt-br": "Recompilação estática de Guitar Hero: Van Halen (Xbox 360) para Windows usando ReXGlue, com renderização em Vulkan, altas taxas de quadros, suporte a ultrawide, compatibilidade com guitarras de Xbox 360 e várias correções de jogabilidade e gráficos dos ports anteriores de Metallica e Warriors of Rock. Baterias, canto e GPUs não-NVIDIA/AMD ainda não foram totalmente testados."
     }
   },
   {
@@ -9553,12 +9553,12 @@
       {
         "id": "guitar-hero-warriors-of-rock",
         "tier": "ingame",
-        "source": "README: Version 1.1. Songs have been played on an Xbox 360 guitar, on drums and singing."
+        "source": "README: Version 1.2. Songs have been played on an Xbox 360 guitar, on drums and singing."
       }
     ],
     "notes": {
-      "en": "Static recompilation of Guitar Hero: Warriors of Rock (Xbox 360) using ReXGlue, now at version 1.1 with confirmed play on guitar, drums and vocals; features high frame rates up to 240 FPS, ultrawide support, Vulkan rendering, DLC loading, native Xbox 360 guitar support, and many graphical and modding enhancements.",
-      "pt-br": "Recompilação estática de Guitar Hero: Warriors of Rock (Xbox 360) usando ReXGlue, agora na versão 1.1 com jogabilidade confirmada em guitarra, bateria e vocais; traz altas taxas de quadros de até 240 FPS, suporte a ultrawide, renderização Vulkan, carregamento de DLCs, suporte nativo a guitarras Xbox 360 e várias melhorias gráficas e de mods."
+      "en": "Static recompilation of Guitar Hero: Warriors of Rock (Xbox 360) using ReXGlue, now at version 1.2 with confirmed play on guitar, drums and vocals; features high frame rates up to 240 FPS, ultrawide support, Vulkan rendering, DLC loading, native Xbox 360 guitar support, and many graphical and modding enhancements.",
+      "pt-br": "Recompilação estática de Guitar Hero: Warriors of Rock (Xbox 360) usando ReXGlue, agora na versão 1.2 com jogabilidade confirmada em guitarra, bateria e vocais; traz altas taxas de quadros de até 240 FPS, suporte a ultrawide, renderização Vulkan, carregamento de DLCs, suporte nativo a guitarras Xbox 360 e várias melhorias gráficas e de mods."
     }
   },
   {
@@ -12288,12 +12288,12 @@
       {
         "id": "need-for-speed-carbon",
         "tier": "ingame",
-        "source": "README: Playable, with an overclock. The game boots, the menus, career, cutscenes and races all work, with sound and videos."
+        "source": "README: Playable. The game boots, the menus, career, cutscenes and races all work, with sound and videos."
       }
     ],
     "notes": {
-      "en": "WIP native Switch port of the Xbox 360 version; requires overclock for acceptable performance (28-30 FPS typical, dips in heavy scenes); supports multiple regional editions; long sessions stable but has minor visual glitches and rare crashes.",
-      "pt-br": "Port nativo em andamento para Switch da versão de Xbox 360; exige overclock para desempenho aceitável (28-30 FPS típico, cai em cenas pesadas); suporta várias edições regionais; sessões longas estáveis mas com pequenos glitches visuais e raros crashes."
+      "en": "WIP native Switch port of the Xbox 360 version using static recompilation and a custom Vulkan renderer; requires overclock for 30 FPS in most races (CPU/GPU bound at stock); supports 9 regional editions with stable long sessions but some visual glitches and known issues like flashing and stutters.",
+      "pt-br": "Port nativo em andamento para Switch da versão de Xbox 360 usando recompilação estática e renderizador Vulkan customizado; exige overclock para 30 FPS na maioria das corridas (limitado por CPU/GPU no stock); suporta 9 edições regionais com sessões longas estáveis mas alguns glitches visuais e problemas conhecidos como flashes e engasgos."
     }
   },
   {
@@ -12389,7 +12389,9 @@
     "technique": "recomp",
     "toolchain": null,
     "platforms": [
-      "windows"
+      "windows",
+      "linux",
+      "steamdeck"
     ],
     "graphics": [
       "Vulkan"
@@ -12398,12 +12400,12 @@
       {
         "id": "tokyo-mirage-sessions-fe-encore",
         "tier": "ingame",
-        "source": "README: It is tested until the chapter 2 Idolasphere with saving and loading, on NVIDIA RTX. Anything after that is unknown territory"
+        "source": "README: v0.1.9 beta. It is tested until the chapter 2 Idolasphere with saving and loading, on NVIDIA RTX and AMD Radeon (desktop and handheld). Anything after that is unknown territory, as are Intel GPUs, weaker PCs and Linux / Steam Deck: bug reports are very welcome."
       }
     ],
     "notes": {
-      "en": "AI-assisted static recomp of the 1.0.0 Switch version to native x64; supports up to 4K/240fps, DLSS/FSR3, mods, and many QoL features. Beta with progress up to chapter 2.",
-      "pt-br": "Recompilação estática assistida por IA da versão 1.0.0 do Switch para x64 nativo; suporta até 4K/240fps, DLSS/FSR3, mods e vários recursos de qualidade de vida. Beta com progresso até o capítulo 2."
+      "en": "AI-assisted static recomp of the 1.0.0 Switch version to native x64; supports up to 4K/240fps, DLSS/FSR3, mods, and many QoL features. v0.1.9 beta tested until chapter 2 on NVIDIA/AMD (Linux/Steam Deck experimental).",
+      "pt-br": "Recompilação estática assistida por IA da versão 1.0.0 do Switch para x64 nativo; suporta até 4K/240fps, DLSS/FSR3, mods e vários recursos de qualidade de vida. Beta v0.1.9 testado até o capítulo 2 em NVIDIA/AMD (Linux/Steam Deck experimental)."
     }
   },
   {
@@ -13388,6 +13390,617 @@
     "notes": {
       "en": "Optimized standalone Linux/Vulkan builds for Steam Deck (OLED/LCD); BOTW uses SavageWindRecomp static recomp; UFC 4/3 are bbport-style PS4 native runtimes with shadPS4-derived renderer; includes FSR 4.1.2 and other Deck-specific tweaks.",
       "pt-br": "Compilações standalone otimizadas em Linux/Vulkan para Steam Deck (OLED/LCD); BOTW usa SavageWindRecomp de recompilação estática; UFC 4/3 são runtimes nativos de PS4 no estilo bbport com renderizador derivado do shadPS4; inclui FSR 4.1.2 e outros ajustes específicos para o Deck."
+    }
+  },
+  {
+    "slug": "super-mario-galaxy-native",
+    "name": "Super Mario Galaxy",
+    "repo": "SirWinstonChurchillTheFirst/super-mario-galaxy-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "super-mario-galaxy",
+        "tier": "ingame",
+        "source": "README: This is a beta. The translation is done and the game starts and plays, but nobody has played it from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Beta native port via static recompilation; runs first area at 60 fps on Windows/Linux with Vulkan; performance benchmarks provided; requires own disc dump.",
+      "pt-br": "Port nativo em beta via recompilação estática; roda a primeira área a 60 fps no Windows/Linux com Vulkan; benchmarks de desempenho inclusos; requer dump próprio do disco."
+    }
+  },
+  {
+    "slug": "super-mario-galaxy-2-native",
+    "name": "Super Mario Galaxy 2",
+    "repo": "SirWinstonChurchillTheFirst/super-mario-galaxy-2-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "super-mario-galaxy-2",
+        "tier": "ingame",
+        "source": "README: This is a beta. The translation is done and the game starts and plays, but nobody has played it from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Beta build; plays first level and menus at 60 fps on tested hardware (including low-end Linux mini PC). Requires own disc dump. Runtime is a fork of wii-recomp with Windows support.",
+      "pt-br": "Versão beta; roda o primeiro nível e menus a 60 fps em hardware testado (incluindo mini PC Linux de baixo custo). Exige dump próprio do disco. O runtime é um fork do wii-recomp com suporte a Windows."
+    }
+  },
+  {
+    "slug": "new-super-mario-bros-wii-native",
+    "name": "New Super Mario Bros. Wii",
+    "repo": "SirWinstonChurchillTheFirst/new-super-mario-bros-wii-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "new-super-mario-bros-wii",
+        "tier": "ingame",
+        "source": "README: The translation is done and the game starts and plays, but nobody has played it from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Beta native port via static recompilation; tested to level 1-1 at 60 fps on Windows/Linux with Vulkan; requires own disc dump; runtime supports keyboard/mouse/SDL controllers.",
+      "pt-br": "Port nativo em beta via recompilação estática; testado até o nível 1-1 a 60 fps no Windows/Linux com Vulkan; requer dump do disco próprio; runtime suporta teclado/mouse/controladores SDL."
+    }
+  },
+  {
+    "slug": "super-mario-all-stars-wii-native",
+    "name": "Super Mario All-Stars (25th Anniversary Edition)",
+    "repo": "SirWinstonChurchillTheFirst/super-mario-all-stars-wii-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "super-mario-all-stars-25th-anniversary-edition",
+        "tier": "ingame",
+        "source": "README: This is a beta. The translation is done and the game starts and plays, but nobody has played it from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Beta native port via static recompilation; tested to first level (SMB 1-1) at full speed on Windows and Linux; requires own disc dump; runtime provides Vulkan graphics.",
+      "pt-br": "Port nativo em beta via recompilação estática; testado até o primeiro nível (SMB 1-1) em velocidade total no Windows e Linux; requer dump do disco próprio; runtime fornece gráficos Vulkan."
+    }
+  },
+  {
+    "slug": "super-paper-mario-native",
+    "name": "Super Paper Mario",
+    "repo": "SirWinstonChurchillTheFirst/super-paper-mario-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "super-paper-mario",
+        "tier": "ingame",
+        "source": "README: This is a beta. The translation is done and the game starts and plays, but nobody has played it from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Beta native port of the Wii version via static recompilation; tested through opening scenes and menus at 60 fps on Windows and Linux (including low-end mini PC); requires own disc dump; Vulkan renderer.",
+      "pt-br": "Port nativo beta da versão de Wii via recompilação estática; testado nas cenas de abertura e menus a 60 fps no Windows e Linux (incluindo mini PC de baixo custo); requer dump do disco próprio; renderizador Vulkan."
+    }
+  },
+  {
+    "slug": "super-smash-bros-brawl-native",
+    "name": "Super Smash Bros. Brawl",
+    "repo": "SirWinstonChurchillTheFirst/super-smash-bros-brawl-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "super-smash-bros-brawl",
+        "tier": "ingame",
+        "source": "README: This is a beta. The translation is done and the game starts and plays, but nobody has played it from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Beta native port via static recompilation; tested in menus, events, and training at 60 fps on Windows and Linux (including low-end mini PC). No full playthrough completed yet.",
+      "pt-br": "Port nativo em beta via recompilação estática; testado em menus, eventos e treinamento a 60 fps no Windows e Linux (incluindo mini PC de baixo custo). Nenhuma jogada completa até o fim ainda."
+    }
+  },
+  {
+    "slug": "mario-party-8-native",
+    "name": "Mario Party 8",
+    "repo": "SirWinstonChurchillTheFirst/mario-party-8-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mario-party-8",
+        "tier": "ingame",
+        "source": "README: Reaches the Minigame Tent and Free Play Arcade; the pointer follows the remote at once."
+      }
+    ],
+    "notes": {
+      "en": "Beta build via static recompilation; reaches menus and minigames but not confirmed finished end-to-end. Supports Vulkan rendering, custom controllers, and runs at native 50 Hz for PAL.",
+      "pt-br": "Versão beta via recompilação estática; chega aos menus e minigames mas não foi confirmado como completável do início ao fim. Suporta renderização Vulkan, controles personalizados e roda a 50 Hz nativo para PAL."
+    }
+  },
+  {
+    "slug": "mario-strikers-charged-native",
+    "name": "Mario Strikers Charged",
+    "repo": "SirWinstonChurchillTheFirst/mario-strikers-charged-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mario-strikers-charged",
+        "tier": "ingame",
+        "source": "README: This is a beta. The translation is done and the game starts and plays, but nobody has played it from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Beta native port via static recompilation; plays VS matches at 60 fps on Windows/Linux with Vulkan. Requires own disc dump; runtime provides Wii hardware emulation.",
+      "pt-br": "Port nativo em beta via recompilação estática; roda partidas VS a 60 fps no Windows/Linux com Vulkan. Requer dump do disco próprio; runtime emula hardware do Wii."
+    }
+  },
+  {
+    "slug": "mario-super-sluggers-native",
+    "name": "Mario Super Sluggers",
+    "repo": "SirWinstonChurchillTheFirst/mario-super-sluggers-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mario-super-sluggers",
+        "tier": "ingame",
+        "source": "README: This is a beta. The translation is done and the game starts and plays, but nobody has played it from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Beta native port via static recompilation; plays into Exhibition games at 60 fps on Windows/Linux with Vulkan. No one has completed it end-to-end yet. Bring your own disc dump.",
+      "pt-br": "Port nativo em beta via recompilação estática; roda jogos de exibição a 60 fps no Windows/Linux com Vulkan. Ninguém terminou o jogo do início ao fim ainda. Traga sua própria imagem do disco."
+    }
+  },
+  {
+    "slug": "mario-sports-mix-native",
+    "name": "Mario Sports Mix",
+    "repo": "SirWinstonChurchillTheFirst/mario-sports-mix-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mario-sports-mix",
+        "tier": "ingame",
+        "source": "README: This is a beta. The translation is done and the game starts and plays, but nobody has played it from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Beta native port via static recompilation; plays basketball tutorial at 60 fps on Windows/Linux with Vulkan; requires own disc dump; runtime is a wii-recomp fork with Windows support.",
+      "pt-br": "Port nativo em beta via recompilação estática; roda o tutorial de basquete a 60 fps no Windows/Linux com Vulkan; exige dump próprio do disco; runtime é um fork do wii-recomp com suporte a Windows."
+    }
+  },
+  {
+    "slug": "mw2nx",
+    "name": "Call of Duty: Modern Warfare 2",
+    "repo": "kyokoxdev/mw2nx",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "call-of-duty-modern-warfare-2",
+        "tier": "playable",
+        "source": "README: The full game on Switch: Campaign, Special Ops and Multiplayer, compiled to run natively."
+      }
+    ],
+    "notes": {
+      "en": "Full native port (campaign, multiplayer with bots, special ops) running on Switch via static recompilation; includes custom Vulkan renderer, presets, script mod support and pipeline caching.",
+      "pt-br": "Port nativo completo (campanha, multiplayer com bots, special ops) rodando no Switch via recompilação estática; inclui renderizador Vulkan customizado, presets, suporte a mods de script e cache de pipelines."
+    }
+  },
+  {
+    "slug": "mw3-recomp",
+    "name": "MW3 Recompiled",
+    "repo": "yassinsolim/mw3-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XenonRecomp",
+    "platforms": [
+      "android",
+      "windows",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "call-of-duty-modern-warfare-3",
+        "tier": "ingame",
+        "source": "README: Campaign and Special Ops"
+      }
+    ],
+    "notes": {
+      "en": "Native port for Android (ARM64) and Windows PC; builds from user's own Xbox 360 ISO; includes campaign, Special Ops, multiplayer (System Link and custom server), bots, DLC support; tested at full speed on Snapdragon 8 Gen 2 and 865 devices.",
+      "pt-br": "Port nativo para Android (ARM64) e Windows PC; compila a partir do ISO do Xbox 360 do usuário; inclui campanha, Special Ops, multiplayer (System Link e servidor customizado), bots e suporte a DLC; testado em velocidade máxima em dispositivos Snapdragon 8 Gen 2 e 865."
+    }
+  },
+  {
+    "slug": "aw-recomp",
+    "name": "Call of Duty: Advanced Warfare",
+    "repo": "yassinsolim/aw-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XenonRecomp",
+    "platforms": [
+      "android",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "call-of-duty-advanced-warfare",
+        "tier": "ingame",
+        "source": "README: No level has been played from start to finish by a person."
+      }
+    ],
+    "notes": {
+      "en": "Native Android (ARM64) port via static recompilation from Xbox 360 discs; includes campaign, multiplayer, and Exo Survival with Vulkan renderer. Tested at 60 FPS on Retroid Pocket Flip 2 and 115-119 FPS on AYN Thor; first release with some levels untested and known limits in progression and Exo Survival.",
+      "pt-br": "Port nativo para Android (ARM64) via recompilação estática de discos de Xbox 360; inclui campanha, multiplayer e Exo Survival com renderizador Vulkan. Testado a 60 FPS no Retroid Pocket Flip 2 e 115-119 FPS no AYN Thor; primeira versão com alguns níveis não testados e limitações conhecidas em progressão e Exo Survival."
+    }
+  },
+  {
+    "slug": "cod4-recomp",
+    "name": "Call of Duty 4: Modern Warfare",
+    "repo": "yassinsolim/cod4-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XenonRecomp",
+    "platforms": [
+      "android",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "call-of-duty-4-modern-warfare",
+        "tier": "ingame",
+        "source": "README: Campaign ✅ F.N.G. 119 FPS on the Thor, 60 on the Flip; Crew Expendable 119 and 60; Charlie Don't Surf 117 and 59.5"
+      }
+    ],
+    "notes": {
+      "en": "Native Android (ARM64) port of the Xbox 360 version; builds campaign and multiplayer from user's own disc ISO; tested at full speed on Snapdragon 8 Gen 2 and 865 devices; some rough edges expected.",
+      "pt-br": "Port nativo para Android (ARM64) da versão de Xbox 360; compila campanha e multiplayer a partir do ISO do disco do usuário; testado em velocidade máxima em dispositivos Snapdragon 8 Gen 2 e 865; alguns problemas esperados."
+    }
+  },
+  {
+    "slug": "star-shadow-tower-abyss-recomp",
+    "name": "STAR: Shadow Tower Abyss Recomp",
+    "repo": "crow15669/STAR-Shadow-Tower-Abyss-Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "PS2Recomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "shadow-tower-abyss",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Native Windows port with up to 6x resolution, unlocked framerate (logic at 30 fps), reduced input lag, true analog aiming, mouse/keyboard support, shadow fixes, and save states. Requires user's own patched SLPS-25217 disc image.",
+      "pt-br": "Port nativo para Windows com até 6x a resolução, taxa de quadros destravada (lógica a 30 fps), latência de entrada reduzida, mira analógica real, suporte a mouse/teclado, correções de sombras e estados de salvamento. Requer imagem de disco SLPS-25217 patchada do usuário."
+    }
+  },
+  {
+    "slug": "sleeping-dogs-nx",
+    "name": "Sleeping Dogs NX",
+    "repo": "BanhMi93P/sleeping-dogs-nx",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "deko3d"
+    ],
+    "games": [
+      {
+        "id": "sleeping-dogs",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Native Switch port via static recompilation of the Xbox 360 version (TU1 required). Includes extensive graphics options, shader cache, DLC support, and in-game menu; requires 39-bit forwarder for memory.",
+      "pt-br": "Port nativo para Switch via recompilação estática da versão de Xbox 360 (TU1 obrigatório). Inclui opções gráficas extensas, cache de shaders, suporte a DLC e menu no jogo; requer forwarder de 39 bits por memória."
+    }
+  },
+  {
+    "slug": "aw-nx",
+    "name": "Call of Duty: Advanced Warfare",
+    "repo": "yassinsolim/aw-nx",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XenonRecomp",
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "call-of-duty-advanced-warfare",
+        "tier": "ingame",
+        "source": "README: Campaign playable; the first mission (Induction) was tested for long stretches, later missions less"
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation from Xbox 360 discs (campaign, multiplayer with TU17, Exo Zombies) to Switch; plays online with the Android version; test release with good performance on overclock but some limits.",
+      "pt-br": "Recompilação estática dos discos de Xbox 360 (campanha, multiplayer com TU17, Exo Zombies) para Switch; joga online com a versão Android; lançamento de teste com bom desempenho em overclock mas alguns limites."
+    }
+  },
+  {
+    "slug": "ashfords-halberd",
+    "name": "Ashford's Halberd",
+    "repo": "sergiomanzur/Ashfords-Halberd",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "windows",
+      "android"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "resident-evil-code-veronica-x",
+        "tier": "ingame",
+        "source": "README: This is a working development build. Component tests and opening smoke runs do not establish that every scene, boss or ending is correct."
+      }
+    ],
+    "notes": {
+      "en": "Fan port based on recvx-enhanced-port and AshfordFamily decompilation; adds QoL features, quicksaves, first-person camera option, and BioRand support. Runs from a supplied USA PS2 ISO. Android build also available.",
+      "pt-br": "Port não oficial baseado no recvx-enhanced-port e na decompilação AshfordFamily; adiciona recursos de qualidade de vida, salvamento rápido por sala, opção de câmera em primeira pessoa e suporte a BioRand. Executa a partir de uma ISO USA de PS2 fornecida. Também possui build para Android."
+    }
+  },
+  {
+    "slug": "nxaevora",
+    "name": "NXAevora",
+    "repo": "nxaevora/NXAevora",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ScarletNX",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "pokemon-legends-arceus",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "All-in-one launcher and runtime for the static recompilation of Pokémon Legends: Arceus (Switch) to native x64. Currently alpha/WIP with features like DLSS/FSR/XeSS, dynamic FPS, and various graphical enhancements; Windows primary target.",
+      "pt-br": "Launcher e runtime all-in-one para a recompilação estática de Pokémon Legends: Arceus (Switch) para x64 nativo. Atualmente em alpha/WIP com recursos como DLSS/FSR/XeSS, FPS dinâmico e melhorias gráficas variadas; alvo principal é Windows."
+    }
+  },
+  {
+    "slug": "shinobido-wotn-recomp",
+    "name": "Shinobido: Way of the Ninja",
+    "repo": "TheBozos/Shinobido_WOTN_Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "BozoEngine",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "shinobido-way-of-the-ninja",
+        "tier": "ingame",
+        "source": "README: The game plays from boot to its ending (2026-11-26)."
+      }
+    ],
+    "notes": {
+      "en": "Native PC port via static recompilation of the PS2 EE code (SCES-53931); reaches full story completion including credits; currently Windows-only with Linux/macOS planned; uses native rendering for movies, sound, and increasingly for 3D.",
+      "pt-br": "Port nativo para PC via recompilação estática do código EE do PS2 (SCES-53931); chega à conclusão completa da história incluindo os créditos; atualmente só para Windows com Linux/macOS planejados; usa renderização nativa para filmes, som e cada vez mais para 3D."
+    }
+  },
+  {
+    "slug": "otogi2-recomp",
+    "name": "Otogi 2: Immortal Warriors",
+    "repo": "Aghostinbloom/otogi2-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "xboxrecomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "OpenGL ES 3"
+    ],
+    "games": [
+      {
+        "id": "otogi-2-immortal-warriors",
+        "tier": "ingame",
+        "source": "README: The whole game lifts to C and runs natively in its own window: the logos and menus draw as on the console, and a new game reaches the first stage, which runs (its pause menu works) but whose 3D does not draw yet."
+      }
+    ],
+    "notes": {
+      "en": "Pre-alpha native port; reaches first stage with working menus/pause and audio but missing 3D rendering. Built from own disc dump; plans for widescreen, higher resolution and framerate.",
+      "pt-br": "Port nativo em pré-alfa; chega ao primeiro estágio com menus/pause e áudio funcionando, mas sem renderização 3D. Construído a partir de dump do próprio disco; planos para widescreen, resolução e taxa de quadros maiores."
+    }
+  },
+  {
+    "slug": "bourne-nx",
+    "name": "Bourne-NX",
+    "repo": "zhtipu/Bourne-NX",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "deko3d"
+    ],
+    "games": [
+      {
+        "id": "robert-ludlums-the-bourne-conspiracy",
+        "tier": "ingame",
+        "source": "README: The game boots and plays on the Switch, and every mission's map loads."
+      }
+    ],
+    "notes": {
+      "en": "Native Switch port via static recompilation of the Xbox 360 version; runs at ~30 fps with recommended settings and optional CPU overclock; beta with some limitations like lowered resolution and occasional shader hitches.",
+      "pt-br": "Port nativo para Switch via recompilação estática da versão de Xbox 360; roda a ~30 fps com configurações recomendadas e overclock opcional de CPU; beta com limitações como resolução reduzida e alguns engasgos de shader."
+    }
+  },
+  {
+    "slug": "onimusha-recomp",
+    "name": "Onimusha: Warlords",
+    "repo": "TheBozos/Onimusha_Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "BozoEngine",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "onimusha-warlords",
+        "tier": "playable",
+        "source": "README: Playable from start to finish, natively in a window, at 60 frames a second."
+      }
+    ],
+    "notes": {
+      "en": "Full native port of the PS2 original (SLUS-20018) via static recompilation; includes widescreen, save states, cheats, upscaling and Oni Spirits. Linux support planned. Complete story, post-game content and bot-verified playthrough from start to credits.",
+      "pt-br": "Port nativo completo do original de PS2 (SLUS-20018) via recompilação estática; inclui widescreen, save states, cheats, upscaling e Oni Spirits. Suporte a Linux planejado. História completa, conteúdo pós-jogo e playthrough verificado por bot do início aos créditos."
     }
   }
 ]

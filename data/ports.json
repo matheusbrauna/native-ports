@@ -7752,19 +7752,18 @@
       "windows"
     ],
     "graphics": [
-      "Vulkan",
-      "Direct3D 12"
+      "Vulkan"
     ],
     "games": [
       {
         "id": "green-lantern-rise-of-the-manhunters",
-        "tier": "ingame",
-        "source": "README: O host Linux com ReXGlue/Vulkan alcança título, menus, abertura e a primeira fase com HUD, cenário/personagens visíveis, combate inicial e passagem dos primeiros destroços até o tutorial de defesa."
+        "tier": "unrated",
+        "source": null
       }
     ],
     "notes": {
-      "en": "Experimental Xbox 360 static recompilation port of Green Lantern: Rise of the Manhunters powered by ReXGlue, featuring a custom launcher and graphical presets.",
-      "pt-br": "Port experimental por recompilação estática de Green Lantern: Rise of the Manhunters para Xbox 360 via ReXGlue, com launcher próprio e presets gráficos."
+      "en": "Experimental launcher for a static recompilation of the Xbox 360 game; includes graphical presets, high FPS targets, and HD texture support. No gameplay status is mentioned.",
+      "pt-br": "Launcher experimental para recompilação estática do jogo de Xbox 360; inclui presets gráficos, alvos de alto FPS e suporte a texturas HD. Nenhum status de jogabilidade é mencionado."
     }
   },
   {
@@ -11911,12 +11910,12 @@
       {
         "id": "persona-2-eternal-punishment",
         "tier": "ingame",
-        "source": "README: Not fully playable yet. PersonaRM is a research-driven work in progress, and the first public builds are on GitHub Releases (v0.2.7 is the latest). The game's real executable plays its intro videos with sound, shows the title screen and, on a new game, reaches the first story scenes, free movement of the player character and the main menu."
+        "source": "README: Persona 2: Eternal Punishment, phase | ✅ Complete for this phase (v0.3.0). Automated checks visit every field area (0-323) on the JP and US discs in 4:3, 16:9 and GPU 4x at 120 Hz, and all 63 event battles plus the main menus, comparing native code with the interpreter and the GPU with the software renderer."
       }
     ],
     "notes": {
-      "en": "Interpreter-first PS1 runtime with static recompiler (TinyCC, cached on first run); reaches first battle (won from save) and memory card saves on disc 1; texture mods, text speed, widescreen, save states and frame interpolation now present; launcher in Rust+egui; BYOC only.",
-      "pt-br": "Runtime de PS1 com interpretador primeiro e recompiler estático (TinyCC, cacheado na primeira execução); chega à primeira batalha (vencida de um save) e saves em memory card no disco 1; mods de textura, velocidade de texto, widescreen, save states e interpolação de frames agora presentes; launcher em Rust+egui; só BYOC."
+      "en": "Interpreter-first PS1 runtime with static recompiler (TinyCC, cached on first run); EP phase complete with automated field/battle checks, IS has early boot support; texture mods, text speed, widescreen, save states, frame interpolation and launcher in Rust+egui; BYOC only.",
+      "pt-br": "Runtime de PS1 com interpretador primeiro e recompiler estático (TinyCC, cacheado na primeira execução); fase de EP completa com verificações automatizadas de áreas e batalhas, IS tem suporte inicial de boot; mods de textura, velocidade de texto, widescreen, save states e interpolação de frames agora presentes; launcher em Rust+egui; só BYOC."
     }
   },
   {
@@ -12400,12 +12399,12 @@
       {
         "id": "tokyo-mirage-sessions-fe-encore",
         "tier": "ingame",
-        "source": "README: v0.1.9 beta. It is tested until the chapter 2 Idolasphere with saving and loading, on NVIDIA RTX and AMD Radeon (desktop and handheld). Anything after that is unknown territory, as are Intel GPUs, weaker PCs and Linux / Steam Deck: bug reports are very welcome."
+        "source": "README: v0.1.9.1 beta. It is tested until the chapter 2 Idolasphere with saving and loading, on NVIDIA RTX and AMD Radeon (desktop and handheld). Anything after that is unknown territory, as are Intel GPUs, weaker PCs and Linux / Steam Deck: bug reports are very welcome."
       }
     ],
     "notes": {
-      "en": "AI-assisted static recomp of the 1.0.0 Switch version to native x64; supports up to 4K/240fps, DLSS/FSR3, mods, and many QoL features. v0.1.9 beta tested until chapter 2 on NVIDIA/AMD (Linux/Steam Deck experimental).",
-      "pt-br": "Recompilação estática assistida por IA da versão 1.0.0 do Switch para x64 nativo; suporta até 4K/240fps, DLSS/FSR3, mods e vários recursos de qualidade de vida. Beta v0.1.9 testado até o capítulo 2 em NVIDIA/AMD (Linux/Steam Deck experimental)."
+      "en": "AI-assisted static recomp of the 1.0.0 Switch version to native x64; supports up to 4K/240fps, DLSS/FSR3, mods, and many QoL features. v0.1.9.1 beta tested until chapter 2 on NVIDIA/AMD (Linux/Steam Deck experimental).",
+      "pt-br": "Recompilação estática assistida por IA da versão 1.0.0 do Switch para x64 nativo; suporta até 4K/240fps, DLSS/FSR3, mods e vários recursos de qualidade de vida. Beta v0.1.9.1 testado até o capítulo 2 em NVIDIA/AMD (Linux/Steam Deck experimental)."
     }
   },
   {
@@ -14001,6 +14000,250 @@
     "notes": {
       "en": "Full native port of the PS2 original (SLUS-20018) via static recompilation; includes widescreen, save states, cheats, upscaling and Oni Spirits. Linux support planned. Complete story, post-game content and bot-verified playthrough from start to credits.",
       "pt-br": "Port nativo completo do original de PS2 (SLUS-20018) via recompilação estática; inclui widescreen, save states, cheats, upscaling e Oni Spirits. Suporte a Linux planejado. História completa, conteúdo pós-jogo e playthrough verificado por bot do início aos créditos."
+    }
+  },
+  {
+    "slug": "mario-power-tennis-native",
+    "name": "New Play Control! Mario Power Tennis",
+    "repo": "SirWinstonChurchillTheFirst/mario-power-tennis-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "new-play-control-mario-power-tennis",
+        "tier": "ingame",
+        "source": "README: This is a beta. The translation is done and the game starts and plays, but nobody has played it from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Beta build; plays an exhibition singles match at 60 fps with accurate shadows. Requires own disc dump. Uses Vulkan renderer and supports keyboard/mouse/controllers.",
+      "pt-br": "Versão beta; roda uma partida de exibição individual a 60 fps com sombras precisas. Requer dump do disco próprio. Usa renderizador Vulkan e suporta teclado/mouse/controladores."
+    }
+  },
+  {
+    "slug": "mario-and-sonic-olympic-games-native",
+    "name": "Mario & Sonic at the Olympic Games",
+    "repo": "SirWinstonChurchillTheFirst/mario-and-sonic-olympic-games-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mario-sonic-at-the-olympic-games",
+        "tier": "ingame",
+        "source": "README: This is a beta. The translation is done and the game starts and plays, but nobody has played it from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Beta build tested through menus and first event (100m) at ~54-60 fps on Windows and Linux; requires own disc dump; runtime provides Vulkan graphics and input.",
+      "pt-br": "Versão beta testada nos menus e primeiro evento (100m) a ~54-60 fps no Windows e Linux; requer dump do disco próprio; runtime fornece gráficos em Vulkan e controles."
+    }
+  },
+  {
+    "slug": "mario-and-sonic-olympic-winter-games-native",
+    "name": "Mario & Sonic at the Olympic Winter Games",
+    "repo": "SirWinstonChurchillTheFirst/mario-and-sonic-olympic-winter-games-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mario-sonic-at-the-olympic-winter-games",
+        "tier": "ingame",
+        "source": "README: This is a beta. The translation is done and the game starts and plays, but nobody has played it from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Beta build tested into Alpine Skiing Downhill event at 60 fps on Windows and Linux; skier shadow missing; requires own disc dump; runtime is a fork of wii-recomp with Windows support.",
+      "pt-br": "Versão beta testada até o evento de Esqui Alpino Downhill a 60 fps no Windows e Linux; sombra do esquiador ausente; requer dump do disco próprio; runtime é um fork do wii-recomp com suporte a Windows."
+    }
+  },
+  {
+    "slug": "mario-and-sonic-london-2012-native",
+    "name": "Mario & Sonic at the London 2012 Olympic Games",
+    "repo": "SirWinstonChurchillTheFirst/mario-and-sonic-london-2012-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wii-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mario-sonic-at-the-london-2012-olympic-games",
+        "tier": "ingame",
+        "source": "README: This is a beta. The translation is done and the game starts and plays, but nobody has played it from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Beta build tested up to first events (e.g. 100m) at 30-60 fps on Windows/Linux; requires own disc dump; uses Vulkan renderer and SDL3 input.",
+      "pt-br": "Versão beta testada até os primeiros eventos (ex.: 100m) a 30-60 fps no Windows/Linux; requer dump do disco próprio; usa renderizador Vulkan e entrada SDL3."
+    }
+  },
+  {
+    "slug": "uprisingrecompiled",
+    "name": "Kid Icarus: Uprising Recompiled",
+    "repo": "Angle-Brackets/UprisingRecompiled",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "zakuro-aot",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows",
+      "macos",
+      "switch"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "kid-icarus-uprising",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Self-bootstrapping AOT compiler from decrypted USA 3DS ROM; full 16:9 redesign, high-FPS interpolation, mouse/keyboard + gyro controls; runs on desktop and Switch.",
+      "pt-br": "Compilador AOT auto-inicializável a partir de ROM USA descriptografada do 3DS; redesign completo em 16:9, interpolação de alto FPS, controles de mouse/teclado + giroscópio; roda em desktop e Switch."
+    }
+  },
+  {
+    "slug": "project-geofortress",
+    "name": "Project Geo-Fortress",
+    "repo": "coasterpop/Project-GeoFortress",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "PS2Recomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "shining-force-exa",
+        "tier": "ingame",
+        "source": "README: 0.7.2 Beta — Playable on Windows x64 at native 60 FPS with the Vulkan Geo renderer. See CHANGELOG.md for what's new. The game has not been fully tested from start to finish yet."
+      }
+    ],
+    "notes": {
+      "en": "Native Geo renderer (Vulkan 1.3) with 60 FPS, true widescreen/ultrawide, MSAA, draw distance scaling, save states, and in-game menu. Beta with full campaign verification still pending.",
+      "pt-br": "Renderizador Geo nativo (Vulkan 1.3) com 60 FPS, widescreen/ultrawide verdadeiro, MSAA, escalonamento de draw distance, save states e menu no jogo. Beta com verificação completa da campanha ainda pendente."
+    }
+  },
+  {
+    "slug": "donkey-kong-bananza-pc-lowspec",
+    "name": "Donkey Kong Bananza PC Port",
+    "repo": "evolis-game/donkey-kong-bananza-pc-lowspec",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "RecompLauncher",
+    "platforms": [
+      "windows",
+      "steamdeck"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "donkey-kong-bananza",
+        "tier": "ingame",
+        "source": "README: Full playthrough start, saves, dkb.exe --selftest 0 failures"
+      }
+    ],
+    "notes": {
+      "en": "Low-spec optimized static recompilation for integrated GPUs (Intel/AMD iGPUs, Steam Deck) with Vulkan renderer, frame generation, and ASTC→BC3 texture compression; one-click installer and fast updater provided.",
+      "pt-br": "Recompilação estática otimizada para low-spec em GPUs integradas (Intel/AMD iGPUs, Steam Deck) com renderizador Vulkan, geração de frames e compressão de texturas ASTC→BC3; instalador one-click e atualizador rápido inclusos."
+    }
+  },
+  {
+    "slug": "factornine-gr2-pc",
+    "name": "Gravity Rush 2 PC Port",
+    "repo": "factornine/gr2_pc",
+    "upstream": null,
+    "kind": "port",
+    "technique": "runtime",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "gravity-rush-2",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Native runtime port for Windows and Linux; uses Vulkan; requires a personal PS4 game dump; launcher is bilingual (English/Portuguese); focused on preservation with controller and graphics support.",
+      "pt-br": "Port nativo por runtime para Windows e Linux; usa Vulkan; requer dump pessoal do jogo de PS4; launcher bilíngue (inglês/português); focado em preservação com suporte a controle e gráficos."
+    }
+  },
+  {
+    "slug": "god-of-war-pc",
+    "name": "God of War",
+    "repo": "otavix010/god-of-war-pc",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "PS2Recomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "god-of-war",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Beta native PC port of the original PS2 God of War (NTSC-U SCUS-97399). Runs from start with sound, videos, 60 FPS on modern PCs (30 FPS mode for weaker hardware), save states, internal resolution up to 4x, upscalers (FSR 1, NIS), FXAA, ultrawide support. Uses custom Otavix PS2 engine; generates and compiles from user's ISO.",
+      "pt-br": "Port nativo beta para PC do God of War original de PS2 (NTSC-U SCUS-97399). Roda do início com som, vídeos e 60 FPS em PCs modernos (modo 30 FPS para hardware mais fraco), save states, resolução interna até 4x, upscalers (FSR 1, NIS), FXAA e suporte a ultrawide. Usa motor PS2 Otavix próprio; gera e compila a partir da ISO do usuário."
     }
   }
 ]

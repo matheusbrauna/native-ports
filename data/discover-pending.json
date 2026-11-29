@@ -494,5 +494,13 @@
   {
     "repo": "OmegaElMegadivo/KAMO",
     "reason": "Triage accepted it, but: Console \"gba\" is not in the catalog yet (Kirby & The Amazing Mirror)"
+  },
+  {
+    "repo": "LunaSkyx/tpm3ds",
+    "reason": "Triage accepted it, but: Console \"pc\" is a Windows original; daily triage does not add it (Star Wars Episode I: The Phantom Menace)"
+  },
+  {
+    "repo": "otavix010/blade-2-pc",
+    "reason": "Triage accepted it, but: Tier \"ingame\" for Blade II cites a quote that is not in the README: \"O jogo roda do começo: logos, menu, briefing da missão e a primeira fase (o galpão do treino), a 30 FPS, que é o ritmo d\""
   }
 ]

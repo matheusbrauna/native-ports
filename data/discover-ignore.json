@@ -966,5 +966,61 @@
   {
     "repo": "Edunknown/native-hub",
     "reason": "Triage: It is a launcher/catalog tool for many native ports and recompilations, not a port itself."
+  },
+  {
+    "repo": "Rosareed/native-instruments-absynth-5",
+    "reason": "Triage: This is a Windows port of commercial music production software, not a console game."
+  },
+  {
+    "repo": "shamilton67/native-instruments-flesh",
+    "reason": "Triage: This is a Windows VST3/AU sample-based music production instrument, not a console game port."
+  },
+  {
+    "repo": "Putrasantoso4/native-instruments-traktor-pro-4",
+    "reason": "Triage: This is a reference document for commercial Windows DJ software, not a native port of a console game."
+  },
+  {
+    "repo": "souzayuri12/native-instruments-form",
+    "reason": "Triage: This is a Windows VST3/AAX plugin for a commercial software synthesizer, not a native port of a console game."
+  },
+  {
+    "repo": "pavelphillips/native-instruments-battery-4",
+    "reason": "Triage: This is a Windows VST/AAX plugin and standalone drum sampler, not a console game port."
+  },
+  {
+    "repo": "Ruigrigoriev/native-instruments-maschine-3",
+    "reason": "Triage: This is a Windows music production application (DAW-style beatmaker), not a video game port."
+  },
+  {
+    "repo": "Querydesign/native-instruments-reaktor-6-blocks",
+    "reason": "Triage: This is a documentation/reference repository for the commercial Native Instruments Reaktor 6 Blocks modular synthesis software, not a game port."
+  },
+  {
+    "repo": "queume/native-instruments-kontakt-8",
+    "reason": "Triage: This is a Windows reference page for the official Native Instruments Kontakt 8 sampler software, not a native port of any console game."
+  },
+  {
+    "repo": "Cloudiny/totk-ps5-recomp",
+    "reason": "Triage: This is a PS5 homebrew port running on a console, not a native port for PC, Linux, or Switch."
+  },
+  {
+    "repo": "metalwatch-vi/metalwatch-vi.github.io",
+    "reason": "Triage: This is a curated compatibility tracker and list of projects, not a game port repository."
+  },
+  {
+    "repo": "vectorDev58/smb3",
+    "reason": "Triage: This is a source-port / runtime emulator using a supplied NES ROM, not a static recompilation or bbport-style native execution of console machine code."
+  },
+  {
+    "repo": "fitgirlrecomp/FitGirl",
+    "reason": "Triage: This is a research and reverse-engineering project for an unreleased game, not a completed native port of a released console game."
+  },
+  {
+    "repo": "Sniiper0/ue-bulk-export-tool",
+    "reason": "Triage: This is an asset extraction and conversion utility for Unreal Engine .pak/.utoc/.ucas containers, not a native port of any game."
+  },
+  {
+    "repo": "JhondyDario/greeny-sm64",
+    "reason": "Triage: Nintendo Switch homebrew (.nro) fork of sm64ex; console target, not a native PC port"
   }
 ]

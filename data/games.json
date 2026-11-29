@@ -2668,5 +2668,47 @@
     "title": "Onimusha: Warlords",
     "console": "ps2",
     "titleIds": []
+  },
+  {
+    "id": "new-play-control-mario-power-tennis",
+    "title": "New Play Control! Mario Power Tennis",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "mario-sonic-at-the-olympic-games",
+    "title": "Mario & Sonic at the Olympic Games",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "mario-sonic-at-the-olympic-winter-games",
+    "title": "Mario & Sonic at the Olympic Winter Games",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "mario-sonic-at-the-london-2012-olympic-games",
+    "title": "Mario & Sonic at the London 2012 Olympic Games",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "kid-icarus-uprising",
+    "title": "Kid Icarus: Uprising",
+    "console": "3ds",
+    "titleIds": []
+  },
+  {
+    "id": "shining-force-exa",
+    "title": "Shining Force EXA",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "donkey-kong-bananza",
+    "title": "Donkey Kong Bananza",
+    "console": "switch",
+    "titleIds": []
   }
 ]

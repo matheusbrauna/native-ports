@@ -14111,30 +14111,6 @@
     }
   },
   {
-    "slug": "greeny-sm64",
-    "name": "Greeny SM64",
-    "repo": "JhondyDario/greeny-sm64",
-    "upstream": "fgsfdsfgs/sm64ex",
-    "kind": "fork",
-    "technique": "recomp",
-    "toolchain": "sm64ex",
-    "platforms": [
-      "switch"
-    ],
-    "graphics": [],
-    "games": [
-      {
-        "id": "super-mario-64",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "Fork of the sm64ex Nintendo Switch port adding Greeny achievement support via its SDK; builds a .nro homebrew app that requires the user's own USA ROM.",
-      "pt-br": "Fork do port para Nintendo Switch do sm64ex que adiciona suporte a conquistas Greeny via SDK; compila um app homebrew .nro que requer o ROM USA do usuário."
-    }
-  },
-  {
     "slug": "uprisingrecompiled",
     "name": "Kid Icarus: Uprising Recompiled",
     "repo": "Angle-Brackets/UprisingRecompiled",

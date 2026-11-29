@@ -1018,5 +1018,9 @@
   {
     "repo": "Sniiper0/ue-bulk-export-tool",
     "reason": "Triage: This is an asset extraction and conversion utility for Unreal Engine .pak/.utoc/.ucas containers, not a native port of any game."
+  },
+  {
+    "repo": "JhondyDario/greeny-sm64",
+    "reason": "Triage: Nintendo Switch homebrew (.nro) fork of sm64ex; console target, not a native PC port"
   }
 ]

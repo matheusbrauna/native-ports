@@ -87,7 +87,7 @@ Reply with one JSON object and nothing else:
   }
 }
 ${TIER_RULES}
-The game is the exact version whose code the port runs, which is the dump the player has to supply. A remaster or re-release on a newer console is a different game on that console: God of War III Remastered is "ps4", not the PS3 original. A game released for the original Nintendo Switch is "switch" even when it also runs on Switch 2; only a Switch 2 game, including a "Nintendo Switch 2 Edition", is "switch2". Match an id from the list only for that same version. "switch" in console is the machine the game was released for; "switch" in platforms is the machine the port runs on. "pc" names a Windows PC original. Reject those; a maintainer adds them by hand.
+The game is the exact version whose code the port runs, which is the dump the player has to supply. A remaster or re-release on a newer console is a different game on that console: God of War III Remastered is "ps4", not the PS3 original. A game released for the original Nintendo Switch is "switch" even when it also runs on Switch 2; only a Switch 2 game, including a "Nintendo Switch 2 Edition", is "switch2". A Wii U game is "wiiu", not "wii". A Nintendo 3DS game is "3ds". Match an id from the list only for that same version. "switch" in console is the machine the game was released for; "switch" in platforms is the machine the port runs on. "pc" names a Windows PC original. Reject those; a maintainer adds them by hand.
 "entry" is required when the decision is "accept" and null otherwise.`;
 
 const gameList = () => games.map((g) => `${g.id} | ${g.title} | ${g.console}`).join("\n");

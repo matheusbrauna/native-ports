@@ -1026,5 +1026,9 @@
   {
     "repo": "MooPuu/droid-recomp",
     "reason": "Triage: This is a curated catalog and launcher aggregating many ports, not a single Native Port repository."
+  },
+  {
+    "repo": "nativetactics/native-tactics",
+    "reason": "Triage: macOS launcher/wrapper around the generic nxnative engine, not a single-game native port"
   }
 ]

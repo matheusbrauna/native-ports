@@ -2790,12 +2790,6 @@
     "titleIds": []
   },
   {
-    "id": "mario-rabbids-kingdom-battle",
-    "title": "Mario + Rabbids Kingdom Battle",
-    "console": "switch",
-    "titleIds": []
-  },
-  {
     "id": "xenosaga-episode-i-der-wille-zur-macht",
     "title": "Xenosaga Episode I: Der Wille zur Macht",
     "console": "ps2",
@@ -2804,12 +2798,6 @@
   {
     "id": "xenosaga-episode-ii-jenseits-von-gut-und-bose",
     "title": "Xenosaga Episode II: Jenseits von Gut und Böse",
-    "console": "ps2",
-    "titleIds": []
-  },
-  {
-    "id": "xenosaga-episode-iii-also-sprach-zarathustra",
-    "title": "Xenosaga Episode III: Also sprach Zarathustra",
     "console": "ps2",
     "titleIds": []
   }

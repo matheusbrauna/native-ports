@@ -9132,7 +9132,7 @@
       {
         "id": "timesplitters-2-ps2",
         "tier": "ingame",
-        "source": "README: The PS2 classic, recompiled into a real PC game. No emulator."
+        "source": "README: title, profiles, Story (all 10 levels load and play, Siberia played through), Story co-op, Arcade League, Challenge, MapMaker, options, bonus trailer, memory card, sound"
       }
     ],
     "notes": {
@@ -9719,7 +9719,7 @@
       {
         "id": "timesplitters-2-ps2",
         "tier": "ingame",
-        "source": "README: The PS2 classic, recompiled into a real PC game."
+        "source": "README: Story (all 10 levels load and play, Siberia played through)"
       }
     ],
     "notes": {
@@ -14631,32 +14631,6 @@
     }
   },
   {
-    "slug": "native-tactics",
-    "name": "Native Tactics",
-    "repo": "nativetactics/native-tactics",
-    "upstream": null,
-    "kind": "port",
-    "technique": "runtime",
-    "toolchain": "nxnative",
-    "platforms": [
-      "macos"
-    ],
-    "graphics": [
-      "Metal"
-    ],
-    "games": [
-      {
-        "id": "mario-rabbids-kingdom-battle",
-        "tier": "ingame",
-        "source": "README: Mario + Rabbids Kingdom Battle profile & custom PC controls are still under active testing (especially rare screens, DLC edge cases, P2 DualSense)."
-      }
-    ],
-    "notes": {
-      "en": "Launcher for building standalone Mac apps (Metal 4) from user-owned Switch/Switch 2 dumps; currently testing Mario + Rabbids Kingdom Battle at 60 fps 1080p with mouse/keyboard/DualSense support.",
-      "pt-br": "Launcher que constrói apps nativos para Mac (Metal 4) a partir de dumps de Switch/Switch 2 do usuário; atualmente em testes com Mario + Rabbids Kingdom Battle a 60 fps em 1080p com suporte a mouse/teclado/DualSense."
-    }
-  },
-  {
     "slug": "xenosaga-trilogy-port",
     "name": "Xenosaga Trilogy Port",
     "repo": "xenosagaport/xenosaga-trilogy-port",
@@ -14680,11 +14654,6 @@
         "id": "xenosaga-episode-ii-jenseits-von-gut-und-bose",
         "tier": "ingame",
         "source": "README: Xenosaga Episode II: Jenseits von Gut und Böse | playable, in testing | 2 (SLUS-20892, SLUS-21133)"
-      },
-      {
-        "id": "xenosaga-episode-iii-also-sprach-zarathustra",
-        "tier": "intro",
-        "source": "README: Xenosaga Episode III: Also sprach Zarathustra | coming soon | 2 (SLUS-21389, SLUS-21417)"
       }
     ],
     "notes": {

@@ -1022,5 +1022,9 @@
   {
     "repo": "JhondyDario/greeny-sm64",
     "reason": "Triage: Nintendo Switch homebrew (.nro) fork of sm64ex; console target, not a native PC port"
+  },
+  {
+    "repo": "MooPuu/droid-recomp",
+    "reason": "Triage: This is a curated catalog and launcher aggregating many ports, not a single Native Port repository."
   }
 ]

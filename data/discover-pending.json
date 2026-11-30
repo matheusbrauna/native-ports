@@ -502,5 +502,37 @@
   {
     "repo": "otavix010/blade-2-pc",
     "reason": "Triage accepted it, but: Tier \"ingame\" for Blade II cites a quote that is not in the README: \"O jogo roda do começo: logos, menu, briefing da missão e a primeira fase (o galpão do treino), a 30 FPS, que é o ritmo d\""
+  },
+  {
+    "repo": "SirWinstonChurchillTheFirst/mario-tennis-ultra-smash-native",
+    "reason": "Triage accepted it, but: Tier \"wip\" for Mario Tennis: Ultra Smash cites a quote that is not in the README: \"work in progress, menus work, a match does not start yet\""
+  },
+  {
+    "repo": "SirWinstonChurchillTheFirst/paper-mario-color-splash-native",
+    "reason": "Triage accepted it, but: Tier \"ingame\" for Paper Mario: Color Splash cites a quote that is not in the README: \"Title, opening movie, Port Prisma, dialogue and walking run. Battles and saving were not tested yet.\""
+  },
+  {
+    "repo": "tools81/hotel-mario-static-recomp",
+    "reason": "Triage accepted it, but: Console \"cd-i\" is not in the catalog yet (Hotel Mario)"
+  },
+  {
+    "repo": "MargeLenders/redalert2-ipad",
+    "reason": "Triage accepted it, but: Console \"pc\" is a Windows original; daily triage does not add it (Command & Conquer: Red Alert 2)"
+  },
+  {
+    "repo": "Deya012/gta6-native-macos-metal-rust",
+    "reason": "Triage accepted it, but: Console \"xboxseries\" is not in the catalog yet (Grand Theft Auto VI)"
+  },
+  {
+    "repo": "sp00nznet/tribes2-recomp",
+    "reason": "Triage accepted it, but: Console \"pc\" is a Windows original; daily triage does not add it (Tribes 2)"
+  },
+  {
+    "repo": "PopeyeP1ay/Fallout-New-Vegas-Android",
+    "reason": "Triage accepted it, but: Console \"pc\" is a Windows original; daily triage does not add it (Fallout: New Vegas)"
+  },
+  {
+    "repo": "ch1ppyone/shuffle-recomp",
+    "reason": "Triage accepted it, but: Tier \"playable\" for Sonic Shuffle cites a quote that is not in the README: \"✅ Playable\""
   }
 ]

@@ -2047,13 +2047,13 @@
     "games": [
       {
         "id": "banjo-tooie",
-        "tier": "wip",
-        "source": "README: This project is a work in progress."
+        "tier": "ingame",
+        "source": "README: Alpha 5 (0.1.0-alpha.5) is the current release candidate."
       }
     ],
     "notes": {
-      "en": "Independent alpha port for Windows x64 using N64Recomp and RT64, featuring an improved rendering pipeline for character tracking and frame interpolation. Not affiliated with BanjoRecomp.",
-      "pt-br": "Port alfa independente para Windows x64 usando N64Recomp e RT64, com um pipeline de renderização aprimorado para rastreamento de personagens e interpolação de quadros. Sem afiliação com o BanjoRecomp."
+      "en": "Independent alpha port for Windows x64 using N64Recomp and RT64, now at Alpha 5 with rendering patches for camera, models, effects, weather, water, HUD and transitions. Linux source retained but untested; not affiliated with BanjoRecomp.",
+      "pt-br": "Port alfa independente para Windows x64 usando N64Recomp e RT64, agora na Alpha 5 com patches de renderização para câmera, modelos, efeitos, clima, água, HUD e transições. Código-fonte para Linux mantido mas não testado; sem afiliação com o BanjoRecomp."
     }
   },
   {
@@ -3978,17 +3978,21 @@
       "windows",
       "macos"
     ],
-    "graphics": [],
+    "graphics": [
+      "Vulkan",
+      "Direct3D 12",
+      "Direct3D 11"
+    ],
     "games": [
       {
         "id": "goldeneye-007-reloaded",
-        "tier": "ingame",
-        "source": "README: Single player works: training and the first mission load and play."
+        "tier": "playable",
+        "source": "README: Fully playable."
       }
     ],
     "notes": {
-      "en": "A static recompilation of GoldenEye 007: Reloaded for Xbox 360 built on the ReXGlue SDK. Currently, the training level and first single-player mission load and play.",
-      "pt-br": "Uma recompilação estática de GoldenEye 007: Reloaded para Xbox 360 baseada no ReXGlue SDK. Atualmente, o nível de treinamento e a primeira missão do modo história funcionam."
+      "en": "A static recompilation of GoldenEye 007: Reloaded (Xbox 360) to native PC using the ReXGlue SDK. Now fully playable with multiple renderers, upscaling support, and local split-screen.",
+      "pt-br": "Uma recompilação estática de GoldenEye 007: Reloaded (Xbox 360) para PC nativo usando o ReXGlue SDK. Agora totalmente jogável com múltiplos renderizadores, suporte a upscaling e split-screen local."
     }
   },
   {
@@ -6329,17 +6333,19 @@
     "platforms": [
       "windows"
     ],
-    "graphics": [],
+    "graphics": [
+      "Direct3D 12"
+    ],
     "games": [
       {
         "id": "drakengard-3",
-        "tier": "intro",
-        "source": "README: The Windows executable renders the intro, plays audio and reaches the main menu."
+        "tier": "ingame",
+        "source": "README: The courtyard fight in Chapter 0 · 1920×1080"
       }
     ],
     "notes": {
-      "en": "A native Windows static recompilation port of Drakengard 3 built with ps3recomp, currently able to display the intro, menus, and initial story cutscenes.",
-      "pt-br": "Port por recompilação estática nativa de Drakengard 3 para Windows feito com ps3recomp, atualmente capaz de exibir a intro, menus e cenas iniciais da história."
+      "en": "A native Windows static recompilation of the PS3 game using ps3recomp and a D3D12 renderer; it now reaches combat gameplay, the opening movie, save selection and story cutscenes.",
+      "pt-br": "Recompilação estática nativa para Windows do jogo de PS3 usando ps3recomp e renderizador D3D12; agora chega ao combate, filme de abertura, seleção de save e cenas iniciais da história."
     }
   },
   {
@@ -9115,21 +9121,23 @@
     "toolchain": null,
     "platforms": [
       "linux",
-      "steamdeck"
+      "steamdeck",
+      "windows"
     ],
     "graphics": [
-      "Vulkan"
+      "Vulkan",
+      "Direct3D 11"
     ],
     "games": [
       {
         "id": "timesplitters-2-ps2",
         "tier": "ingame",
-        "source": "README: title, profiles, Story (all 10 levels load and play, Siberia played through), Story co-op, Arcade League, Challenge, MapMaker, options, bonus trailer, memory card, sound"
+        "source": "README: The PS2 classic, recompiled into a real PC game. No emulator."
       }
     ],
     "notes": {
-      "en": "Static recompilation of the PS2 version of TimeSplitters 2 for Linux and Steam Deck, supporting 60 FPS, real 16:9 widescreen, Vulkan graphics, and online multiplayer.",
-      "pt-br": "Recompilação estática da versão para PS2 do TimeSplitters 2 para Linux e Steam Deck, com suporte a 60 FPS, widescreen 16:9 real, gráficos em Vulkan e multijogador online."
+      "en": "Now a mature native recompilation (Crystal Cut 1.4.4) with online lobbies, 4-player Story co-op, restored cut content, Weak PC optimizations, and launcher support for Windows, Linux, and Steam Deck.",
+      "pt-br": "Agora uma recompilação nativa madura (Crystal Cut 1.4.4) com lobbies online, co-op da história para 4 jogadores, conteúdo cortado restaurado, otimizações para PCs fracos e launcher para Windows, Linux e Steam Deck."
     }
   },
   {
@@ -9711,12 +9719,12 @@
       {
         "id": "timesplitters-2-ps2",
         "tier": "ingame",
-        "source": "README: Story (all 10 levels load and play, Siberia played through)"
+        "source": "README: The PS2 classic, recompiled into a real PC game."
       }
     ],
     "notes": {
-      "en": "Static recompilation of the PS2 version of TimeSplitters 2 featuring 60 FPS performance, true 16:9 widescreen support, mouse controls, and online multiplayer with a built-in server browser.",
-      "pt-br": "Recompilação estática da versão de PS2 de TimeSplitters 2 com suporte a 60 FPS, widescreen 16:9 nativo, controles por mouse e multijogador online com navegador de servidores integrado."
+      "en": "Now a full native recompilation with online lobbies, server browser, 4-player Story co-op, restored cut content, 60 FPS lock, true widescreen, and runs on weak PCs too.",
+      "pt-br": "Agora uma recompilação nativa completa com lobbies online, navegador de servidores, co-op da história para 4 jogadores, conteúdo cortado restaurado, travado em 60 FPS, widescreen real e roda em PCs fracos também."
     }
   },
   {
@@ -12826,7 +12834,7 @@
       {
         "id": "xenogears",
         "tier": "playable",
-        "source": "README: We expect the main story to be playable from New Game through the credits, and the current release fixes a known late-game freeze by default."
+        "source": "README: The main story is playable from New Game through the credits, and the current release fixes a known late-game freeze by default."
       }
     ],
     "notes": {
@@ -14149,6 +14157,8 @@
     "technique": "recomp",
     "toolchain": "PS2Recomp",
     "platforms": [
+      "linux",
+      "steamdeck",
       "windows"
     ],
     "graphics": [
@@ -14158,12 +14168,12 @@
       {
         "id": "shining-force-exa",
         "tier": "ingame",
-        "source": "README: 0.7.2 Beta — Playable on Windows x64 at native 60 FPS with the Vulkan Geo renderer. See CHANGELOG.md for what's new. The game has not been fully tested from start to finish yet."
+        "source": "README: 0.7.7 Beta — Playable on Windows x64 (plus an Experimental Linux x64 / Steam Deck build) at native 60 FPS with full support for both USA (SLUS-21567) and Japan (SLPM-66646) releases. See CHANGELOG.md for what's new. The game has not been fully tested from start to finish yet."
       }
     ],
     "notes": {
-      "en": "Native Geo renderer (Vulkan 1.3) with 60 FPS, true widescreen/ultrawide, MSAA, draw distance scaling, save states, and in-game menu. Beta with full campaign verification still pending.",
-      "pt-br": "Renderizador Geo nativo (Vulkan 1.3) com 60 FPS, widescreen/ultrawide verdadeiro, MSAA, escalonamento de draw distance, save states e menu no jogo. Beta com verificação completa da campanha ainda pendente."
+      "en": "Native Geo renderer (Vulkan 1.2+) with 60 FPS, true widescreen/ultrawide, MSAA, draw distance scaling, save states, and in-game menu. Now includes experimental Linux/Steam Deck support; full campaign verification still pending.",
+      "pt-br": "Renderizador Geo nativo (Vulkan 1.2+) com 60 FPS, widescreen/ultrawide verdadeiro, MSAA, escalonamento de draw distance, save states e menu no jogo. Agora inclui suporte experimental para Linux/Steam Deck; verificação completa da campanha ainda pendente."
     }
   },
   {
@@ -14244,6 +14254,442 @@
     "notes": {
       "en": "Beta native PC port of the original PS2 God of War (NTSC-U SCUS-97399). Runs from start with sound, videos, 60 FPS on modern PCs (30 FPS mode for weaker hardware), save states, internal resolution up to 4x, upscalers (FSR 1, NIS), FXAA, ultrawide support. Uses custom Otavix PS2 engine; generates and compiles from user's ISO.",
       "pt-br": "Port nativo beta para PC do God of War original de PS2 (NTSC-U SCUS-97399). Roda do início com som, vídeos e 60 FPS em PCs modernos (modo 30 FPS para hardware mais fraco), save states, resolução interna até 4x, upscalers (FSR 1, NIS), FXAA e suporte a ultrawide. Usa motor PS2 Otavix próprio; gera e compila a partir da ISO do usuário."
+    }
+  },
+  {
+    "slug": "super-mario-3d-world-native",
+    "name": "Super Mario 3D World",
+    "repo": "SirWinstonChurchillTheFirst/super-mario-3d-world-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "cafe-recomp",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "super-mario-3d-world",
+        "tier": "ingame",
+        "source": "README: World 1-1 is played by script on the PC and on the console, at 60 frames/s on both"
+      }
+    ],
+    "notes": {
+      "en": "WIP static recomp of the Wii U original; reaches and plays through World 1-1 via scripted inputs (level not finished); runs at ~60 fps on PC and Batocera Linux box; requires own game dump.",
+      "pt-br": "Recompilação estática WIP do original de Wii U; chega e joga o World 1-1 via inputs scriptados (fase não terminada); roda a ~60 fps no PC e em Linux Batocera; requer dump próprio do jogo."
+    }
+  },
+  {
+    "slug": "mario-kart-8-native",
+    "name": "Mario Kart 8",
+    "repo": "SirWinstonChurchillTheFirst/mario-kart-8-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "cafe-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mario-kart-8",
+        "tier": "ingame",
+        "source": "README: races run at 59-60 frames/s on a Batocera console, no rainbow coins, no thump in the music"
+      }
+    ],
+    "notes": {
+      "en": "Wii U static recomp to native Linux/Windows; runs title, menus and full races (Mario Kart Stadium etc.) at near-60 fps on console hardware; memory usage now flat after recent fixes; requires own game dump and Mii resources.",
+      "pt-br": "Recompilação estática do Wii U para binário nativo em Linux/Windows; roda tela inicial, menus e corridas completas (Mario Kart Stadium etc.) a quase 60 fps em hardware de console; uso de memória agora estável após correções recentes; exige dump próprio do jogo e recursos de Mii."
+    }
+  },
+  {
+    "slug": "super-mario-maker-native",
+    "name": "Super Mario Maker",
+    "repo": "SirWinstonChurchillTheFirst/super-mario-maker-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "cafe-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "super-mario-maker",
+        "tier": "ingame",
+        "source": "README: Intro course plays, touching \"Bauen!\" opens the editor with its tutorial."
+      }
+    ],
+    "notes": {
+      "en": "Native port via static recompilation of the Wii U version; requires personal game dump; runs at full speed on PC and Batocera console; editor accessible but online features unavailable.",
+      "pt-br": "Port nativo via recompilação estática da versão de Wii U; requer dump próprio do jogo; roda em velocidade total no PC e console Batocera; editor acessível mas recursos online indisponíveis."
+    }
+  },
+  {
+    "slug": "mario-party-10-native",
+    "name": "Mario Party 10",
+    "repo": "SirWinstonChurchillTheFirst/mario-party-10-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "cafe-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mario-party-10",
+        "tier": "ingame",
+        "source": "README: PC: menus, Bonus games (Badminton), a Mario Party round on the first board with a minigame, 58-60 fps."
+      }
+    ],
+    "notes": {
+      "en": "Wii U port using Smash4PC base and custom module handling for 91 RPLs; requires personal game dump and Mii files; runs at 58-60 fps with Vulkan.",
+      "pt-br": "Port para Wii U usando base do Smash4PC e tratamento customizado para 91 RPLs; requer dump pessoal do jogo e arquivos de Mii; roda a 58-60 fps com Vulkan."
+    }
+  },
+  {
+    "slug": "mario-sonic-rio-2016-native",
+    "name": "Mario & Sonic at the Rio 2016 Olympic Games",
+    "repo": "SirWinstonChurchillTheFirst/mario-sonic-rio-2016-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "cafe-recomp",
+    "platforms": [
+      "linux"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mario-sonic-at-the-rio-2016-olympic-games",
+        "tier": "ingame",
+        "source": "README: An event works: a football duel played through on the PC and twice on the console (220 s and 280 s), no crash"
+      }
+    ],
+    "notes": {
+      "en": "WIP native port via static recompilation of Wii U PowerPC code; runs hub town, menus, and some events at 60 fps on Linux (and Batocera console) but not yet fully playable.",
+      "pt-br": "Port nativo em progresso via recompilação estática do código PowerPC do Wii U; roda cidade central, menus e alguns eventos a 60 fps no Linux (e console Batocera), mas ainda não é jogável por completo."
+    }
+  },
+  {
+    "slug": "mario-sonic-sochi-2014-native",
+    "name": "Mario & Sonic at the Sochi 2014 Olympic Winter Games",
+    "repo": "SirWinstonChurchillTheFirst/mario-sonic-sochi-2014-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "cafe-recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mario-sonic-at-the-sochi-2014-olympic-winter-games",
+        "tier": "ingame",
+        "source": "README: Menus, player count, MotionPlus calibration, tutorials and the Alpine downhill race run (PC: GeForce, console: Batocera on a Ryzen 3 4350GE / Vega 6 at 1280x720; menus 60 fps, race 30 fps on both)."
+      }
+    ],
+    "notes": {
+      "en": "Native port via static recompilation of the Wii U version (urals.rpx). Builds from user's own game dump. Supports Wii Remote emulation. Currently reaches gameplay in at least one event.",
+      "pt-br": "Port nativo via recompilação estática da versão de Wii U (urals.rpx). Compila a partir do dump do jogo do usuário. Suporta emulação de Wii Remote. Atualmente chega à jogabilidade em pelo menos uma prova."
+    }
+  },
+  {
+    "slug": "super-mario-bros-lost-levels-native",
+    "name": "Super Mario Bros.: The Lost Levels (Wii U Virtual Console)",
+    "repo": "SirWinstonChurchillTheFirst/super-mario-bros-lost-levels-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "cafe-recomp",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "super-mario-bros-the-lost-levels-wii-u-virtual-console",
+        "tier": "ingame",
+        "source": "README: Status (22 November 2026): playable, native on a Batocera console at 60 frames/s"
+      }
+    ],
+    "notes": {
+      "en": "WIP repository with build scripts and patches only; requires user's own unpacked Wii U dump. Runs at 60 fps on PC and Batocera mini PC with sound and saves working.",
+      "pt-br": "Repositório em andamento com apenas scripts de build e patches; requer dump descompactado do Wii U do usuário. Roda a 60 fps em PC e mini PC Batocera com som e saves funcionando."
+    }
+  },
+  {
+    "slug": "pokemon-x-native",
+    "name": "Pokémon X",
+    "repo": "SirWinstonChurchillTheFirst/pokemon-x-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "3dsrecomp",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "pokemon-x",
+        "tier": "ingame",
+        "source": "README: This was put together and tested in one evening (17 November 2026). It starts, plays into the game and saves; nobody has played it through."
+      }
+    ],
+    "notes": {
+      "en": "Beta static recomp of Pokémon X (3DS) using Bergamota runtime; tested to early gameplay and saving with performance fixes for stutter; Vulkan renderer; bring your own decrypted ROM.",
+      "pt-br": "Beta de recompilação estática de Pokémon X (3DS) usando runtime Bergamota; testado até o início do jogo e salvamento com correções de performance para travamentos; renderizador Vulkan; traga seu próprio ROM descriptografado."
+    }
+  },
+  {
+    "slug": "smrpg-recompiled",
+    "name": "Super Mario RPG Recompiled",
+    "repo": "ElKiro1311/smrpg-recompiled",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "LASRecomp",
+    "platforms": [
+      "windows",
+      "android"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "super-mario-rpg",
+        "tier": "playable",
+        "source": "README: It plays from start to finish in everything tested: movies, title screen, menus, exploring, battles, saving and loading, and areas from all over the map."
+      }
+    ],
+    "notes": {
+      "en": "Port of the 2023 Nintendo Switch remake (v1.0.0); supports ultrawide, up to 8K, HDR, 240 FPS, FSR with frame generation, and HD textures. Beta with installer and RecompLauncher support.",
+      "pt-br": "Port do remake de 2023 do Nintendo Switch (v1.0.0); suporta ultrawide, até 8K, HDR, 240 FPS, FSR com frame generation e texturas HD. Beta com instalador e suporte ao RecompLauncher."
+    }
+  },
+  {
+    "slug": "uc2-linux",
+    "name": "Unreal Championship 2 Linux",
+    "repo": "linuxopt/uc2-linux",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "xrecomp",
+    "platforms": [
+      "linux"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "unreal-championship-2-the-liandri-conflict",
+        "tier": "playable",
+        "source": "README: The whole game, natively on Linux: story mode (the tournament ladder), Instant Action, every game type, every arena and character on the disc, and saves."
+      }
+    ],
+    "notes": {
+      "en": "Full native Linux port via static recompilation with extensive modern graphics options (FSR, SSAO, widescreen, high FOV), online multiplayer via lobby server, HD texture support, and built-in cheats. Requires the user's own Xbox disc image.",
+      "pt-br": "Port nativo completo para Linux via recompilação estática, com opções gráficas modernas extensas (FSR, SSAO, widescreen, FOV amplo), multiplayer online via servidor de lobby, suporte a texturas HD e cheats integrados. Requer a imagem do disco Xbox do usuário."
+    }
+  },
+  {
+    "slug": "sonic-the-fighters-recomp",
+    "name": "Sonic the Fighters Recomp",
+    "repo": "ZinexDa/sonic-the-fighters-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "sonic-the-fighters",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "v1.0 static recomp of the Xbox 360 XBLA version with custom PC and Android launchers, widescreen support, resolution overrides, and Vulkan rendering; online netplay planned for v1.1.",
+      "pt-br": "Recompilação estática v1.0 da versão Xbox 360 XBLA com launchers personalizados para PC e Android, suporte a widescreen, overrides de resolução e renderização Vulkan; netplay online planejado para v1.1."
+    }
+  },
+  {
+    "slug": "watchdogs-nx",
+    "name": "Watch Dogs NX",
+    "repo": "itsv1eds/watchdogs-nx",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "deko3d"
+    ],
+    "games": [
+      {
+        "id": "watch-dogs",
+        "tier": "ingame",
+        "source": "README: Campaign intro and interactive mission prompts reached; dark 3D rendering and ~5–7 FPS in Run 011 remain unresolved"
+      }
+    ],
+    "notes": {
+      "en": "Experimental Xbox 360 to Switch static recompilation; reaches menus, audio, cutscenes and mission triggers on hardware but 3D rendering is dark and framerate low; no binary releases.",
+      "pt-br": "Recompilação estática experimental de Xbox 360 para Switch; chega a menus, áudio, cutscenes e gatilhos de missões no hardware, mas a renderização 3D está escura e o framerate baixo; sem releases binárias."
+    }
+  },
+  {
+    "slug": "mgstts-nx",
+    "name": "MGSTTS-nx",
+    "repo": "ramonDias07/MGSTTS-nx",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "DolRecomp",
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "Deko3D"
+    ],
+    "games": [
+      {
+        "id": "metal-gear-solid-the-twin-snakes",
+        "tier": "wip",
+        "source": "README: Ainda não é jogável."
+      }
+    ],
+    "notes": {
+      "en": "WIP static recomp of the PAL GameCube version to Switch; reaches gameplay at ~42% speed but missing textures/effects and currently stuck in a stream loop. Built from own PAL discs; no releases.",
+      "pt-br": "Port em desenvolvimento via recompilação estática da versão PAL de GameCube para Switch; chega ao gameplay a ~42% da velocidade mas faltam texturas/efeitos e trava em loop de stream. Compilado dos próprios discos PAL; sem releases."
+    }
+  },
+  {
+    "slug": "rb2recomp",
+    "name": "Rock Band 2 Recomp",
+    "repo": "ElGuslml/RB2Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "rock-band-2",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Native Windows port of the 2008 Xbox 360 rhythm game with full instrument support (guitars, drums, mic), ultrawide, high FPS, DLC, achievements, and launcher-based install from user ISO. Built with ReXGlue and NativeXRenderer.",
+      "pt-br": "Port nativo para Windows do jogo de ritmo de 2008 para Xbox 360 com suporte completo a instrumentos (guitarras, bateria, microfone), ultrawide, alto FPS, DLC, conquistas e instalador via ISO do usuário. Feito com ReXGlue e NativeXRenderer."
+    }
+  },
+  {
+    "slug": "native-tactics",
+    "name": "Native Tactics",
+    "repo": "nativetactics/native-tactics",
+    "upstream": null,
+    "kind": "port",
+    "technique": "runtime",
+    "toolchain": "nxnative",
+    "platforms": [
+      "macos"
+    ],
+    "graphics": [
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "mario-rabbids-kingdom-battle",
+        "tier": "ingame",
+        "source": "README: Mario + Rabbids Kingdom Battle profile & custom PC controls are still under active testing (especially rare screens, DLC edge cases, P2 DualSense)."
+      }
+    ],
+    "notes": {
+      "en": "Launcher for building standalone Mac apps (Metal 4) from user-owned Switch/Switch 2 dumps; currently testing Mario + Rabbids Kingdom Battle at 60 fps 1080p with mouse/keyboard/DualSense support.",
+      "pt-br": "Launcher que constrói apps nativos para Mac (Metal 4) a partir de dumps de Switch/Switch 2 do usuário; atualmente em testes com Mario + Rabbids Kingdom Battle a 60 fps em 1080p com suporte a mouse/teclado/DualSense."
+    }
+  },
+  {
+    "slug": "xenosaga-trilogy-port",
+    "name": "Xenosaga Trilogy Port",
+    "repo": "xenosagaport/xenosaga-trilogy-port",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "xenosaga-episode-i-der-wille-zur-macht",
+        "tier": "ingame",
+        "source": "README: Xenosaga Episode I: Der Wille zur Macht | playable | 1 (SLUS-20469)"
+      },
+      {
+        "id": "xenosaga-episode-ii-jenseits-von-gut-und-bose",
+        "tier": "ingame",
+        "source": "README: Xenosaga Episode II: Jenseits von Gut und Böse | playable, in testing | 2 (SLUS-20892, SLUS-21133)"
+      },
+      {
+        "id": "xenosaga-episode-iii-also-sprach-zarathustra",
+        "tier": "intro",
+        "source": "README: Xenosaga Episode III: Also sprach Zarathustra | coming soon | 2 (SLUS-21389, SLUS-21417)"
+      }
+    ],
+    "notes": {
+      "en": "AI-assisted native Linux port (AppImage + launcher) of the full PS2 Xenosaga trilogy from OpokXeno decompilations; supports widescreen, custom movies, HD textures, control remapping, and PCSX2 save import; Episode III is coming soon.",
+      "pt-br": "Port nativo para Linux (AppImage + launcher) da trilogia Xenosaga do PS2, feito com ajuda de IA a partir das decompilações OpokXeno; suporta widescreen nativo, filmes customizados, texturas HD, remapeamento de controles e importação de saves do PCSX2; Episódio III está em breve."
     }
   }
 ]

@@ -2710,5 +2710,95 @@
     "title": "Donkey Kong Bananza",
     "console": "switch",
     "titleIds": []
+  },
+  {
+    "id": "super-mario-3d-world",
+    "title": "Super Mario 3D World",
+    "console": "wiiu",
+    "titleIds": []
+  },
+  {
+    "id": "mario-kart-8",
+    "title": "Mario Kart 8",
+    "console": "wiiu",
+    "titleIds": []
+  },
+  {
+    "id": "super-mario-maker",
+    "title": "Super Mario Maker",
+    "console": "wiiu",
+    "titleIds": []
+  },
+  {
+    "id": "mario-party-10",
+    "title": "Mario Party 10",
+    "console": "wiiu",
+    "titleIds": []
+  },
+  {
+    "id": "mario-sonic-at-the-rio-2016-olympic-games",
+    "title": "Mario & Sonic at the Rio 2016 Olympic Games",
+    "console": "wiiu",
+    "titleIds": []
+  },
+  {
+    "id": "mario-sonic-at-the-sochi-2014-olympic-winter-games",
+    "title": "Mario & Sonic at the Sochi 2014 Olympic Winter Games",
+    "console": "wiiu",
+    "titleIds": []
+  },
+  {
+    "id": "super-mario-bros-the-lost-levels-wii-u-virtual-console",
+    "title": "Super Mario Bros.: The Lost Levels (Wii U Virtual Console)",
+    "console": "wiiu",
+    "titleIds": []
+  },
+  {
+    "id": "pokemon-x",
+    "title": "Pokémon X",
+    "console": "3ds",
+    "titleIds": []
+  },
+  {
+    "id": "super-mario-rpg",
+    "title": "Super Mario RPG",
+    "console": "switch",
+    "titleIds": []
+  },
+  {
+    "id": "sonic-the-fighters",
+    "title": "Sonic the Fighters",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "watch-dogs",
+    "title": "Watch Dogs",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "metal-gear-solid-the-twin-snakes",
+    "title": "Metal Gear Solid: The Twin Snakes",
+    "console": "gamecube",
+    "titleIds": []
+  },
+  {
+    "id": "rock-band-2",
+    "title": "Rock Band 2",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "xenosaga-episode-i-der-wille-zur-macht",
+    "title": "Xenosaga Episode I: Der Wille zur Macht",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "xenosaga-episode-ii-jenseits-von-gut-und-bose",
+    "title": "Xenosaga Episode II: Jenseits von Gut und Böse",
+    "console": "ps2",
+    "titleIds": []
   }
 ]

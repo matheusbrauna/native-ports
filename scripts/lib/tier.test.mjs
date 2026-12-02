@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { guardPlayable, hasCompletionSignal } from "./text.mjs";
+import { guardPlayable, hasCompletionSignal, hasStatusSignal } from "./text.mjs";
 
 const COMPLETION = [
   "The entire game is playable on a real Switch, but the port is not finished",
@@ -76,4 +76,47 @@ test("other proposed tiers pass through", () => {
   assert.equal(guardPlayable("ingame", "It runs at 60 fps.", "wip"), "ingame");
   assert.equal(guardPlayable("unrated", "The entire game is playable", "playable"), "unrated");
   assert.equal(guardPlayable("wip", "can be beaten"), "wip");
+});
+
+const STATUS = [
+  "The front end, story mode and System Link deathmatch have been played.",
+  "title, profiles, Story (all 10 levels load and play, Siberia played through), Story co-op, Arcade League, Challenge, MapMaker, options, bonus trailer, memory card, sound",
+  "Story (all 10 levels load and play, Siberia played through)",
+  "It boots, plays the cinematics and goes through the menus into the levels.",
+  "Playable from boot to races, story mode and 4-player Free Race, with sound.",
+  "Jogável, em desenvolvimento. O jogo inicia, chega ao gameplay e passa pelos primeiros capítulos.",
+  "The screen stays black; not playable",
+  "This project is a work-in-progress, and while it is in playable state, you might experience bugs and crashes!",
+  "Version 0.6.2, released.",
+  "versão 1.0 lançada",
+  "Gravity Rush 2 rodando no PC com imagem, som e controle, a 30 FPS estáveis.",
+  "Jogo livre logo depois da criação do personagem, andando e correndo pelas ruas.",
+  "release 0.7.1",
+  "v1.0 stable",
+  "Description: experimental",
+  "do início ao fim",
+  "alpha",
+  "in-game",
+  "fase 2",
+];
+
+const NOT_STATUS = [
+  "The PS2 classic, recompiled into a real PC game. No emulator.",
+  "README: The PS2 classic, recompiled into a real PC game. No emulator.",
+  "Halo 2 for the original Xbox, statically recompiled into a native Mac game. No emulator.",
+  "EA's SSX, running natively on Windows and Linux — up to 300 fps, up to 4K, no emulator.",
+  "It runs at 60 fps.",
+  "O jogo roda a 30 fps.",
+  "Locked 60 FPS (deck-576p, zero stutters)",
+  "60 FPS native Linux/SteamOS",
+  "A Nintendo Switch homebrew port (.nro) of Bomberman 64: Recompiled.",
+  "you need the full game files",
+  "the whole game is compiled to AArch64 code",
+];
+
+test("a status quote says how the game stands", () => {
+  for (const quote of STATUS) assert.equal(hasStatusSignal(quote), true, quote);
+  for (const quote of NOT_STATUS) assert.equal(hasStatusSignal(quote), false, quote);
+  assert.equal(hasStatusSignal(null), false);
+  assert.equal(hasStatusSignal(undefined), false);
 });

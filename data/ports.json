@@ -9132,7 +9132,7 @@
       {
         "id": "timesplitters-2-ps2",
         "tier": "ingame",
-        "source": "README: It is built into the game and the launcher, so you can play online the minute the setup is done."
+        "source": "README: Every function mapped, all story levels compared with PCSX2, the turret bug fixed and every special tested with classic controls, modern aiming and mouse."
       }
     ],
     "notes": {
@@ -9719,7 +9719,7 @@
       {
         "id": "timesplitters-2-ps2",
         "tier": "ingame",
-        "source": "README: It is built into the game and the launcher, so you can play online the minute the setup is done."
+        "source": "README: Every function mapped, all story levels compared with PCSX2, the turret bug fixed and every special tested with classic controls, modern aiming and mouse."
       }
     ],
     "notes": {
@@ -12516,8 +12516,8 @@
     "games": [
       {
         "id": "halo-2",
-        "tier": "ingame",
-        "source": "README: Edit a multiplayer map in game as the monitor and save it as a map package. Firefight throws waves of the campaign's AI at you on multiplayer maps."
+        "tier": "unrated",
+        "source": null
       }
     ],
     "notes": {

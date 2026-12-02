@@ -534,5 +534,13 @@
   {
     "repo": "ch1ppyone/shuffle-recomp",
     "reason": "Triage accepted it, but: Tier \"playable\" for Sonic Shuffle cites a quote that is not in the README: \"✅ Playable\""
+  },
+  {
+    "repo": "fabegalo/ps3-native",
+    "reason": "Triage accepted it, but: Tier \"ingame\" for El Chavo Kart cites a quote that is not in the README: \"The local EL CHAVO KART (BLUS31198, 01.00) session reaches the original PPU CRT/static constructors, original SFO metada\""
+  },
+  {
+    "repo": "zwaetschge/theforest-android",
+    "reason": "Triage accepted it, but: Console \"pc\" is a Windows original; daily triage does not add it (The Forest)"
   }
 ]

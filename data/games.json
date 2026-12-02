@@ -2800,5 +2800,113 @@
     "title": "Xenosaga Episode II: Jenseits von Gut und Böse",
     "console": "ps2",
     "titleIds": []
+  },
+  {
+    "id": "pokemon-omega-ruby",
+    "title": "Pokémon Omega Ruby",
+    "console": "3ds",
+    "titleIds": []
+  },
+  {
+    "id": "pokemon-alpha-sapphire",
+    "title": "Pokémon Alpha Sapphire",
+    "console": "3ds",
+    "titleIds": []
+  },
+  {
+    "id": "pokemon-ultra-sun",
+    "title": "Pokémon Ultra Sun",
+    "console": "3ds",
+    "titleIds": []
+  },
+  {
+    "id": "pokemon-ultra-moon",
+    "title": "Pokémon Ultra Moon",
+    "console": "3ds",
+    "titleIds": []
+  },
+  {
+    "id": "god-of-war-sons-of-sparta",
+    "title": "God of War: Sons of Sparta",
+    "console": "ps4",
+    "titleIds": []
+  },
+  {
+    "id": "spyro-the-dragon",
+    "title": "Spyro the Dragon",
+    "console": "ps1",
+    "titleIds": []
+  },
+  {
+    "id": "spyro-2-riptos-rage",
+    "title": "Spyro 2: Ripto's Rage!",
+    "console": "ps1",
+    "titleIds": []
+  },
+  {
+    "id": "spyro-year-of-the-dragon",
+    "title": "Spyro: Year of the Dragon",
+    "console": "ps1",
+    "titleIds": []
+  },
+  {
+    "id": "timesplitters-future-perfect",
+    "title": "TimeSplitters: Future Perfect",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "mischief-makers",
+    "title": "Mischief Makers",
+    "console": "n64",
+    "titleIds": []
+  },
+  {
+    "id": "call-of-duty-world-at-war",
+    "title": "Call of Duty: World at War",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "call-of-duty-black-ops-iii",
+    "title": "Call of Duty: Black Ops III",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "gran-turismo-4",
+    "title": "Gran Turismo 4",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "fight-night-champion",
+    "title": "Fight Night Champion",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "lost-planet-3",
+    "title": "Lost Planet 3",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "the-king-of-fighters-xi",
+    "title": "The King of Fighters XI",
+    "console": "naomi2",
+    "titleIds": []
+  },
+  {
+    "id": "biohazard-outbreak-file-1",
+    "title": "Biohazard Outbreak File #1",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "biohazard-outbreak-file-2",
+    "title": "Biohazard Outbreak File #2",
+    "console": "ps2",
+    "titleIds": []
   }
 ]

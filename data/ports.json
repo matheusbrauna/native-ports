@@ -482,8 +482,8 @@
     "games": [
       {
         "id": "the-last-guardian",
-        "tier": "wip",
-        "source": "README: aims to bring the game to PC; check that a release explicitly supports it"
+        "tier": "unrated",
+        "source": null
       }
     ],
     "notes": {
@@ -4313,7 +4313,7 @@
       {
         "id": "tomodachi-life-living-the-dream",
         "tier": "ingame",
-        "source": "README: The island tour, naming the island, creating Miis (by questions or in the editor), with sound"
+        "source": "README: Playable on the Mac with sound. The island tour, island name and Mii creation work; see Known issues. On an iPad it starts and runs; not played through yet"
       }
     ],
     "notes": {
@@ -7641,7 +7641,7 @@
       {
         "id": "valkyrie-profile-2-silmeria",
         "tier": "ingame",
-        "source": "README: Rest of the game"
+        "source": "README: Chapters 1 and 2 played through on the runner (2026-12-01), from the Lost Forest to the world map and Coriander; chapter 3 through the Serdberg Mountain Ruins to Villnore, the Audoula Temple, Kalstad, the Surts Volcano Caverns, Crell Monferaigne, the Crawsus Forest Ruins, the Dragonscrypt and the Palace of the Venerated Dragon (chapter 3 complete); chapter 4 through the fall of Dipan to its end."
       }
     ],
     "notes": {
@@ -7789,8 +7789,8 @@
     "games": [
       {
         "id": "kamen-rider-memory-of-heroez",
-        "tier": "playable",
-        "source": "README: ✅ Bisa dimainkan"
+        "tier": "unrated",
+        "source": null
       },
       {
         "id": "kamen-rider-climax-fighters",
@@ -8424,7 +8424,7 @@
       {
         "id": "ssx-2012",
         "tier": "ingame",
-        "source": "README: EA's SSX, running natively on Windows and Linux — up to 300 fps, up to 4K, no emulator."
+        "source": "README: playing through every region to find bugs"
       }
     ],
     "notes": {
@@ -9132,7 +9132,7 @@
       {
         "id": "timesplitters-2-ps2",
         "tier": "ingame",
-        "source": "README: The PS2 classic, recompiled into a real PC game. No emulator."
+        "source": "README: It is built into the game and the launcher, so you can play online the minute the setup is done."
       }
     ],
     "notes": {
@@ -9719,7 +9719,7 @@
       {
         "id": "timesplitters-2-ps2",
         "tier": "ingame",
-        "source": "README: The PS2 classic, recompiled into a real PC game. No emulator."
+        "source": "README: It is built into the game and the launcher, so you can play online the minute the setup is done."
       }
     ],
     "notes": {
@@ -12517,7 +12517,7 @@
       {
         "id": "halo-2",
         "tier": "ingame",
-        "source": "README: Halo 2 for the original Xbox, statically recompiled into a native Mac game. No emulator."
+        "source": "README: Edit a multiplayer map in game as the monitor and save it as a map package. Firefight throws waves of the campaign's AI at you on multiplayer maps."
       }
     ],
     "notes": {
@@ -13385,13 +13385,13 @@
       },
       {
         "id": "ea-sports-ufc-4",
-        "tier": "ingame",
-        "source": "README: Locked 60 FPS (deck-576p, zero stutters)"
+        "tier": "unrated",
+        "source": null
       },
       {
         "id": "ea-sports-ufc-3",
-        "tier": "ingame",
-        "source": "README: 60 FPS native Linux/SteamOS"
+        "tier": "unrated",
+        "source": null
       }
     ],
     "notes": {
@@ -14987,7 +14987,7 @@
       {
         "id": "call-of-duty-black-ops-iii",
         "tier": "ingame",
-        "source": "README: Zombies: Shadows of Evil ✅ 59.7 FPS on the Flip 2, 103.5 on the Thor"
+        "source": "README: on Windows all 16 maps and every mode the 360 has load and play; on the phones only Combine, Spire and Rise were played"
       }
     ],
     "notes": {

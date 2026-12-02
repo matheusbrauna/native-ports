@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import { test } from "node:test";
-import { guardPlayable, hasCompletionSignal, hasStatusSignal } from "./text.mjs";
+import { guardPlayable, hasCompletionSignal, hasStatusSignal, quoteOf } from "./text.mjs";
 
 const COMPLETION = [
   "The entire game is playable on a real Switch, but the port is not finished",
@@ -119,4 +120,16 @@ test("a status quote says how the game stands", () => {
   for (const quote of NOT_STATUS) assert.equal(hasStatusSignal(quote), false, quote);
   assert.equal(hasStatusSignal(null), false);
   assert.equal(hasStatusSignal(undefined), false);
+});
+
+test("every catalog source says how the game stands", async () => {
+  const ports = JSON.parse(await readFile(new URL("../../data/ports.json", import.meta.url), "utf8"));
+  const failures = [];
+  for (const port of ports) {
+    for (const game of port.games ?? []) {
+      if (game.source == null) continue;
+      if (!hasStatusSignal(quoteOf(game.source))) failures.push(`${port.slug} / ${game.id}: ${game.source}`);
+    }
+  }
+  assert.deepEqual(failures, []);
 });

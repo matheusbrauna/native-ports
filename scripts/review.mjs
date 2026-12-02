@@ -7,14 +7,15 @@
 // quote that later disappears is always flagged. Older entries cite the README in summary rather than
 // verbatim; for those it keeps the README's blob sha from when it was last judged current, and only a
 // different README is flagged. A first sight of a summary just records that sha. The code applies a draft only
-// when it passes the same checks as triage.mjs; anything else is reported for a person.
+// when it passes the same checks as triage.mjs. A new status quote that does not say how the game stands
+// is not applied: the entry keeps its tier and source, and the port is reported for a person.
 // Unavailable and archived repos are only reported: removing an entry is a person's call.
 // Env: GITHUB_TOKEN, LLM_* (optional, see lib/llm.mjs).
 // Usage: node scripts/review.mjs [--limit 10] [--report review.md]
 import { readFile, writeFile } from "node:fs/promises";
 import { PLATFORMS, checkPort } from "./lib/schema.mjs";
 import { askJson, llmConfigured, TIER_RULES } from "./lib/llm.mjs";
-import { guardPlayable, quoteIn, quoteOf, unmark } from "./lib/text.mjs";
+import { guardPlayable, hasStatusSignal, quoteIn, quoteOf, unmark } from "./lib/text.mjs";
 
 const args = process.argv.slice(2);
 const opt = (name, fallback) => (args.includes(name) ? args[args.indexOf(name) + 1] : fallback);
@@ -73,11 +74,18 @@ function revise(port, answer, readme) {
       Object.assign(g, { tier: "unrated", source: null });
     } else {
       if (!quoteIn(d.quote, readme)) return { problem: `Tier "${d.tier}" for ${titleOf(g.id)} cites a quote that is not in the README: "${String(d.quote).slice(0, 120)}"` };
+      const source = `README: ${unmark(d.quote)}`;
+      // The line can be in the README and still be a tagline. Replacing the status quote
+      // with one that never says how the game stands is refused; tier and source stay.
+      if (source !== g.source && !hasStatusSignal(d.quote)) {
+        const shown = String(d.quote).replace(/\s+/g, " ").slice(0, 120);
+        return { problem: `new status quote has no status signal for ${titleOf(g.id)}: "${shown}"` };
+      }
       // Never raise a tier to playable on a quote that does not say the game can be finished.
       // A lower tier stays; playable with no completion signal drops to ingame.
       const tier = guardPlayable(d.tier, d.quote, g.tier);
       if (tier === "unrated") Object.assign(g, { tier: "unrated", source: null });
-      else Object.assign(g, { tier, source: `README: ${unmark(d.quote)}` });
+      else Object.assign(g, { tier, source });
     }
   }
   // A list with the same items in another order is not a change.

@@ -5,8 +5,8 @@
 //
 // The model only returns JSON. The code decides what is written: it checks every entry against
 // the same rules as validate-data.mjs, sets repo, slug, kind and upstream from the GitHub API, and
-// keeps a tier only when its quote appears in the README. READMEs are third-party text, so a
-// README that steers the model can at worst produce an entry the reviewer sees in the diff.
+// keeps a tier only when its quote appears in the README and says how the game stands.
+// READMEs are third-party text, so a README that steers the model can at worst produce an entry the reviewer sees in the diff.
 //
 // Env: LLM_BASE_URL (OpenAI-compatible, e.g. https://host/v1), LLM_API_KEY, LLM_MODEL, GITHUB_TOKEN.
 // Usage: node scripts/triage.mjs --candidates candidates.json [--limit 20] [--report triage.md] [--decisions triage.json]
@@ -15,7 +15,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { CONSOLES, PLATFORMS, TIERS, TECHNIQUES, checkGame, checkPort, slugify } from "./lib/schema.mjs";
 import { askJson, llmConfigured, TIER_RULES } from "./lib/llm.mjs";
-import { guardPlayable, plain, quoteIn, unmark } from "./lib/text.mjs";
+import { guardPlayable, hasStatusSignal, plain, quoteIn, unmark } from "./lib/text.mjs";
 
 const args = process.argv.slice(2);
 const opt = (name, fallback) => (args.includes(name) ? args[args.indexOf(name) + 1] : fallback);
@@ -130,6 +130,8 @@ function buildEntry(repo, entry, readme) {
     if (tier !== "unrated") {
       const quote = typeof g.quote === "string" ? g.quote.trim() : "";
       if (!quoteIn(quote, readme)) return { problem: `Tier "${tier}" for ${g.title} cites a quote that is not in the README: "${quote.slice(0, 120)}"` };
+      // A quote with no status in it cannot support a tier. The candidate waits for a person.
+      if (!hasStatusSignal(quote)) return { problem: `new status quote has no status signal for ${g.title ?? "unknown game"}: "${quote.replace(/\s+/g, " ").slice(0, 120)}"` };
       // "playable" without a sentence that says the game can be finished is ingame.
       tier = guardPlayable(tier, quote);
       source = `README: ${unmark(quote)}`;

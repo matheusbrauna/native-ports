@@ -2187,12 +2187,12 @@
       {
         "id": "infamous-second-son",
         "tier": "ingame",
-        "source": "README: Jogável, em desenvolvimento. O jogo inicia, chega ao gameplay e passa pelos primeiros capítulos, mas o desempenho ainda é instável (20–30 FPS típicos numa RTX 2060) e há falhas de imagem conhecidas."
+        "source": "README: Playable, in development. Both games boot, reach gameplay and can be played through, with known graphics glitches left."
       }
     ],
     "notes": {
-      "en": "Native PS4 runtime port of inFAMOUS Second Son for Linux and Windows using Vulkan, featuring custom motion sensor and touchpad controls alongside a Qt launcher.",
-      "pt-br": "Port nativo via runtime do PS4 de inFAMOUS Second Son para Linux e Windows com Vulkan, trazendo emulação de sensor de movimento e touchpad, além de launcher em Qt."
+      "en": "Native PS4 runtime port of inFAMOUS Second Son (and First Light) for Linux and Windows using Vulkan; now states both are playable through with graphics glitches remaining, plus a built-in benchmark, launcher with mods/trophies, ultrawide support, and many fixes.",
+      "pt-br": "Port nativo via runtime do PS4 de inFAMOUS Second Son (e First Light) para Linux e Windows com Vulkan; agora declara que ambos são jogáveis até o fim com glitches gráficos restantes, mais benchmark integrado, launcher com mods/troféus, suporte a ultrawide e muitas correções."
     }
   },
   {
@@ -4122,12 +4122,12 @@
       {
         "id": "dead-or-alive-2-ultimate",
         "tier": "ingame",
-        "source": "README: Story, Watch and the attract demo play in development runs on every stage, but many modes and characters have not been tried."
+        "source": "README: This is an alpha. Story, Watch and the attract demo play on every stage, but many modes and characters have not been played through yet."
       }
     ],
     "notes": {
-      "en": "Native Xbox port of Dead or Alive 2 Ultimate built via static recompilation using xboxrecomp. Supports Windows, macOS, Linux, and Steam Deck with Direct3D 11, Metal, and Vulkan rendering.",
-      "pt-br": "Port nativo do Xbox de Dead or Alive 2 Ultimate criado via recompilação estática com xboxrecomp. Suporta Windows, macOS, Linux e Steam Deck com renderização em Direct3D 11, Metal e Vulkan."
+      "en": "Native Xbox port of Dead or Alive 2 Ultimate via static recompilation with xboxrecomp. Now features online play with rollback netcode, up to 4K widescreen, full unlocks, jukebox, mods, and Steam Deck support; still alpha with many modes untested.",
+      "pt-br": "Port nativo do Xbox de Dead or Alive 2 Ultimate via recompilação estática com xboxrecomp. Agora inclui jogo online com rollback netcode, até 4K em widescreen, todos os desbloqueios, jukebox, mods e suporte a Steam Deck; ainda em alpha com muitos modos não testados."
     }
   },
   {
@@ -9132,12 +9132,12 @@
       {
         "id": "timesplitters-2-ps2",
         "tier": "ingame",
-        "source": "README: title, profiles, Story (all 10 levels load and play, Siberia played through), Story co-op, Arcade League, Challenge, MapMaker, options, bonus trailer, memory card, sound"
+        "source": "README: The PS2 classic, recompiled into a real PC game. No emulator."
       }
     ],
     "notes": {
-      "en": "Now a mature native recompilation (Crystal Cut 1.4.4) with online lobbies, 4-player Story co-op, restored cut content, Weak PC optimizations, and launcher support for Windows, Linux, and Steam Deck.",
-      "pt-br": "Agora uma recompilação nativa madura (Crystal Cut 1.4.4) com lobbies online, co-op da história para 4 jogadores, conteúdo cortado restaurado, otimizações para PCs fracos e launcher para Windows, Linux e Steam Deck."
+      "en": "Mature native recompilation (Crystal Cut 1.4.5.1) with online lobbies and 4-player Story co-op, restored cut content from the disc, Weak PC optimizations, and a launcher for Windows, Linux and Steam Deck; a full rework is in progress.",
+      "pt-br": "Recompilação nativa madura (Crystal Cut 1.4.5.1) com lobbies online e co-op da história para 4 jogadores, conteúdo cortado restaurado do disco, otimizações para PCs fracos e launcher para Windows, Linux e Steam Deck; uma reformulação completa está em andamento."
     }
   },
   {
@@ -9719,12 +9719,12 @@
       {
         "id": "timesplitters-2-ps2",
         "tier": "ingame",
-        "source": "README: Story (all 10 levels load and play, Siberia played through)"
+        "source": "README: The PS2 classic, recompiled into a real PC game. No emulator."
       }
     ],
     "notes": {
-      "en": "Now a full native recompilation with online lobbies, server browser, 4-player Story co-op, restored cut content, 60 FPS lock, true widescreen, and runs on weak PCs too.",
-      "pt-br": "Agora uma recompilação nativa completa com lobbies online, navegador de servidores, co-op da história para 4 jogadores, conteúdo cortado restaurado, travado em 60 FPS, widescreen real e roda em PCs fracos também."
+      "en": "Now a full native recompilation (Crystal Cut) with online lobbies, server browser, 4-player Story co-op, restored cut content from the disc, 60 FPS lock, true widescreen, and runs on weak PCs too; a full rework is underway.",
+      "pt-br": "Agora uma recompilação nativa completa (Crystal Cut) com lobbies online, navegador de servidores, co-op da história para 4 jogadores, conteúdo cortado restaurado do disco, travado em 60 FPS, widescreen real e roda em PCs fracos também; uma reformulação completa está em andamento."
     }
   },
   {
@@ -12269,7 +12269,7 @@
       {
         "id": "the-legend-of-zelda-ocarina-of-time",
         "tier": "ingame",
-        "source": "README: Version 0.6.2, released. The game boots, plays and saves; frame interpolation, widescreen and the redrawn interface are in; ray traced lighting, saved moments, the free camera and controller support are in."
+        "source": "README: Version 0.6.3, released. The game boots, plays and saves; frame interpolation, widescreen and the redrawn interface are in; ray traced lighting, saved moments, the free camera and controller support are in. Upgraded textures are being worked on next."
       }
     ],
     "notes": {
@@ -12450,19 +12450,19 @@
     "technique": "recomp",
     "toolchain": "N64Recomp",
     "platforms": [
-      "switch"
+      "arm"
     ],
     "graphics": [],
     "games": [
       {
         "id": "pokemon-stadium",
-        "tier": "playable",
-        "source": "README: Dá para jogar o jogo inteiro, incluindo a GB Tower."
+        "tier": "ingame",
+        "source": "README: beta: jogo completo, Transfer Pak e GB Tower"
       }
     ],
     "notes": {
-      "en": "Beta port of the US N64 version to New 3DS; full game including GB Tower is playable with real saves, stereo 3D, and Transfer Pak support. Runs on New 3DS hardware only.",
-      "pt-br": "Port beta da versão americana de N64 para New 3DS; o jogo inteiro, incluindo a GB Tower, é jogável com saves reais, 3D estereoscópico e suporte a Transfer Pak. Roda apenas em New 3DS."
+      "en": "N64 to native New 3DS ports via static recompilation; Pokémon Stadium 2 is a beta with the full game, Transfer Pak and GB Tower supported, while Mischief Makers is only tested up to stage 1. Runs exclusively on New 3DS/2DS XL hardware.",
+      "pt-br": "Ports nativos de N64 para New 3DS via recompilação estática; Pokémon Stadium 2 é beta com jogo completo, Transfer Pak e GB Tower suportados, enquanto Mischief Makers foi testado apenas até a fase 1. Roda exclusivamente em hardware New 3DS/2DS XL."
     }
   },
   {
@@ -12834,12 +12834,12 @@
       {
         "id": "xenogears",
         "tier": "playable",
-        "source": "README: The main story is playable from New Game through the credits, and the current release fixes a known late-game freeze by default."
+        "source": "README: The full game is playable on both discs, from New Game through the credits."
       }
     ],
     "notes": {
-      "en": "Built from matching decompilation; supports both discs; widescreen, HD textures, 60 fps with motion smoothing, packs, map viewer; Linux/Windows releases, Android in development.",
-      "pt-br": "Construído a partir de descompilação correspondente; suporta ambos os discos; widescreen, texturas HD, 60 fps com motion smoothing, packs, visualizador de mapa; lançamentos para Linux/Windows, Android em desenvolvimento."
+      "en": "Built from matching decompilation; supports both discs; widescreen, HD textures, 60 fps with motion smoothing, packs, map viewer; Linux/Windows releases, Android and FreeBSD supported.",
+      "pt-br": "Construído a partir de descompilação correspondente; suporta ambos os discos; widescreen, texturas HD, 60 fps com motion smoothing, packs, visualizador de mapa; lançamentos para Linux/Windows, Android e FreeBSD suportados."
     }
   },
   {
@@ -14659,6 +14659,557 @@
     "notes": {
       "en": "AI-assisted native Linux port (AppImage + launcher) of the full PS2 Xenosaga trilogy from OpokXeno decompilations; supports widescreen, custom movies, HD textures, control remapping, and PCSX2 save import; Episode III is coming soon.",
       "pt-br": "Port nativo para Linux (AppImage + launcher) da trilogia Xenosaga do PS2, feito com ajuda de IA a partir das decompilações OpokXeno; suporta widescreen nativo, filmes customizados, texturas HD, remapeamento de controles e importação de saves do PCSX2; Episódio III está em breve."
+    }
+  },
+  {
+    "slug": "pokemon-y-native",
+    "name": "Pokémon Y",
+    "repo": "SirWinstonChurchillTheFirst/pokemon-y-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "3dsrecomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "pokemon-x",
+        "tier": "ingame",
+        "source": "README: This was put together and tested in one evening (17 November 2026). It starts, plays into the game and saves; nobody has played it through."
+      }
+    ],
+    "notes": {
+      "en": "Beta static recompiler port of Pokémon Y (3DS) using Bergamota runtime; tested to intro/bedroom/save but not full playthrough; runs at 30 fps (60 shown) on tested hardware with Vulkan.",
+      "pt-br": "Port beta por recompilação estática de Pokémon Y (3DS) usando runtime Bergamota; testado até o quarto/início e salvamento mas sem zerar; roda a 30 fps (60 mostrados) no hardware testado com Vulkan."
+    }
+  },
+  {
+    "slug": "pokemon-omega-ruby-native",
+    "name": "Pokémon Omega Ruby",
+    "repo": "SirWinstonChurchillTheFirst/pokemon-omega-ruby-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "3dsrecomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "pokemon-omega-ruby",
+        "tier": "ingame",
+        "source": "README: This was put together and tested in one evening (17 November 2026). It starts, plays into the game and saves; nobody has played it through."
+      }
+    ],
+    "notes": {
+      "en": "Beta static recompilation of the original 3DS version (v1.0) via Bergamota runtime; tested to early gameplay and saving with performance fixes for stutter; runtime plans a dedicated Tidefall port.",
+      "pt-br": "Recompilação estática beta da versão original de 3DS (v1.0) via runtime Bergamota; testada até o início do jogo e salvamento com correções de performance para travamentos; o runtime planeja um port dedicado chamado Tidefall."
+    }
+  },
+  {
+    "slug": "pokemon-alpha-sapphire-native",
+    "name": "Pokémon Alpha Sapphire",
+    "repo": "SirWinstonChurchillTheFirst/pokemon-alpha-sapphire-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "3dsrecomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "pokemon-alpha-sapphire",
+        "tier": "ingame",
+        "source": "README: This was put together and tested in one evening (17 November 2026). It starts, plays into the game and saves; nobody has played it through."
+      }
+    ],
+    "notes": {
+      "en": "Beta static recomp of the original 3DS version (v1.0) via Bergamota runtime; tested to early gameplay and saving with performance fixes for stutter; runtime plans its own Tidefall port.",
+      "pt-br": "Beta de recompilação estática da versão original de 3DS (v1.0) via runtime Bergamota; testado até o início do jogo e salvamento com correções de performance para travamentos; o runtime planeja seu próprio port Tidefall."
+    }
+  },
+  {
+    "slug": "pokemon-ultra-sun-native",
+    "name": "Pokémon Ultra Sun",
+    "repo": "SirWinstonChurchillTheFirst/pokemon-ultra-sun-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "3dsrecomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "pokemon-ultra-sun",
+        "tier": "ingame",
+        "source": "README: It starts, plays into the game and saves; nobody has played it through."
+      }
+    ],
+    "notes": {
+      "en": "Beta static recomp of the base v1.0 game on Bergamota (Vulkan renderer); tested to bedroom/save but no battles; performance fixes for stutter and shader compilation on integrated GPUs.",
+      "pt-br": "Beta de recompilação estática da versão base v1.0 no Bergamota (renderizador Vulkan); testado até o quarto e salvamento mas sem batalhas; correções de performance para travamentos e compilação de shaders em GPUs integradas."
+    }
+  },
+  {
+    "slug": "pokemon-ultra-moon-native",
+    "name": "Pokémon Ultra Moon",
+    "repo": "SirWinstonChurchillTheFirst/pokemon-ultra-moon-native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "3dsrecomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "pokemon-ultra-moon",
+        "tier": "ingame",
+        "source": "README: It starts, plays into the game and saves; nobody has played it through."
+      }
+    ],
+    "notes": {
+      "en": "Beta build of the plain game on Bergamota (Vulkan renderer); tested to bedroom/save but not battles or full playthrough. Real recommended port is Solstice with extras.",
+      "pt-br": "Versão beta do jogo puro no Bergamota (renderizador Vulkan); testado até o quarto e salvamento, mas não batalhas ou campanha completa. O port recomendado de verdade é o Solstice com extras."
+    }
+  },
+  {
+    "slug": "god-of-war-sons-of-sparta-pc",
+    "name": "God of War: Sons of Sparta PC Port",
+    "repo": "saulob/god-of-war-sons-of-sparta-pc",
+    "upstream": null,
+    "kind": "port",
+    "technique": "runtime",
+    "toolchain": "shadPS4",
+    "platforms": [
+      "windows",
+      "linux",
+      "steamdeck"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "god-of-war-sons-of-sparta",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Runtime port running original PS4 x86-64 code with replacement libraries and a Vulkan renderer derived from shadPS4. Features ultrawide, high FPS, cheats, co-op in The Pit of Agonies, and native Linux/Steam Deck builds. Experimental Linux support.",
+      "pt-br": "Port nativo via runtime que executa o código x86-64 original do PS4 com bibliotecas substituídas e renderizador Vulkan derivado do shadPS4. Inclui ultrawide, alto FPS, cheats, co-op no The Pit of Agonies e builds nativas para Linux/Steam Deck. Suporte experimental ao Linux."
+    }
+  },
+  {
+    "slug": "spyro-recomp-trilogy",
+    "name": "Spyro Recomp Trilogy",
+    "repo": "leoncon99/Spyro-Recomp-Trilogy",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "PSXRecomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "spyro-the-dragon",
+        "tier": "unrated",
+        "source": null
+      },
+      {
+        "id": "spyro-2-riptos-rage",
+        "tier": "unrated",
+        "source": null
+      },
+      {
+        "id": "spyro-year-of-the-dragon",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Launcher that builds and runs native PC ports of all three original PS1 Spyro games from user-provided disc images; includes enhancements like save states, rewind, in-game menu and graphics options.",
+      "pt-br": "Launcher que compila e executa ports nativos para PC dos três jogos originais de Spyro do PS1 a partir de imagens de disco do usuário; inclui melhorias como save states, rewind, menu no jogo e opções gráficas."
+    }
+  },
+  {
+    "slug": "tsfp-xbe",
+    "name": "TimeSplitters: Future Perfect PC Port",
+    "repo": "navasemanuel-lab/TSFP-XBE",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "Xbox XBE Recomp",
+    "platforms": [
+      "windows",
+      "steamdeck"
+    ],
+    "graphics": [
+      "Direct3D 12"
+    ],
+    "games": [
+      {
+        "id": "timesplitters-future-perfect",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Native PC port with widescreen, 60 FPS, MSAA, AO, mouse/keyboard, gyro, System Link over internet, restored early/cut content and mod support. Built from US Xbox release; Linux/Steam Deck via Proton unverified.",
+      "pt-br": "Port nativo para PC com suporte a widescreen, 60 FPS, MSAA, AO, mouse/teclado, giroscópio, System Link pela internet, conteúdo inicial/cortado restaurado e suporte a mods. Feito a partir da versão de Xbox EUA; Linux/Steam Deck via Proton ainda não verificado."
+    }
+  },
+  {
+    "slug": "n64-3ds-ports",
+    "name": "N64 to New 3DS Ports",
+    "repo": "leonzordhue/N64-3DS-Ports",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "N64Recomp",
+    "platforms": [
+      "arm"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "pokemon-stadium",
+        "tier": "ingame",
+        "source": "README: beta: jogo completo, Transfer Pak e GB Tower"
+      },
+      {
+        "id": "mischief-makers",
+        "tier": "ingame",
+        "source": "README: beta: até a fase 1 testada"
+      }
+    ],
+    "notes": {
+      "en": "Static recompilations running natively on New 3DS/2DS XL (requires CFW). Pokémon Stadium 2 is complete; Mischief Makers only tested to stage 1. Uses rt64-3ds runtime.",
+      "pt-br": "Recompilações estáticas rodando nativamente no New 3DS/2DS XL (precisa de CFW). Pokémon Stadium 2 está completo; Mischief Makers testado só até a fase 1. Usa runtime rt64-3ds."
+    }
+  },
+  {
+    "slug": "waw-recomp",
+    "name": "Call of Duty: World at War Recompiled",
+    "repo": "yassinsolim/waw-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XenonRecomp",
+    "platforms": [
+      "android",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "call-of-duty-world-at-war",
+        "tier": "ingame",
+        "source": "README: No level has been played from start to finish by a person."
+      }
+    ],
+    "notes": {
+      "en": "Native Android (ARM64) port of the Xbox 360 version; includes campaign, Nazi Zombies (one map), and multiplayer with bots. First release with performance measured on Snapdragon devices (up to 118 FPS on AYN Thor).",
+      "pt-br": "Port nativo para Android (ARM64) da versão de Xbox 360; inclui campanha, Nazi Zombies (um mapa) e multiplayer com bots. Primeira versão com desempenho medido em dispositivos Snapdragon (até 118 FPS no AYN Thor)."
+    }
+  },
+  {
+    "slug": "smrpg-recompiled-android",
+    "name": "Super Mario RPG Recompiled for Android",
+    "repo": "ElKiro1311/smrpg-recompiled-android",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "LASRecomp",
+    "platforms": [
+      "android",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "super-mario-rpg",
+        "tier": "ingame",
+        "source": "README: It plays at 60 FPS on a Snapdragon 8 Gen 2 handheld (AYN Thor, Adreno 740): movies, title screen, menus, exploring, battles, saving and loading, in everything tested so far."
+      }
+    ],
+    "notes": {
+      "en": "Alpha port of the 2023 Switch remaster to Android; supports upscaling, FSR, frame generation via Lossless Scaling, HD textures, and runs at 60 FPS where tested. Requires extracted game files from version 1.0.0.",
+      "pt-br": "Port alpha do remaster de Super Mario RPG (Switch, 2023) para Android via recompilação estática com LASRecomp; suporta upscaling, FSR, geração de frames via Lossless Scaling, texturas HD e roda a 60 FPS nos testes. Requer arquivos extraídos do jogo versão 1.0.0."
+    }
+  },
+  {
+    "slug": "bo3-recomp",
+    "name": "BO3 Recompiled",
+    "repo": "yassinsolim/bo3-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XenonRecomp",
+    "platforms": [
+      "android",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "call-of-duty-black-ops-iii",
+        "tier": "ingame",
+        "source": "README: Zombies: Shadows of Evil ✅ 59.7 FPS on the Flip 2, 103.5 on the Thor"
+      }
+    ],
+    "notes": {
+      "en": "Native Android port (Snapdragon-focused, some Mali support) of Black Ops III multiplayer and Zombies; built from user's own Xbox 360 disc and title update 5; first release with measured performance but incomplete campaign/online testing.",
+      "pt-br": "Port nativo para Android (focado em Snapdragon, com suporte limitado a Mali) de Black Ops III multiplayer e Zombies; construído a partir do disco Xbox 360 e title update 5 do usuário; primeira versão com desempenho medido, mas testes incompletos de campanha e online."
+    }
+  },
+  {
+    "slug": "gt4-switch-native-port",
+    "name": "Gran Turismo 4 Switch Native Port",
+    "repo": "MicleaChristian/gt4-switch-native-port",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "GT4Recomp",
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "deko3d"
+    ],
+    "games": [
+      {
+        "id": "gran-turismo-4",
+        "tier": "wip",
+        "source": "README: Work in progress."
+      }
+    ],
+    "notes": {
+      "en": "Progressive native port replacing PS2 GS/VU1 with deko3d renderer; 0.4.2 build reaches ~23-45 FPS in races (stock/overclocked) but not yet 60 FPS locked at stock clock. Builds on GT4Recomp static recompilation.",
+      "pt-br": "Port nativo progressivo que substitui GS/VU1 do PS2 por renderizador deko3d; build 0.4.2 atinge ~23-45 FPS em corridas (stock/overclock) mas ainda não trava em 60 FPS no clock original. Baseado na recompilação estática GT4Recomp."
+    }
+  },
+  {
+    "slug": "god-of-war-2-pc",
+    "name": "God of War II",
+    "repo": "otavix010/god-of-war-2-pc",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "PS2Recomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "god-of-war-ii",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Beta native PC port via static recompilation from the player's NTSC-U ISO. Runs from start at up to 60 FPS with save states, internal resolution scaling, ultrawide support, and upscalers; known minor issues like intro video stutters.",
+      "pt-br": "Port nativo beta para PC via recompilação estática a partir da ISO NTSC-U do jogador. Roda desde o início a até 60 FPS com estados de save, escalonamento de resolução interna, suporte ultrawide e upscalers; problemas menores conhecidos como travamentos no vídeo de intro."
+    }
+  },
+  {
+    "slug": "warofthemonsters-android",
+    "name": "War of the Monsters",
+    "repo": "moralesrenzo31-dot/WarOfTheMonsters-Android",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "PS2Recomp",
+    "platforms": [
+      "android",
+      "arm"
+    ],
+    "graphics": [
+      "OpenGL ES"
+    ],
+    "games": [
+      {
+        "id": "war-of-the-monsters",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Native AOT static recompilation port to Android (ARM64) with OpenGL ES renderer, native MPEG-2 FMVs, NTSC/PAL support, customizable touch HUD, and performance optimizations; runs at 60 FPS on high-end devices.",
+      "pt-br": "Port nativo via recompilação estática AOT para Android (ARM64) com renderizador OpenGL ES, FMVs MPEG-2 nativas, suporte NTSC/PAL, HUD tátil personalizável e otimizações de desempenho; roda a 60 FPS em dispositivos high-end."
+    }
+  },
+  {
+    "slug": "fightingnx",
+    "name": "FightingNX",
+    "repo": "berio23/FightingNX",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "deko3d"
+    ],
+    "games": [
+      {
+        "id": "fight-night-champion",
+        "tier": "ingame",
+        "source": "README: Still in the works: fighter shadows on the canvas are missing, some trunks render see-through now and then (it depends on the pair the game picks for the fight), and a few heavy scenes drop to 30 fps."
+      }
+    ],
+    "notes": {
+      "en": "Xbox 360 Fight Night Champion statically recompiled to Switch with 60 fps fights, full crowd, mod menu, built-in overclock, and 4-core forwarder. Some rendering issues and occasional 30 fps drops remain.",
+      "pt-br": "Fight Night Champion do Xbox 360 recompilado estaticamente para Switch com lutas a 60 fps, público completo, menu de mods, overclock integrado e forwarder de 4 núcleos. Ainda há problemas de renderização e quedas ocasionais para 30 fps."
+    }
+  },
+  {
+    "slug": "lp3-nx",
+    "name": "Lost Planet 3",
+    "repo": "ramonDias07/LP3-nx",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "deko3d"
+    ],
+    "games": [
+      {
+        "id": "lost-planet-3",
+        "tier": "wip",
+        "source": "README: Em desenvolvimento, bem no começo: não é jogável."
+      }
+    ],
+    "notes": {
+      "en": "Very early Xbox 360 to Switch port using ReXGlue and reNut renderer on deko3d; reaches gameplay at 4-15 FPS but crashes after minutes and is not yet playable.",
+      "pt-br": "Port muito inicial de Xbox 360 para Switch usando ReXGlue e renderizador reNut sobre deko3d; chega ao gameplay a 4-15 FPS mas trava após minutos e ainda não é jogável."
+    }
+  },
+  {
+    "slug": "recarbon",
+    "name": "ReCarbon",
+    "repo": "retronative/recarbon",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XenonRecomp",
+    "platforms": [
+      "macos"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "need-for-speed-carbon",
+        "tier": "ingame",
+        "source": "README: M7 (accepted for the alpha, 2026-10-25): playable racing. The driving controls work on the keyboard by hand (including Handbrake, Speedbreaker and Nitrous), a full career race finishes against AI and progress survives a restart, and a 9.8-minute race on a MacBook Air M5 averaged 50.8 fps with no second under 30 fps outside a macOS Space switch."
+      }
+    ],
+    "notes": {
+      "en": "Early alpha static recompilation for Apple Silicon Macs using XenonRecomp and a SpeedBreaker-derived runtime; reaches free-roam and completable races but defers controller, physics equivalence and other features.",
+      "pt-br": "Recompilação estática em alpha inicial para Macs com Apple Silicon usando XenonRecomp e runtime derivado do SpeedBreaker; chega ao free-roam e corridas completáveis mas adia controle físico, equivalência de física e outros recursos."
+    }
+  },
+  {
+    "slug": "kofxi-port",
+    "name": "The King of Fighters XI PC Port",
+    "repo": "LetramChi/kofxi-port",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "DreamRecomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "the-king-of-fighters-xi",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Recompiled Atomiswave version with rollback netplay via GekkoNet, in-game F2 menu, controller remapping, custom overlays, and Flycast save import. Available on Windows; macOS in development. Runs at full speed with Vulkan.",
+      "pt-br": "Versão Atomiswave recompilada com netplay de rollback via GekkoNet, menu F2 no jogo, remapeamento de controles, overlays personalizados e importação de saves do Flycast. Disponível no Windows; macOS em desenvolvimento. Roda em velocidade total com Vulkan."
+    }
+  },
+  {
+    "slug": "biohazard-outbreak-pc",
+    "name": "Biohazard Outbreak PC",
+    "repo": "HAB3X/Biohazard-Outbreak-PC",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "RaccoonRecomp",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [
+      "Metal",
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "biohazard-outbreak-file-1",
+        "tier": "unrated",
+        "source": null
+      },
+      {
+        "id": "biohazard-outbreak-file-2",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Native port of the Japanese PS2 releases with English patch; supports widescreen, 60 fps (File 1 experimental), online multiplayer, mods, and modern controls. Tested under Wine/VMs on some platforms.",
+      "pt-br": "Port nativo das versões japonesas de PS2 com patch de inglês; suporta widescreen, 60 fps (experimental no File 1), multiplayer online, mods e controles modernos. Testado sob Wine/VMs em algumas plataformas."
     }
   }
 ]

@@ -1030,5 +1030,21 @@
   {
     "repo": "nativetactics/native-tactics",
     "reason": "Triage: macOS launcher/wrapper around the generic nxnative engine, not a single-game native port"
+  },
+  {
+    "repo": "TGP482/Xbox360XEXRecomp",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "montotech/PORTAL",
+    "reason": "Triage: This is a launcher app for many native ports, not a native port itself."
+  },
+  {
+    "repo": "finalpantasy/ffxv-recomp",
+    "reason": "Triage: This is a set of static recompilation tools and reverse-engineering work for a PC game, not a completed native port of a console game."
+  },
+  {
+    "repo": "Lkxex/LucVIa",
+    "reason": "Triage: This is a compatibility layer/runtime for Xbox Series S games, not a port of any specific game."
   }
 ]

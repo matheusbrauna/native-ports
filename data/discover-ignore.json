@@ -1046,5 +1046,17 @@
   {
     "repo": "Lkxex/LucVIa",
     "reason": "Triage: This is a compatibility layer/runtime for Xbox Series S games, not a port of any specific game."
+  },
+  {
+    "repo": "danekon1/monado-next",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "QAQ271911/port-watch",
+    "reason": "Triage: It is a curated tracker/list of GTA VI projects, not a native port itself."
+  },
+  {
+    "repo": "xxxsoekarno-lab/ngbrecomp",
+    "reason": "Triage: The repository and README describe an AI research assistant tool using GPT and RAG, unrelated to any game port or static recompilation."
   }
 ]

@@ -2908,5 +2908,71 @@
     "title": "Biohazard Outbreak File #2",
     "console": "ps2",
     "titleIds": []
+  },
+  {
+    "id": "the-legend-of-zelda-the-wind-waker",
+    "title": "The Legend of Zelda: The Wind Waker",
+    "console": "gamecube",
+    "titleIds": []
+  },
+  {
+    "id": "donkey-kong-64",
+    "title": "Donkey Kong 64",
+    "console": "n64",
+    "titleIds": []
+  },
+  {
+    "id": "dinosaur-planet",
+    "title": "Dinosaur Planet",
+    "console": "n64",
+    "titleIds": []
+  },
+  {
+    "id": "call-of-duty-ghosts",
+    "title": "Call of Duty: Ghosts",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "call-of-duty-black-ops",
+    "title": "Call of Duty: Black Ops",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "dark-souls",
+    "title": "Dark Souls",
+    "console": "ps3",
+    "titleIds": []
+  },
+  {
+    "id": "mario-party-superstars",
+    "title": "Mario Party Superstars",
+    "console": "switch",
+    "titleIds": []
+  },
+  {
+    "id": "steambot-chronicles",
+    "title": "Steambot Chronicles",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "ape-escape-3",
+    "title": "Ape Escape 3",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "timesplitters-4",
+    "title": "TimeSplitters 4",
+    "console": "ps3",
+    "titleIds": []
+  },
+  {
+    "id": "blur",
+    "title": "Blur",
+    "console": "xbox360",
+    "titleIds": []
   }
 ]

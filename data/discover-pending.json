@@ -542,5 +542,17 @@
   {
     "repo": "zwaetschge/theforest-android",
     "reason": "Triage accepted it, but: Console \"pc\" is a Windows original; daily triage does not add it (The Forest)"
+  },
+  {
+    "repo": "Tralalerotralala-png/Castlevania-GoS-Android",
+    "reason": "Triage accepted it, but: Console \"ios\" is not in the catalog yet (Castlevania: Grimoire of Souls)"
+  },
+  {
+    "repo": "valentinorzusa/NFSCVita",
+    "reason": "Triage accepted it, but: Console \"pc\" is a Windows original; daily triage does not add it (Need for Speed: Carbon)"
+  },
+  {
+    "repo": "rafarvns/Tiny-Toon-Acme-All-Stars---Native",
+    "reason": "Triage accepted it, but: Console \"genesis\" is not in the catalog yet (Tiny Toon Adventures: ACME All-Stars)"
   }
 ]

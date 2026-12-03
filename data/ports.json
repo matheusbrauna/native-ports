@@ -2737,6 +2737,7 @@
     "toolchain": "ReXGlue",
     "platforms": [
       "windows",
+      "linux",
       "android"
     ],
     "graphics": [
@@ -2747,12 +2748,12 @@
       {
         "id": "gears-of-war-2",
         "tier": "ingame",
-        "source": "README: Act 1 playable with keyboard and mouse or a controller"
+        "source": "README: Full campaign (acts 1-5) playable with keyboard and mouse or a controller"
       }
     ],
     "notes": {
-      "en": "Unofficial static recompilation of the retail Xbox 360 game using ReXGlue, featuring Act 1 gameplay, FSR upscaling, texture replacement, system link co-op, and an experimental Android build.",
-      "pt-br": "Recompilação estática não oficial do jogo do Xbox 360 usando ReXGlue, com jogabilidade no Ato 1, upscaling FSR, substituição de texturas, co-op via System Link e uma versão experimental para Android."
+      "en": "Unofficial static recompilation of the retail Xbox 360 game using ReXGlue. Now features the full campaign playable, native high resolution, FSR 3/4, texture packs, system link and split-screen co-op, native Linux build, and an experimental Android port.",
+      "pt-br": "Recompilação estática não oficial do jogo retail do Xbox 360 usando ReXGlue. Agora inclui a campanha completa jogável, alta resolução nativa, FSR 3/4, pacotes de texturas, co-op via System Link e split-screen, build nativa para Linux e uma porta experimental para Android."
     }
   },
   {
@@ -12407,12 +12408,12 @@
       {
         "id": "tokyo-mirage-sessions-fe-encore",
         "tier": "ingame",
-        "source": "README: v0.1.9.1 beta. It is tested until the chapter 2 Idolasphere with saving and loading, on NVIDIA RTX and AMD Radeon (desktop and handheld). Anything after that is unknown territory, as are Intel GPUs, weaker PCs and Linux / Steam Deck: bug reports are very welcome."
+        "source": "README: v0.2.1 beta. It is tested up to chapter 3 with saving and loading, on NVIDIA RTX and AMD Radeon (desktop and handheld). Anything after that is unknown territory, as are Intel GPUs, weaker PCs and Linux / Steam Deck: bug reports are very welcome."
       }
     ],
     "notes": {
-      "en": "AI-assisted static recomp of the 1.0.0 Switch version to native x64; supports up to 4K/240fps, DLSS/FSR3, mods, and many QoL features. v0.1.9.1 beta tested until chapter 2 on NVIDIA/AMD (Linux/Steam Deck experimental).",
-      "pt-br": "Recompilação estática assistida por IA da versão 1.0.0 do Switch para x64 nativo; suporta até 4K/240fps, DLSS/FSR3, mods e vários recursos de qualidade de vida. Beta v0.1.9.1 testado até o capítulo 2 em NVIDIA/AMD (Linux/Steam Deck experimental)."
+      "en": "AI-assisted static recomp of the 1.0.0 Switch version to native x64; supports up to 4K/240fps, DLSS/FSR3, mods, and many QoL features. v0.2.1 beta tested up to chapter 3 on NVIDIA/AMD (Linux/Steam Deck experimental).",
+      "pt-br": "Recompilação estática assistida por IA da versão 1.0.0 do Switch para x64 nativo; suporta até 4K/240fps, DLSS/FSR3, mods e vários recursos de qualidade de vida. Beta v0.2.1 testado até o capítulo 3 em NVIDIA/AMD (Linux/Steam Deck experimental)."
     }
   },
   {
@@ -12852,7 +12853,8 @@
     "toolchain": "cafe-recomp",
     "platforms": [
       "linux",
-      "windows"
+      "windows",
+      "steamdeck"
     ],
     "graphics": [
       "Vulkan"
@@ -12861,12 +12863,12 @@
       {
         "id": "tekken-tag-tournament-2",
         "tier": "ingame",
-        "source": "README: Playable from boot through arcade mode."
+        "source": "README: Playable from boot through arcade mode; arcade mode has been played through by hand."
       }
     ],
     "notes": {
-      "en": "Native Linux/Windows port of the Wii U version via static recompilation; adds 120 fps, higher resolutions, frame data, hitbox viewer, practice improvements, modding support for new characters, and Tekken 7/8 fighter imports. Arcade mode fully completed by hand.",
-      "pt-br": "Port nativo para Linux/Windows da versão de Wii U via recompilação estática; adiciona 120 fps, resoluções mais altas, dados de frames, visualizador de hitboxes, melhorias no treino, suporte a mods para novos personagens e importação de lutadores de Tekken 7/8. Modo arcade completado manualmente."
+      "en": "Native Linux/Windows/Steam Deck port of the Wii U version via static recompilation; adds 120 fps, higher resolutions, frame data, hitbox viewer, practice improvements, modding support for new characters from Tekken 7/8/3, and more. Arcade mode has been played through by hand.",
+      "pt-br": "Port nativo para Linux/Windows/Steam Deck da versão de Wii U via recompilação estática; adiciona 120 fps, resoluções mais altas, dados de frames, visualizador de hitboxes, melhorias no treino, suporte a mods para novos personagens de Tekken 7/8/3 e mais. Modo arcade foi completado manualmente."
     }
   },
   {
@@ -13125,27 +13127,27 @@
       {
         "id": "koudelka",
         "tier": "ingame",
-        "source": "README: While all 4 games are playable and improving rapidly"
+        "source": "README: All 4 games run at locked native 60 FPS (PS2 PAL discs auto-detect 50 Hz, overridable via --ntsc) for accurate timing, audio, and cutscenes, with on-demand Turbo Fast-Forward (Tab hold / F3 toggle / gamepad L3 toggle & R3 hold). Expect Beta quirks and please report issues you discover!"
       },
       {
         "id": "shadow-hearts",
         "tier": "ingame",
-        "source": "README: While all 4 games are playable and improving rapidly"
+        "source": "README: All 4 games run at locked native 60 FPS (PS2 PAL discs auto-detect 50 Hz, overridable via --ntsc) for accurate timing, audio, and cutscenes, with on-demand Turbo Fast-Forward (Tab hold / F3 toggle / gamepad L3 toggle & R3 hold). Expect Beta quirks and please report issues you discover!"
       },
       {
         "id": "shadow-hearts-covenant",
         "tier": "ingame",
-        "source": "README: While all 4 games are playable and improving rapidly"
+        "source": "README: All 4 games run at locked native 60 FPS (PS2 PAL discs auto-detect 50 Hz, overridable via --ntsc) for accurate timing, audio, and cutscenes, with on-demand Turbo Fast-Forward (Tab hold / F3 toggle / gamepad L3 toggle & R3 hold). Expect Beta quirks and please report issues you discover!"
       },
       {
         "id": "shadow-hearts-from-the-new-world",
         "tier": "ingame",
-        "source": "README: While all 4 games are playable and improving rapidly"
+        "source": "README: All 4 games run at locked native 60 FPS (PS2 PAL discs auto-detect 50 Hz, overridable via --ntsc) for accurate timing, audio, and cutscenes, with on-demand Turbo Fast-Forward (Tab hold / F3 toggle / gamepad L3 toggle & R3 hold). Expect Beta quirks and please report issues you discover!"
       }
     ],
     "notes": {
-      "en": "Unified launcher for the full Émigré Collection with native static recompilation, co-op multiplayer, mod engine, widescreen, high-res scaling, post-FX, and HD texture/FMV support. Beta but all titles declared playable.",
-      "pt-br": "Launcher unificado para a coleção Émigré completa com recompilação estática nativa, multiplayer co-op, engine de mods, widescreen, escalonamento em alta resolução, pós-efeitos e suporte a texturas/FMV em HD. Beta, mas todos os títulos declarados jogáveis."
+      "en": "Stable v1.0.0 unified launcher for the full Émigré Collection with native static recompilation, co-op multiplayer (Beta), mod engine, widescreen, high-res scaling, post-FX, HD texture/FMV support, and per-game enhancements like model swaps and Director's Cut upgrader. All titles remain in active Beta with expected quirks.",
+      "pt-br": "Launcher estável v1.0.0 unificado para a coleção Émigré completa com recompilação estática nativa, multiplayer co-op (Beta), engine de mods, widescreen, escalonamento em alta resolução, pós-efeitos e suporte a texturas/FMV em HD, além de melhorias por jogo como trocas de modelos e upgrader de Director's Cut. Todos os títulos permanecem em Beta ativo com quirks esperados."
     }
   },
   {
@@ -14168,12 +14170,12 @@
       {
         "id": "shining-force-exa",
         "tier": "ingame",
-        "source": "README: 0.7.7 Beta — Playable on Windows x64 (plus an Experimental Linux x64 / Steam Deck build) at native 60 FPS with full support for both USA (SLUS-21567) and Japan (SLPM-66646) releases. See CHANGELOG.md for what's new. The game has not been fully tested from start to finish yet."
+        "source": "README: 0.7.8 Beta, playable at native 60 FPS on Windows x64 (plus an experimental Linux x64 / Steam Deck build) for both USA (SLUS-21567) and Japan (SLPM-66646) releases. See CHANGELOG.md for recent changes. A full start-to-finish playthrough has not been verified yet."
       }
     ],
     "notes": {
-      "en": "Native Geo renderer (Vulkan 1.2+) with 60 FPS, true widescreen/ultrawide, MSAA, draw distance scaling, save states, and in-game menu. Now includes experimental Linux/Steam Deck support; full campaign verification still pending.",
-      "pt-br": "Renderizador Geo nativo (Vulkan 1.2+) com 60 FPS, widescreen/ultrawide verdadeiro, MSAA, escalonamento de draw distance, save states e menu no jogo. Agora inclui suporte experimental para Linux/Steam Deck; verificação completa da campanha ainda pendente."
+      "en": "Native Geo renderer (Vulkan 1.2+) with 60 FPS, true widescreen/ultrawide, MSAA, draw distance scaling, save states, and in-game menu. Now at v0.7.8 Beta with instant intro skip and F12 screenshots; full campaign verification still pending.",
+      "pt-br": "Renderizador Geo nativo (Vulkan 1.2+) com 60 FPS, widescreen/ultrawide verdadeiro, MSAA, escalonamento de draw distance, save states e menu no jogo. Agora na v0.7.8 Beta com pulo instantâneo de intro e screenshots com F12; verificação completa da campanha ainda pendente."
     }
   },
   {
@@ -15117,13 +15119,13 @@
     "games": [
       {
         "id": "lost-planet-3",
-        "tier": "wip",
-        "source": "README: Em desenvolvimento, bem no começo: não é jogável."
+        "tier": "ingame",
+        "source": "README: Missões iniciais (local do acidente, primeiras missões da base e dos postos) até a área da caverna do Diaz. As missões seguintes ainda não foram testadas."
       }
     ],
     "notes": {
-      "en": "Very early Xbox 360 to Switch port using ReXGlue and reNut renderer on deko3d; reaches gameplay at 4-15 FPS but crashes after minutes and is not yet playable.",
-      "pt-br": "Port muito inicial de Xbox 360 para Switch usando ReXGlue e renderizador reNut sobre deko3d; chega ao gameplay a 4-15 FPS mas trava após minutos e ainda não é jogável."
+      "en": "v0.2 homebrew port of the Xbox 360 version to Switch via ReXGlue and reNut on deko3d; initial missions reach gameplay at mostly 30 FPS (handheld) with working saves, no recent crashes, though some visual glitches and long loads remain.",
+      "pt-br": "Port v0.2 homebrew da versão de Xbox 360 para Switch via ReXGlue e reNut sobre deko3d; missões iniciais chegam ao gameplay a quase sempre 30 FPS (portátil) com saves funcionando, sem travamentos recentes, embora ainda haja alguns glitches visuais e carregamentos longos."
     }
   },
   {
@@ -15210,6 +15212,412 @@
     "notes": {
       "en": "Native port of the Japanese PS2 releases with English patch; supports widescreen, 60 fps (File 1 experimental), online multiplayer, mods, and modern controls. Tested under Wine/VMs on some platforms.",
       "pt-br": "Port nativo das versões japonesas de PS2 com patch de inglês; suporta widescreen, 60 fps (experimental no File 1), multiplayer online, mods e controles modernos. Testado sob Wine/VMs em algumas plataformas."
+    }
+  },
+  {
+    "slug": "kartpad",
+    "name": "KartPad",
+    "repo": "chrissotraidis/kartpad",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "WiiCompiled",
+    "platforms": [
+      "android",
+      "ios",
+      "macos",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan",
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "mario-kart-wii",
+        "tier": "ingame",
+        "source": "README: Android Original gameplay with a Razer Kishi was accepted on a Pixel 9 Pro XL, where Retro WFC login and worldwide lobby entry also worked. The iPad release candidate has owner-accepted controller gameplay and menu checks."
+      }
+    ],
+    "notes": {
+      "en": "Native port of Mario Kart Wii (PAL RMCP01 rev 0) and Retro Rewind mod via static recompilation; runs on Android, iOS, iPadOS, macOS (Apple Silicon) with touch, motion, and controller support; experimental tvOS; performance varies by device.",
+      "pt-br": "Port nativo de Mario Kart Wii (PAL RMCP01 rev 0) e mod Retro Rewind via recompilação estática; roda em Android, iOS, iPadOS, macOS (Apple Silicon) com suporte a toque, motion e controles; tvOS experimental; desempenho varia por dispositivo."
+    }
+  },
+  {
+    "slug": "bluewake",
+    "name": "BlueWake",
+    "repo": "chrissotraidis/bluewake",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "DolRecomp",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows",
+      "macos",
+      "android",
+      "ios"
+    ],
+    "graphics": [
+      "Direct3D 12",
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "the-legend-of-zelda-the-wind-waker",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Port of The Legend of Zelda: The Wind Waker (GameCube) via static recompilation; supports touch controls, mods, up to 4x resolution, and Smooth Motion; tested through prologue, sailing, and some late-game areas but no explicit completion status given.",
+      "pt-br": "Port de The Legend of Zelda: The Wind Waker (GameCube) via recompilação estática; suporta controles touch, mods, resolução até 4x e Smooth Motion; testado até o prólogo, navegação e algumas áreas avançadas, mas sem menção explícita de completude."
+    }
+  },
+  {
+    "slug": "goldenpad",
+    "name": "GoldenPad",
+    "repo": "chrissotraidis/goldenpad",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "N64Recomp",
+    "platforms": [
+      "ios",
+      "macos"
+    ],
+    "graphics": [
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "goldeneye-007",
+        "tier": "ingame",
+        "source": "README: The mobile baseline passed normal single-player gameplay on a physical iPhone and iPad, including the editable touch layout and Xbox/MFi controllers."
+      }
+    ],
+    "notes": {
+      "en": "Native ARM64 iOS/iPadOS app (iOS 17+) with touch controls, controller support, saves, and on-device ROM import; Apple Silicon Mac alpha reaches gameplay; built with PadMint from user ROM; local multiplayer experimental.",
+      "pt-br": "Aplicativo nativo ARM64 para iOS/iPadOS (iOS 17+) com controles touch, suporte a controles, salvamentos e importação de ROM no dispositivo; alpha para Mac Apple Silicon chega ao gameplay; construído com PadMint a partir da ROM do usuário; multiplayer local experimental."
+    }
+  },
+  {
+    "slug": "bananapad",
+    "name": "BananaPad",
+    "repo": "chrissotraidis/bananapad",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "N64Recomp",
+    "platforms": [
+      "ios",
+      "arm"
+    ],
+    "graphics": [
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "donkey-kong-64",
+        "tier": "ingame",
+        "source": "README: In both iPhone and iPad Simulators the native Metal build reached gameplay through touch, wrote a save, relaunched and restored it."
+      }
+    ],
+    "notes": {
+      "en": "Developer preview of Donkey Kong 64 statically recompiled for native ARM64 iOS/iPadOS with PaperPad-style touch controls, controller support, saves, and RT64 Metal renderer. Built with PadMint from your own ROM; no JIT, no shared builds.",
+      "pt-br": "Prévia de desenvolvedor de Donkey Kong 64 recompilada estaticamente para ARM64 nativo no iOS/iPadOS com controles touch no estilo PaperPad, suporte a controle, salvamentos e renderizador RT64 em Metal. Construído com PadMint a partir do seu próprio ROM; sem JIT, sem builds compartilhadas."
+    }
+  },
+  {
+    "slug": "snappad",
+    "name": "SnapPad",
+    "repo": "chrissotraidis/snappad",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "N64Recomp",
+    "platforms": [
+      "ios",
+      "macos"
+    ],
+    "graphics": [
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "pokemon-snap",
+        "tier": "ingame",
+        "source": "README: Yes. The same core completes the macOS first-play loop, runs the accepted mobile gameplay flow and has been played on a physical iPad Pro. Full-game progression, long mobile soaks and dedicated physical-iPhone coverage are still ongoing."
+      }
+    ],
+    "notes": {
+      "en": "Static recompile of Pokémon Snap (USA) using its decompilation + N64Recomp; built for iPhone, iPad, and Apple Silicon Mac with touch/gyro controls, RT64 Metal renderer, and controller support. Experimental release with partial verification but explicitly states the game is playable.",
+      "pt-br": "Recompilação estática de Pokémon Snap (USA) usando sua decompilação + N64Recomp; compilado para iPhone, iPad e Mac com Apple Silicon, com controles touch/gyro, renderizador RT64 em Metal e suporte a controle. Lançamento experimental com verificação parcial, mas afirma explicitamente que o jogo é jogável."
+    }
+  },
+  {
+    "slug": "dinopad",
+    "name": "DinoPad",
+    "repo": "chrissotraidis/dinopad",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "N64Recomp",
+    "platforms": [
+      "macos",
+      "ios",
+      "arm"
+    ],
+    "graphics": [
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "dinosaur-planet",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Native Apple Silicon app (macOS, iOS, iPadOS) for the December 2000 Dinosaur Planet prototype; uses RT64 renderer on Metal; base edition is public while Restored Adventure is private self-build only; status is in development with verified device testing but no explicit completion quote.",
+      "pt-br": "Aplicativo nativo para Apple Silicon (macOS, iOS, iPadOS) do protótipo de Dinosaur Planet de dezembro de 2000; usa renderizador RT64 no Metal; edição base é pública enquanto Restored Adventure é build privado; status em desenvolvimento com testes em dispositivos mas sem citação explícita de conclusão."
+    }
+  },
+  {
+    "slug": "ghosts-recomp",
+    "name": "Call of Duty: Ghosts Recompiled",
+    "repo": "yassinsolim/ghosts-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XenonRecomp",
+    "platforms": [
+      "android",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "call-of-duty-ghosts",
+        "tier": "ingame",
+        "source": "README: No level was played from start to finish. Only the first level's opening was played; most of the eighteen were never opened."
+      }
+    ],
+    "notes": {
+      "en": "First release of a static recomp from Xbox 360 discs to Android (ARM64); supports campaign, multiplayer with bots, Extinction and Squads with performance measured on Snapdragon devices; some limits in Squads and on Mali GPUs.",
+      "pt-br": "Primeiro lançamento de uma recompilação estática dos discos de Xbox 360 para Android (ARM64); suporta campanha, multiplayer com bots, Extinction e Squads com desempenho medido em dispositivos Snapdragon; alguns limites em Squads e em GPUs Mali."
+    }
+  },
+  {
+    "slug": "bo1-recomp",
+    "name": "BO1 Recompiled",
+    "repo": "yassinsolim/bo1-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XenonRecomp",
+    "platforms": [
+      "android",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "call-of-duty-black-ops",
+        "tier": "ingame",
+        "source": "README: No level was played from start to finish by a person. One short level was played to its end by a script; most of the fifteen were never opened."
+      }
+    ],
+    "notes": {
+      "en": "Native Android (ARM64) port of Call of Duty: Black Ops (Xbox 360) via static recompilation; includes campaign, Zombies, and multiplayer with bots. First release with measured performance on Snapdragon devices (up to 118 FPS on AYN Thor) but unrated for full completion by a human player.",
+      "pt-br": "Port nativo para Android (ARM64) de Call of Duty: Black Ops (Xbox 360) via recompilação estática; inclui campanha, Zombies e multiplayer com bots. Primeira versão com desempenho medido em dispositivos Snapdragon (até 118 FPS no AYN Thor), mas sem indicação de conclusão completa por um jogador humano."
+    }
+  },
+  {
+    "slug": "dark-souls-ps3-recomp",
+    "name": "Unhollowed",
+    "repo": "timboat/dark-souls-ps3-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps3recomp",
+    "platforms": [
+      "macos"
+    ],
+    "graphics": [
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "dark-souls",
+        "tier": "ingame",
+        "source": "README: Every area tested runs, from the Undead Asylum to the Kiln of the First Flame, at 60 fps on an M2 Pro (docs/MACOS.md). Nobody has beaten the game on it yet; this will be updated once a full playthrough confirms it can be completed."
+      }
+    ],
+    "notes": {
+      "en": "Early release (v0.1) native Apple Silicon port of the PS3 version (BLUS-30782 v1.00); outperforms RPCS3 on Mac; full playthrough pending; DLC and other regions planned.",
+      "pt-br": "Lançamento inicial (v0.1) de um port nativo para Apple Silicon da versão de PS3 (BLUS-30782 v1.00); supera o RPCS3 no Mac; playthrough completo pendente; DLC e outras regiões planejadas."
+    }
+  },
+  {
+    "slug": "superstarsrecomp",
+    "name": "Mario Party Superstars",
+    "repo": "Buguinha0202/SuperstarsRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "windows",
+      "linux",
+      "steamdeck"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mario-party-superstars",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Full static recompilation of the Switch version (including all 100+ NRO modules) with custom Vulkan NVN backend, resolution scaling, upscaling, online lobby, LAN multiplayer and native Linux/Steam Deck support. First-time setup recompiles shaders and binaries locally.",
+      "pt-br": "Recompilação estática completa da versão de Switch (incluindo todos os 100+ módulos NRO) com backend Vulkan NVN customizado, escalonamento de resolução, upscaling, lobby online, multiplayer LAN e suporte nativo a Linux/Steam Deck. A primeira configuração recompila shaders e binários localmente."
+    }
+  },
+  {
+    "slug": "steambot-chronicles-recomp",
+    "name": "Steambot Chronicles Recomp",
+    "repo": "TheBozos/Steambot_Chronicles_Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "BozoEngine",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "steambot-chronicles",
+        "tier": "ingame",
+        "source": "README: First map and its gameplay (the beach after the shipwreck)"
+      }
+    ],
+    "notes": {
+      "en": "Native PC port of the PS2 game (SLUS-21344) via static recompilation; reaches title screen, main menu, movies, first map and early gameplay with many visual fixes; full gameplay, saves and Linux build still in progress.",
+      "pt-br": "Port nativo para PC do jogo de PS2 (SLUS-21344) via recompilação estática; chega à tela de título, menu principal, filmes, primeiro mapa e gameplay inicial com várias correções visuais; gameplay completo, salvamentos e build para Linux ainda em progresso."
+    }
+  },
+  {
+    "slug": "squirrelpad",
+    "name": "SquirrelPad",
+    "repo": "chrissotraidis/squirrelpad",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "N64Recomp",
+    "platforms": [
+      "ios",
+      "arm"
+    ],
+    "graphics": [
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "conkers-bad-fur-day",
+        "tier": "ingame",
+        "source": "README: Simulator builds reach gameplay, and a signed build runs on an M2 iPad Pro. Sustained hardware play, full-story compatibility, audio quality, and progressed-save reloads still need verification."
+      }
+    ],
+    "notes": {
+      "en": "Brings CBFD-Recompiled (N64Recomp-based) to iOS/iPadOS with RT64 Metal renderer, touch controls, and optional enhancements. Experimental alpha; requires personal ROM and build via PadMint.",
+      "pt-br": "Traz o CBFD-Recompiled (baseado em N64Recomp) para iOS/iPadOS com renderizador RT64 em Metal, controles touch e melhorias opcionais. Alfa experimental; requer ROM própria e build via PadMint."
+    }
+  },
+  {
+    "slug": "ae3-pc",
+    "name": "Ape Escape 3 PC",
+    "repo": "datibrr/ae3-pc",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "PS2Recomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "ape-escape-3",
+        "tier": "ingame",
+        "source": "README: The Windows build is playable internally."
+      }
+    ],
+    "notes": {
+      "en": "Early internal build focused on single-player campaign with plans for QoL, randomizer, widescreen, higher FPS, and multiplayer; uses player's own European PS2 disc.",
+      "pt-br": "Build interno inicial focado na campanha single-player com planos de QoL, randomizer, widescreen, FPS mais alto e multiplayer; usa o disco PS2 Europeu do próprio jogador."
+    }
+  },
+  {
+    "slug": "timesplitters-4-recomp",
+    "name": "TimeSplitters 4 Recomp",
+    "repo": "JaviRomero115/TimeSplitters-4-Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "PS3Recomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Direct3D 12"
+    ],
+    "games": [
+      {
+        "id": "timesplitters-4",
+        "tier": "ingame",
+        "source": "README: Performance varies by hardware, scene, and bot count. Three- and four-player split-screen are experimental."
+      }
+    ],
+    "notes": {
+      "en": "Launcher for the PS3 tech demo prototype; includes menus, arcade modes, bots, and split-screen. Runtime distributed separately.",
+      "pt-br": "Launcher para o protótipo tech demo de PS3; inclui menus, modos arcade, bots e split-screen. Runtime distribuído separadamente."
+    }
+  },
+  {
+    "slug": "blurrecomp",
+    "name": "BlurRecomp",
+    "repo": "AbadXDev/BlurRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XenonRecomp",
+    "platforms": [
+      "macos"
+    ],
+    "graphics": [
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "blur",
+        "tier": "wip",
+        "source": "README: 🚧 Work in progress — not playable yet."
+      }
+    ],
+    "notes": {
+      "en": "Early WIP port; boots, renders first frames (noise), UI scripts active, post-process chain partially closed. Uses Metal for rendering on Apple Silicon.",
+      "pt-br": "Port em estágio inicial de WIP; inicializa, renderiza os primeiros frames (ruído), scripts de UI ativos, cadeia de pós-processamento parcialmente fechada. Usa Metal para renderização no Apple Silicon."
     }
   }
 ]

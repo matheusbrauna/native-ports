@@ -7642,12 +7642,12 @@
       {
         "id": "valkyrie-profile-2-silmeria",
         "tier": "ingame",
-        "source": "README: Chapters 1 and 2 played through on the runner (2026-12-01), from the Lost Forest to the world map and Coriander; chapter 3 through the Serdberg Mountain Ruins to Villnore, the Audoula Temple, Kalstad, the Surts Volcano Caverns, Crell Monferaigne, the Crawsus Forest Ruins, the Dragonscrypt and the Palace of the Venerated Dragon (chapter 3 complete); chapter 4 through the fall of Dipan to its end."
+        "source": "README: The whole story runs natively, start to end."
       }
     ],
     "notes": {
-      "en": "Native Windows port of Valkyrie Profile 2: Silmeria via static recompilation, now using a fully native BozoEngine runner with no PS2 emulation. It reaches the first battle at 60 fps but the rest of the game is not reached yet.",
-      "pt-br": "Port nativo para Windows de Valkyrie Profile 2: Silmeria via recompilação estática, agora usando um runner BozoEngine totalmente nativo sem emulação de PS2. Ele chega à primeira batalha a 60 fps, mas o resto do jogo ainda não foi alcançado."
+      "en": "Native Windows port of Valkyrie Profile 2: Silmeria via static recompilation to a fully native BozoEngine runner with no PS2 emulation. The entire story, battles, and credits now run natively from beginning to end.",
+      "pt-br": "Port nativo para Windows de Valkyrie Profile 2: Silmeria via recompilação estática para um runner BozoEngine totalmente nativo sem emulação de PS2. A história inteira, batalhas e créditos agora rodam nativamente do início ao fim."
     }
   },
   {
@@ -8117,21 +8117,23 @@
     "technique": "recomp",
     "toolchain": "xboxrecomp",
     "platforms": [
+      "linux",
       "windows"
     ],
     "graphics": [
-      "Direct3D 11"
+      "Direct3D 11",
+      "OpenGL"
     ],
     "games": [
       {
         "id": "nhl-hitz-pro",
         "tier": "ingame",
-        "source": "README: It plays the intro movies, menus, team select and full matches at 60 fps on a current PC."
+        "source": "README: The intro movies, menus, team select and full matches all play, in widescreen, at up to 5x the Xbox's resolution and up to 240 fps."
       }
     ],
     "notes": {
-      "en": "A static recompilation of NHL Hitz Pro for Windows using xboxrecomp, featuring a Direct3D 11 renderer, 4-player controller support, and an optional 4x hi-res texture pack.",
-      "pt-br": "Uma recompilação estática de NHL Hitz Pro para Windows usando xboxrecomp, com renderizador Direct3D 11, suporte a 4 controles e pacote opcional de texturas em 4x."
+      "en": "A static recompilation of NHL Hitz Pro for Windows and Linux using xboxrecomp, with widescreen, up to 5x resolution, up to 240 fps, 4-player controller support via SDL3, and an optional 4x hi-res texture pack.",
+      "pt-br": "Uma recompilação estática de NHL Hitz Pro para Windows e Linux usando xboxrecomp, com widescreen, até 5x de resolução, até 240 fps, suporte a 4 controles via SDL3 e pacote opcional de texturas em 4x."
     }
   },
   {
@@ -9132,13 +9134,13 @@
     "games": [
       {
         "id": "timesplitters-2-ps2",
-        "tier": "ingame",
-        "source": "README: Every function mapped, all story levels compared with PCSX2, the turret bug fixed and every special tested with classic controls, modern aiming and mouse."
+        "tier": "playable",
+        "source": "README: The whole game checked 1:1 against PCSX2, Co-op Story in one click, USA and PAL in the same matches, widescreen fixes everywhere, smoother mouse aiming, 7 % less CPU and a new launcher look."
       }
     ],
     "notes": {
-      "en": "Mature native recompilation (Crystal Cut 1.4.5.1) with online lobbies and 4-player Story co-op, restored cut content from the disc, Weak PC optimizations, and a launcher for Windows, Linux and Steam Deck; a full rework is in progress.",
-      "pt-br": "Recompilação nativa madura (Crystal Cut 1.4.5.1) com lobbies online e co-op da história para 4 jogadores, conteúdo cortado restaurado do disco, otimizações para PCs fracos e launcher para Windows, Linux e Steam Deck; uma reformulação completa está em andamento."
+      "en": "Mature native recompilation (Crystal Cut 1.5 The Rework) verified 1:1 against PCSX2, with online lobbies, 4-player Story co-op, restored cut content, weak-PC optimizations, and a launcher; a full rework has been completed.",
+      "pt-br": "Recompilação nativa madura (Crystal Cut 1.5 The Rework) verificada 1:1 contra o PCSX2, com lobbies online, co-op da história para 4 jogadores, conteúdo cortado restaurado, otimizações para PCs fracos e launcher; a reformulação completa foi finalizada."
     }
   },
   {
@@ -9720,12 +9722,12 @@
       {
         "id": "timesplitters-2-ps2",
         "tier": "ingame",
-        "source": "README: Every function mapped, all story levels compared with PCSX2, the turret bug fixed and every special tested with classic controls, modern aiming and mouse."
+        "source": "README: The whole game checked 1:1 against PCSX2, Co-op Story in one click, USA and PAL in the same matches, widescreen fixes everywhere, smoother mouse aiming, 7 % less CPU and a new launcher look."
       }
     ],
     "notes": {
-      "en": "Now a full native recompilation (Crystal Cut) with online lobbies, server browser, 4-player Story co-op, restored cut content from the disc, 60 FPS lock, true widescreen, and runs on weak PCs too; a full rework is underway.",
-      "pt-br": "Agora uma recompilação nativa completa (Crystal Cut) com lobbies online, navegador de servidores, co-op da história para 4 jogadores, conteúdo cortado restaurado do disco, travado em 60 FPS, widescreen real e roda em PCs fracos também; uma reformulação completa está em andamento."
+      "en": "Now a full native recompilation (Crystal Cut 1.5 rework) verified 1:1 against PCSX2, with online lobbies, 4-player Story co-op, restored cut content, 60 FPS, true widescreen, and runs on weak PCs; a full rework was completed.",
+      "pt-br": "Agora uma recompilação nativa completa (Crystal Cut 1.5 rework) verificada 1:1 contra o PCSX2, com lobbies online, co-op da história para 4 jogadores, conteúdo cortado restaurado, 60 FPS, widescreen real e roda em PCs fracos; uma reformulação completa foi concluída."
     }
   },
   {
@@ -11032,16 +11034,20 @@
     "technique": "recomp",
     "toolchain": "PS2Recomp",
     "platforms": [
+      "linux",
       "windows",
       "macos",
-      "android"
+      "android",
+      "ios"
     ],
-    "graphics": [],
+    "graphics": [
+      "Vulkan"
+    ],
     "games": [
       {
         "id": "grand-theft-auto-liberty-city-stories",
         "tier": "ingame",
-        "source": "README: Free roam and all 76 mission entries start and run; nobody has played the whole story through yet."
+        "source": "README: Playable. Liberty City Stories' free roam and all 76 missions start and run. Found a bug?"
       },
       {
         "id": "grand-theft-auto-vice-city-stories",
@@ -11050,8 +11056,8 @@
       }
     ],
     "notes": {
-      "en": "Combines both games into one world via a bridge (experimental prototype); includes mod loader, launcher, high draw distance and other enhancements; Android port with touch controls.",
-      "pt-br": "Combina os dois jogos em um único mundo via uma ponte (protótipo experimental); inclui carregador de mods, launcher, distância de renderização alta e outros aprimoramentos; porta para Android com controles touch."
+      "en": "Both games are now declared playable; combines them into one world via a bridge (experimental); includes mod support, launcher, high draw distance, up to 240 fps and mobile ports with on-screen controls.",
+      "pt-br": "Agora ambos os jogos são declarados jogáveis; combina os dois em um único mundo via uma ponte (experimental); inclui suporte a mods, launcher, alta distância de renderização, até 240 fps e portas para mobile com controles na tela."
     }
   },
   {
@@ -11807,19 +11813,18 @@
       "windows"
     ],
     "graphics": [
-      "Vulkan",
-      "Direct3D 12"
+      "Vulkan"
     ],
     "games": [
       {
         "id": "sonic-the-hedgehog-4-episode-i",
         "tier": "ingame",
-        "source": "README: The project boots on Android, reaches menus and first-stage gameplay, and has measurable performance wins—but optimization, correctness, compatibility, and validation remain active engineering work."
+        "source": "README: Tested in this release"
       }
     ],
     "notes": {
-      "en": "Community experimental ARM64 AOT port of the Xbox 360 version; reaches first stage (Splash Hill Zone) with Vulkan on Android (POCO F7) and in-progress D3D12 on Windows; heavy focus on performance experiments and fixes.",
-      "pt-br": "Port experimental comunitário em AOT ARM64 da versão de Xbox 360; chega ao primeiro estágio (Splash Hill Zone) com Vulkan no Android (POCO F7) e D3D12 em progresso no Windows; foco intenso em experimentos e correções de desempenho."
+      "en": "Alpha 1 static recompilation of the PS3 version; tested to reach menus and Splash Hill Zone gameplay on Windows (RTX 5060) and Android (Poco F7, Moto G42) with touch/keyboard controls; audio untested by ear, online features do not work.",
+      "pt-br": "Recompilação estática Alpha 1 da versão de PS3; testada até menus e fase Splash Hill Zone no Windows (RTX 5060) e Android (Poco F7, Moto G42) com controles touch/teclado; áudio não testado por ouvido, recursos online não funcionam."
     }
   },
   {
@@ -12270,7 +12275,7 @@
       {
         "id": "the-legend-of-zelda-ocarina-of-time",
         "tier": "ingame",
-        "source": "README: Version 0.6.3, released. The game boots, plays and saves; frame interpolation, widescreen and the redrawn interface are in; ray traced lighting, saved moments, the free camera and controller support are in. Upgraded textures are being worked on next."
+        "source": "README: Version 0.6.4, released. The game boots, plays and saves; frame interpolation, widescreen and the redrawn interface are in; ray traced lighting, saved moments, the free camera and controller support are in. Upgraded textures are being worked on next."
       }
     ],
     "notes": {
@@ -15618,6 +15623,400 @@
     "notes": {
       "en": "Early WIP port; boots, renders first frames (noise), UI scripts active, post-process chain partially closed. Uses Metal for rendering on Apple Silicon.",
       "pt-br": "Port em estágio inicial de WIP; inicializa, renderiza os primeiros frames (ruído), scripts de UI ativos, cadeia de pós-processamento parcialmente fechada. Usa Metal para renderização no Apple Silicon."
+    }
+  },
+  {
+    "slug": "bonfire",
+    "name": "Bonfire",
+    "repo": "dfdx047/Bonfire",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "android",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "dark-souls-ii-scholar-of-the-first-sin",
+        "tier": "ingame",
+        "source": "README: both games booting to gameplay."
+      },
+      {
+        "id": "dark-souls-xbox360",
+        "tier": "ingame",
+        "source": "README: both games booting to gameplay."
+      }
+    ],
+    "notes": {
+      "en": "Native Android port of DS1 and DS2 SotFS (Xbox 360) via static recompilation to ARM64; includes custom launcher, touch controls, upscalers, frame generation; runs at 30 FPS with performance details provided.",
+      "pt-br": "Port nativo para Android de DS1 e DS2 SotFS (Xbox 360) via recompilação estática para ARM64; inclui launcher customizado, controles touch, upscalers e geração de frames; roda a 30 FPS com detalhes de performance."
+    }
+  },
+  {
+    "slug": "ghostbusters-reconnected",
+    "name": "Ghostbusters Reconnected",
+    "repo": "mrnecromancer247/ghostbusters-reconnected",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan",
+      "Direct3D 12"
+    ],
+    "games": [
+      {
+        "id": "ghostbusters-the-video-game",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Brings original Xbox 360 multiplayer (TU2) to PC with native renderer at 60 FPS, high resolutions, GTAO, CAS, FXAA/SMAA/MSAA; uses original netcode for LAN/VPN play without servers; includes launcher, career save, DLC support and achievements.",
+      "pt-br": "Traz o multiplayer original do Xbox 360 (TU2) para PC com renderizador nativo a 60 FPS, resoluções altas, GTAO, CAS, FXAA/SMAA/MSAA; usa o netcode original para jogar em LAN/VPN sem servidores; inclui launcher, salvamento de carreira, suporte a DLC e conquistas."
+    }
+  },
+  {
+    "slug": "dbz-infinite-world-vita",
+    "name": "Dragon Ball Z: Infinite World Vita",
+    "repo": "arielxflores/DBZ-Infinite-World-Vita",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "VitaGL"
+    ],
+    "games": [
+      {
+        "id": "dragon-ball-z-infinite-world",
+        "tier": "playable",
+        "source": "README: The whole game, from the logos through the menus, Dragon Mission and Dragon Duel; saving and loading included."
+      }
+    ],
+    "notes": {
+      "en": "Native PS Vita port via static recompilation of the PS2 USA release; runs at ~45 fps in fights (60 fps planned), full game support including movies and cheats.",
+      "pt-br": "Port nativo para PS Vita via recompilação estática da versão USA de PS2; roda a ~45 fps nas lutas (60 fps planejado), suporte completo ao jogo incluindo filmes e cheats."
+    }
+  },
+  {
+    "slug": "rawdanger-recomp",
+    "name": "Raw Danger! PC Port",
+    "repo": "rams95blue/rawdanger-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2-native-recomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan",
+      "Direct3D 12"
+    ],
+    "games": [
+      {
+        "id": "raw-danger",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Enhanced Edition combines US, EU and JP assets (voices, textures, fixes) with modern features like orbit camera, achievements, widescreen, high internal resolution and FOV. Built from user's own discs; launcher handles MODERN (enhanced) or LEGACY builds.",
+      "pt-br": "Edição Enhanced combina assets dos lançamentos US, EU e JP (vozes, texturas, correções) com recursos modernos como câmera orbital, conquistas, widescreen, alta resolução interna e FOV. Compilado a partir dos discos do usuário; launcher gerencia builds MODERN (enhanced) ou LEGACY."
+    }
+  },
+  {
+    "slug": "child-of-eden-recomp",
+    "name": "Child of Eden",
+    "repo": "psyrax/child-of-eden-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "child-of-eden",
+        "tier": "playable",
+        "source": "README: The game boots and is playable, and the first two archives (Matrix and Evolution) have been played from start to finish by a person on a ROG Ally."
+      }
+    ],
+    "notes": {
+      "en": "Static recomp of the 2011 Xbox 360 release using ReXGlue; runs at 60 fps on Linux x86_64 and ROG Ally (Steam Deck/ARM Linux). All six archives completed with cheats; first two fully by a human. VR experiments and gyro aiming included.",
+      "pt-br": "Recompilação estática da versão de Xbox 360 de 2011 usando ReXGlue; roda a 60 fps no Linux x86_64 e ROG Ally (Steam Deck/ARM Linux). Todos os seis arquivos foram completados com cheats; os dois primeiros foram zerados por uma pessoa. Inclui experimentos de VR e mira com giroscópio."
+    }
+  },
+  {
+    "slug": "toycommander-qilinrecomp",
+    "name": "Toy Commander QilinRecomp",
+    "repo": "Qilin1066/ToyCommander--QilinRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "windows",
+      "linux",
+      "macos",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "toy-commander",
+        "tier": "ingame",
+        "source": "README: Toy Commander plays from the movies through the menus into its missions, with sound, saves, the settings menu, four pads and the Jump Pack."
+      },
+      {
+        "id": "toy-racer",
+        "tier": "ingame",
+        "source": "README: Toy Racer plays through its menus into a race, with sound."
+      }
+    ],
+    "notes": {
+      "en": "Static recomp of two Dreamcast titles sharing an engine; supports x86-64 and ARM64, Vulkan 1.3 renderer, builds from user-provided Redump/GDI/CHD dumps. Toy Commander reaches missions; Toy Racer reaches races. No ROMs included.",
+      "pt-br": "Recompilação estática de dois jogos de Dreamcast que compartilham motor; suporta x86-64 e ARM64, renderizador Vulkan 1.3, compila a partir de dumps Redump/GDI/CHD fornecidos pelo usuário. Toy Commander chega às missões; Toy Racer chega às corridas. Sem ROMs incluídas."
+    }
+  },
+  {
+    "slug": "traumacentersorecomp",
+    "name": "Trauma Center: Second Opinion",
+    "repo": "RodoLy/TraumaCenterSORecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "WiiCompiled",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos",
+      "arm"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "trauma-center-second-opinion",
+        "tier": "ingame",
+        "source": "README: The game starts, reaches the title screen and plays its operations and story on Windows on ARM."
+      }
+    ],
+    "notes": {
+      "en": "Native port with mouse controls (stylus-style), widescreen support, launcher, and QoL options. Test build that reaches gameplay; Windows ARM tested, other platforms new.",
+      "pt-br": "Port nativo com controles de mouse (estilo stylus), suporte a tela larga, launcher e opções de qualidade de vida. Versão de teste que chega ao gameplay; testado no Windows ARM, outras plataformas são novas."
+    }
+  },
+  {
+    "slug": "fm4ever",
+    "name": "Forza Motorsport 4ever",
+    "repo": "ExxistanceDC/FM4ever",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "Opus",
+    "platforms": [
+      "windows",
+      "linux",
+      "steamdeck"
+    ],
+    "graphics": [
+      "Direct3D 12",
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "forza-motorsport-4",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Static recomp of Forza Motorsport 4 with native D3D12/Vulkan renderer, ultrawide/HDR/high FPS support, 800+ imported cars from other Forza titles, revived tracks, Steam Deck preset, controller enhancements, and ongoing car pack DLC imports from Forza Motorsport (2023). Currently in beta.",
+      "pt-br": "Recompilação estática de Forza Motorsport 4 com renderizador nativo D3D12/Vulkan, suporte a ultrawide/HDR/alta taxa de frames, mais de 800 carros importados de outros Forza, pistas revividas, preset para Steam Deck, melhorias em controles e pacotes de carros importados do Forza Motorsport (2023). Atualmente em beta."
+    }
+  },
+  {
+    "slug": "metropolisstreetracer-qilinrecomp",
+    "name": "Metropolis Street Racer",
+    "repo": "Qilin1066/MetropolisStreetRacer--QilinRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "QilinRecomp",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "metropolis-street-racer",
+        "tier": "ingame",
+        "source": "README: The game boots through its title cards to the title screen and the attract demo, and from there through a new game, player details and a memory-card save to the first race (San Francisco, Fisherman's Wharf), which runs at a steady 30 frames a second, as on the console, or at a higher rate (60, 144, the display's or unlimited: framerate in the settings menu's Display page) with the cars' physics still the original's, and drives. No whole lap has been played yet."
+      }
+    ],
+    "notes": {
+      "en": "Static recomp of the full Dreamcast game (SH-4 + ARM7 sound driver) to C++23; Vulkan 1.3 renderer; builds and runs on x86-64 and ARM64 (including Raspberry Pi 4/5); first race reachable but no full lap completed yet.",
+      "pt-br": "Recompilação estática do jogo completo de Dreamcast (SH-4 + driver de som ARM7) para C++23; renderizador Vulkan 1.3; compila e roda em x86-64 e ARM64 (incluindo Raspberry Pi 4/5); primeira corrida acessível, mas nenhuma volta completa foi jogada ainda."
+    }
+  },
+  {
+    "slug": "mw3nx",
+    "name": "MW3NX",
+    "repo": "dxmxlxtxxn/mw3nx",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "call-of-duty-modern-warfare-3",
+        "tier": "ingame",
+        "source": "README: Campaign and Special Ops (mw3sp) ✅ Playable: cutscenes at 60 fps, missions at 45-60 fps (PGO + LTO), saves and achievements"
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of MW3 (Xbox 360, TU24) for Switch; campaign, Special Ops and multiplayer in one NSP; online multiplayer via System Link over the internet; built on mw2nx; early v0.2.0 release with performance patches.",
+      "pt-br": "Recompilação estática de MW3 (Xbox 360, TU24) para Switch; campanha, Special Ops e multiplayer em um único NSP; multiplayer online via System Link pela internet; baseado no mw2nx; lançamento inicial v0.2.0 com patches de desempenho."
+    }
+  },
+  {
+    "slug": "mcla-recomp",
+    "name": "MCLA Recompiled",
+    "repo": "deiff/MCLA-Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XenonRecomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Direct3D 11"
+    ],
+    "games": [
+      {
+        "id": "midnight-club-los-angeles-complete-edition",
+        "tier": "intro",
+        "source": "README: reaching the Title Screen (PRESS START) at 60 FPS."
+      }
+    ],
+    "notes": {
+      "en": "Static recomp of Midnight Club: Los Angeles (Xbox 360) using XenonRecomp; reaches title screen with 2D/UI renderer at 60 FPS in D3D11, input/3D/audio still pending.",
+      "pt-br": "Recompilação estática de Midnight Club: Los Angeles (Xbox 360) usando XenonRecomp; chega à tela de título com renderizador 2D/UI a 60 FPS em D3D11, entrada/3D/áudio ainda pendentes."
+    }
+  },
+  {
+    "slug": "sonic-4-episode-1-definitive-edition-recompiled-xbox360-version-old",
+    "name": "Sonic the Hedgehog 4: Episode I Definitive Edition Recompiled",
+    "repo": "GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled-xbox360-version-old",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "android",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan",
+      "Direct3D 12"
+    ],
+    "games": [
+      {
+        "id": "sonic-the-hedgehog-4-episode-i",
+        "tier": "ingame",
+        "source": "README: The project boots on Android, reaches menus and first-stage gameplay, and has measurable performance wins"
+      }
+    ],
+    "notes": {
+      "en": "Community experimental ARM64 AOT recompilation (Xbox 360 to Android primary, Windows D3D12 secondary). Reaches first-stage gameplay with performance experiments and Vulkan/Xenos translation; still WIP with stutter and other issues.",
+      "pt-br": "Recompilação AOT experimental comunitária para ARM64 (Xbox 360 para Android principal, Windows D3D12 secundário). Alcança menus e primeira fase com experimentos de performance e tradução Vulkan/Xenos; ainda em progresso com stutter e outros problemas."
+    }
+  },
+  {
+    "slug": "thps2x-recompiled-android",
+    "name": "THPS 2X Recompiled",
+    "repo": "almost-drowned-rat/THPS2X-Recompiled-Android",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "xboxrecomp",
+    "platforms": [
+      "android",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "tony-hawks-pro-skater-2x",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Android arm64 port of the existing THPS 2X Recompiled (Xbox to native); builds the game on-device from a user-supplied USA ISO; supports 60/120 fps, custom soundtracks, Vulkan (Turnip recommended), touch/gamepad controls.",
+      "pt-br": "Port para Android arm64 do THPS 2X Recompiled existente (Xbox para nativo); compila o jogo no próprio dispositivo a partir de uma ISO USA fornecida pelo usuário; suporta 60/120 fps, trilhas sonoras customizadas, Vulkan (Turnip recomendado), controles touch/gamepad."
+    }
+  },
+  {
+    "slug": "tekkentagnativerecomp",
+    "name": "Tekken Tag Native Recomp",
+    "repo": "Isaaki87/TekkenTagNativeRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2-web-recomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan",
+      "Direct3D 12",
+      "WebGPU"
+    ],
+    "games": [
+      {
+        "id": "tekken-tag-tournament",
+        "tier": "ingame",
+        "source": "README: v0.1.0, first public version. Playable on Windows x64."
+      }
+    ],
+    "notes": {
+      "en": "First public release; focuses on accuracy with full EE/VU0/VU1 static recompilation, PGO, and fidelity checks. Windows-only for now with plans for Linux/Steam Deck/ARM; requires original NTSC-U ISO.",
+      "pt-br": "Primeiro lançamento público; foca em precisão com recompilação estática completa de EE/VU0/VU1, PGO e verificações de fidelidade. Apenas Windows por enquanto, com planos para Linux/Steam Deck/ARM; requer ISO NTSC-U original."
     }
   }
 ]

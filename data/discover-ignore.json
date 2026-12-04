@@ -1058,5 +1058,21 @@
   {
     "repo": "xxxsoekarno-lab/ngbrecomp",
     "reason": "Triage: The repository and README describe an AI research assistant tool using GPT and RAG, unrelated to any game port or static recompilation."
+  },
+  {
+    "repo": "scarletnx/xspe",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "zwaetschge/assassins-creed-2-android",
+    "reason": "Triage: This is a port of a Windows PC game, which is out of scope."
+  },
+  {
+    "repo": "noxgp/fnaf3_ps_vita",
+    "reason": "Triage: This is a from-scratch reimplementation of a Clickteam Fusion runtime, not static recompilation or a bbport-style runtime replacing console system libraries."
+  },
+  {
+    "repo": "TheRealestNwah/sotc-decomp",
+    "reason": "Triage: This is a matching decompilation; the native PC port has not started."
   }
 ]

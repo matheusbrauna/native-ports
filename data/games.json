@@ -2974,5 +2974,71 @@
     "title": "Blur",
     "console": "xbox360",
     "titleIds": []
+  },
+  {
+    "id": "dark-souls-xbox360",
+    "title": "Dark Souls",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "ghostbusters-the-video-game",
+    "title": "Ghostbusters: The Video Game",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "dragon-ball-z-infinite-world",
+    "title": "Dragon Ball Z: Infinite World",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "raw-danger",
+    "title": "Raw Danger!",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "child-of-eden",
+    "title": "Child of Eden",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "toy-commander",
+    "title": "Toy Commander",
+    "console": "dreamcast",
+    "titleIds": []
+  },
+  {
+    "id": "toy-racer",
+    "title": "Toy Racer",
+    "console": "dreamcast",
+    "titleIds": []
+  },
+  {
+    "id": "trauma-center-second-opinion",
+    "title": "Trauma Center: Second Opinion",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "metropolis-street-racer",
+    "title": "Metropolis Street Racer",
+    "console": "dreamcast",
+    "titleIds": []
+  },
+  {
+    "id": "tony-hawks-pro-skater-2x",
+    "title": "Tony Hawk's Pro Skater 2X",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "tekken-tag-tournament",
+    "title": "Tekken Tag Tournament",
+    "console": "ps2",
+    "titleIds": []
   }
 ]

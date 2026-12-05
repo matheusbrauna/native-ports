@@ -1074,5 +1074,49 @@
   {
     "repo": "TheRealestNwah/sotc-decomp",
     "reason": "Triage: This is a matching decompilation; the native PC port has not started."
+  },
+  {
+    "repo": "Zertrox123/x64-mac-recomp",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "imad-app2000/native-instruments-absynth-6",
+    "reason": "Triage: This is a Windows software synthesizer, not a console game port using recompilation or runtime techniques."
+  },
+  {
+    "repo": "Jacksonilham/native-instruments-reaktor-7",
+    "reason": "Triage: This is a software synthesizer and modular sound design tool, not a port of any console game."
+  },
+  {
+    "repo": "kapowell6/native-instruments-battery-5",
+    "reason": "Triage: This is a Windows VST/AAX plugin for music production, not a native port of a console game."
+  },
+  {
+    "repo": "Sophia-tiwari86/native-instruments-fm-8",
+    "reason": "Triage: This is a Windows VST plugin for music production, not a native port of a console game."
+  },
+  {
+    "repo": "sameerphillips11/native-instruments-monark",
+    "reason": "Triage: This is a software synthesizer plugin, not a video game port of any kind."
+  },
+  {
+    "repo": "Linox-IDK/LNX-xsp",
+    "reason": "Triage: It is a runtime compatibility layer / emulator for Xbox Series X|S games, not a native port of any specific game."
+  },
+  {
+    "repo": "Glitxhhh/XenosagaRecompiled",
+    "reason": "Triage: The repository is only a planned project with no code, no builds, and no implementation."
+  },
+  {
+    "repo": "zwaetschge/trackmania-turbo-android",
+    "reason": "Triage: The port targets a Windows PC game, which is out of scope."
+  },
+  {
+    "repo": "anthoo582/retrace-mcp",
+    "reason": "Triage: This is an MCP server and toolkit for reverse engineering, static analysis, decompilation assistance and porting workflows, not a game port itself."
+  },
+  {
+    "repo": "consolesplayingconsoles/dc-decomp-kickoff",
+    "reason": "Triage: This is a decompilation toolchain and AI-assisted decomp pipeline, not a finished native port or static recompilation of a specific game."
   }
 ]

@@ -566,5 +566,13 @@
   {
     "repo": "finalpantasy/ffxii-recomp",
     "reason": "Triage accepted it, but: Tier \"ingame\" for Final Fantasy XII: The Zodiac Age cites a quote that is not in the README: \"Boot to the title screen, the opening movie, New Game, and Load Game with existing Steam saves. Field play, talking to N\""
+  },
+  {
+    "repo": "caderbyshire/virtua-racing-vita",
+    "reason": "Triage accepted it, but: Console \"model1\" is not in the catalog yet (Virtua Racing)"
+  },
+  {
+    "repo": "anarqz/mkwmp-ps5",
+    "reason": "Triage accepted it, but: Draft entry is invalid: platforms may only contain linux, steamdeck, windows, macos, android, ios, arm, switch"
   }
 ]

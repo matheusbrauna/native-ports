@@ -855,19 +855,23 @@
     "toolchain": "ReXGlue",
     "platforms": [
       "linux",
+      "steamdeck",
+      "windows",
       "macos"
     ],
-    "graphics": [],
+    "graphics": [
+      "Vulkan"
+    ],
     "games": [
       {
         "id": "tony-hawks-project-8",
         "tier": "unrated",
-        "source": "README: Linux verified; macOS renders but heavy scenes are too slow"
+        "source": null
       }
     ],
     "notes": {
-      "en": "Linux is the main tested platform; macOS on Apple Silicon renders correctly but slows down in heavy scenes.",
-      "pt-br": "Linux é a plataforma principal de testes; no macOS com Apple Silicon renderiza certo, mas fica lento em cenas pesadas."
+      "en": "Beta native recompiler port using Vulkan; runs near 60 fps on Steam Deck and locked 60 on high-end Windows PCs, but 25-30 fps on M1 MacBook Pro.",
+      "pt-br": "Port beta via recompilação nativa usando Vulkan; roda próximo de 60 fps no Steam Deck e travado em 60 em PCs Windows potentes, mas 25-30 fps no MacBook Pro M1."
     }
   },
   {
@@ -3161,12 +3165,12 @@
       {
         "id": "monster-hunter-freedom-unite",
         "tier": "playable",
-        "source": "README: Single player can be played from start to finish. It is still early software: expect rough edges, and reports are welcome."
+        "source": "README: On the PSP games, single player can be played from start to finish."
       }
     ],
     "notes": {
-      "en": "Static recompilation ports of multiple PSP Monster Hunter games to Windows and Linux (including Steam Deck), all marked playable from start to finish in single-player with many modern features and online play support.",
-      "pt-br": "Ports por recompilação estática de vários jogos Monster Hunter do PSP para Windows e Linux (incluindo Steam Deck), todos marcados como jogáveis do início ao fim no modo um jogador com diversos recursos modernos e suporte a jogo online."
+      "en": "Static recompilation ports of multiple PSP Monster Hunter games (plus one 3DS title in development) to Windows and Linux (including Steam Deck), with single-player marked playable from start to finish, modern features, and online play support.",
+      "pt-br": "Ports por recompilação estática de vários jogos Monster Hunter do PSP (mais um título de 3DS em desenvolvimento) para Windows e Linux (incluindo Steam Deck), com modo um jogador marcado como jogável do início ao fim, recursos modernos e suporte a jogo online."
     }
   },
   {
@@ -4909,18 +4913,20 @@
     "kind": "port",
     "technique": "recomp",
     "toolchain": "PS2Recomp",
-    "platforms": [],
+    "platforms": [
+      "windows"
+    ],
     "graphics": [],
     "games": [
       {
         "id": "devil-may-cry",
         "tier": "wip",
-        "source": "README: Status: work in progress. This is a reverse-engineering / bring-up project, not a playable port."
+        "source": "README: Status: work in progress. This is a reverse-engineering / bring-up project, NOT PLAYABLE — not a playable port."
       }
     ],
     "notes": {
-      "en": "Experimental static recompilation of Devil May Cry for PS2 using PS2Recomp, currently in progress and able to reach intro cutscenes.",
-      "pt-br": "Recompilação estática experimental de Devil May Cry para PS2 usando PS2Recomp, atualmente em desenvolvimento e capaz de alcançar as cenas de introdução."
+      "en": "Experimental static recompilation of Devil May Cry using PS2Recomp; reaches boot, menus, opening movies with audio, and a first castle gameplay checkpoint where Dante moves, but runs far below real time (5–11 fps) with many graphical and audio issues.",
+      "pt-br": "Recompilação estática experimental de Devil May Cry usando PS2Recomp; chega ao boot, menus, filmes de abertura com áudio e um checkpoint inicial de gameplay no castelo onde Dante se move, mas roda bem abaixo do tempo real (5–11 fps) com vários problemas gráficos e de áudio."
     }
   },
   {
@@ -12269,18 +12275,19 @@
       "windows"
     ],
     "graphics": [
-      "Direct3D 12"
+      "Direct3D 12",
+      "Vulkan"
     ],
     "games": [
       {
         "id": "the-legend-of-zelda-ocarina-of-time",
         "tier": "ingame",
-        "source": "README: Version 0.6.4, released. The game boots, plays and saves; frame interpolation, widescreen and the redrawn interface are in; ray traced lighting, saved moments, the free camera and controller support are in. Upgraded textures are being worked on next."
+        "source": "README: Version 0.6.4, released, and maintained. New versions keep coming with fixes, quality of life updates and new features."
       }
     ],
     "notes": {
-      "en": "Static recompilation of NTSC-U 1.0 with raytraced lighting, frame interpolation, widescreen, and modern features; requires the user to supply their own ROM.",
-      "pt-br": "Recompilação estática da versão NTSC-U 1.0 com iluminação raytraced, interpolação de frames, widescreen e recursos modernos; exige que o usuário forneça sua própria ROM."
+      "en": "Static recompilation of NTSC-U 1.0 with raytraced lighting (optional on D3D12), frame interpolation, widescreen, texture packs, free camera, saved moments and modern QoL features; requires the user to supply their own ROM. Linux, macOS and Steam Deck support are planned but not yet available.",
+      "pt-br": "Recompilação estática da versão NTSC-U 1.0 com iluminação raytraced (opcional no D3D12), interpolação de frames, widescreen, pacotes de texturas, câmera livre, momentos salvos e recursos modernos de qualidade de vida; exige que o usuário forneça sua própria ROM. Suporte a Linux, macOS e Steam Deck está planejado, mas ainda não disponível."
     }
   },
   {
@@ -12413,12 +12420,12 @@
       {
         "id": "tokyo-mirage-sessions-fe-encore",
         "tier": "ingame",
-        "source": "README: v0.2.1 beta. It is tested up to chapter 3 with saving and loading, on NVIDIA RTX and AMD Radeon (desktop and handheld). Anything after that is unknown territory, as are Intel GPUs, weaker PCs and Linux / Steam Deck: bug reports are very welcome."
+        "source": "README: v0.2.3 beta. It is tested up to chapter 3 with saving and loading, on NVIDIA RTX and AMD Radeon (desktop and handheld), a GeForce 920MX laptop and Steam Deck. Anything after that is unknown territory, as are Intel GPUs and other Linux PCs: bug reports are very welcome."
       }
     ],
     "notes": {
-      "en": "AI-assisted static recomp of the 1.0.0 Switch version to native x64; supports up to 4K/240fps, DLSS/FSR3, mods, and many QoL features. v0.2.1 beta tested up to chapter 3 on NVIDIA/AMD (Linux/Steam Deck experimental).",
-      "pt-br": "Recompilação estática assistida por IA da versão 1.0.0 do Switch para x64 nativo; suporta até 4K/240fps, DLSS/FSR3, mods e vários recursos de qualidade de vida. Beta v0.2.1 testado até o capítulo 3 em NVIDIA/AMD (Linux/Steam Deck experimental)."
+      "en": "AI-assisted static recomp of the 1.0.0 Switch version to native x64; supports up to 4K/240fps, DLSS/FSR3, mods, and many QoL features. v0.2.3 beta tested up to chapter 3 on NVIDIA/AMD including Steam Deck (Linux experimental).",
+      "pt-br": "Recompilação estática assistida por IA da versão 1.0.0 do Switch para x64 nativo; suporta até 4K/240fps, DLSS/FSR3, mods e vários recursos de qualidade de vida. Beta v0.2.3 testado até o capítulo 3 em NVIDIA/AMD incluindo Steam Deck (Linux experimental)."
     }
   },
   {
@@ -14175,12 +14182,12 @@
       {
         "id": "shining-force-exa",
         "tier": "ingame",
-        "source": "README: 0.7.8 Beta, playable at native 60 FPS on Windows x64 (plus an experimental Linux x64 / Steam Deck build) for both USA (SLUS-21567) and Japan (SLPM-66646) releases. See CHANGELOG.md for recent changes. A full start-to-finish playthrough has not been verified yet."
+        "source": "README: 0.8.1.1 Beta, playable at native 60 FPS on Windows x64 (plus an experimental Linux x64 / Steam Deck build) for both USA (SLUS-21567) and Japan (SLPM-66646) releases. Includes an optional experimental Geo RT prototype (hardware ray tracing) alongside AMD FSR 3.1/4 (with FSR 3.1 built in on Linux), NVIDIA DLSS 3/4/4.5, DLSS Ray Reconstruction, and DLSS Frame Generation (all disabled by default). See CHANGELOG.md for recent changes. A full start-to-finish playthrough has not been verified yet."
       }
     ],
     "notes": {
-      "en": "Native Geo renderer (Vulkan 1.2+) with 60 FPS, true widescreen/ultrawide, MSAA, draw distance scaling, save states, and in-game menu. Now at v0.7.8 Beta with instant intro skip and F12 screenshots; full campaign verification still pending.",
-      "pt-br": "Renderizador Geo nativo (Vulkan 1.2+) com 60 FPS, widescreen/ultrawide verdadeiro, MSAA, escalonamento de draw distance, save states e menu no jogo. Agora na v0.7.8 Beta com pulo instantâneo de intro e screenshots com F12; verificação completa da campanha ainda pendente."
+      "en": "Now at v0.8.1.1 Beta with optional experimental Geo RT ray-traced shadows/reflections/GI, DLSS 4.5, FSR 4, and other upscaling; full campaign verification still pending.",
+      "pt-br": "Agora na v0.8.1.1 Beta com Geo RT experimental opcional (sombras/reflexos/GI com ray tracing), DLSS 4.5, FSR 4 e outros upscaling; verificação completa da campanha ainda pendente."
     }
   },
   {
@@ -14577,12 +14584,12 @@
       {
         "id": "watch-dogs",
         "tier": "ingame",
-        "source": "README: Campaign intro and interactive mission prompts reached; dark 3D rendering and ~5–7 FPS in Run 011 remain unresolved"
+        "source": "README: Save/load verified on Switch hardware; full campaign, TU4 and DLC remain unverified"
       }
     ],
     "notes": {
-      "en": "Experimental Xbox 360 to Switch static recompilation; reaches menus, audio, cutscenes and mission triggers on hardware but 3D rendering is dark and framerate low; no binary releases.",
-      "pt-br": "Recompilação estática experimental de Xbox 360 para Switch; chega a menus, áudio, cutscenes e gatilhos de missões no hardware, mas a renderização 3D está escura e o framerate baixo; sem releases binárias."
+      "en": "Experimental static recompilation from Xbox 360; now reaches stable menus/audio/cutscenes/saves on real Switch hardware with 15–25.9 FPS in 3D gameplay, but lighting fix and full campaign still pending; no binary releases.",
+      "pt-br": "Recompilação estática experimental de Xbox 360; agora chega a menus/áudio/cutscenes/saves estáveis no hardware Switch real com 15–25.9 FPS em jogabilidade 3D, mas correção de iluminação e campanha completa ainda pendentes; sem releases binárias."
     }
   },
   {
@@ -16017,6 +16024,230 @@
     "notes": {
       "en": "First public release; focuses on accuracy with full EE/VU0/VU1 static recompilation, PGO, and fidelity checks. Windows-only for now with plans for Linux/Steam Deck/ARM; requires original NTSC-U ISO.",
       "pt-br": "Primeiro lançamento público; foca em precisão com recompilação estática completa de EE/VU0/VU1, PGO e verificações de fidelidade. Apenas Windows por enquanto, com planos para Linux/Steam Deck/ARM; requer ISO NTSC-U original."
+    }
+  },
+  {
+    "slug": "project8native",
+    "name": "Project8Native",
+    "repo": "theokyr/Project8Native",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows",
+      "macos"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "tony-hawks-project-8",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Beta native port of Tony Hawk's Project 8 (Xbox 360) via static recompilation; runs on Linux/Steam Deck, Windows, and Apple Silicon Mac with Vulkan (Metal via MoltenVK); requires own ISO; performance data given but no overall status quoted.",
+      "pt-br": "Port nativo beta de Tony Hawk's Project 8 (Xbox 360) via recompilação estática; roda em Linux/Steam Deck, Windows e Mac Apple Silicon com Vulkan (Metal via MoltenVK); requer ISO própria; há dados de performance mas sem citação de status geral."
+    }
+  },
+  {
+    "slug": "yakuza-dead-souls-recomp",
+    "name": "Yakuza: Dead Souls Recomp",
+    "repo": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps3recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "yakuza-dead-souls",
+        "tier": "ingame",
+        "source": "README: Beta. The game boots and plays through on Linux, but only a few people on a few PCs have played it."
+      }
+    ],
+    "notes": {
+      "en": "PS3 recompilation port with built-in 60 FPS patch, Vulkan renderer, and launcher-based install from a specific USA disc dump. Currently in beta with limited testing.",
+      "pt-br": "Port de recompilação do PS3 com patch de 60 FPS integrado, renderizador Vulkan e instalador via launcher a partir de um dump específico do disco USA. Atualmente em beta com testes limitados."
+    }
+  },
+  {
+    "slug": "mechassault-xbox-pc-recomp",
+    "name": "MechAssault",
+    "repo": "CaiusCodes/MechAssault-Xbox-PC-Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XboxXBE-Recomp",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows"
+    ],
+    "graphics": [
+      "Direct3D 12",
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mechassault",
+        "tier": "ingame",
+        "source": "README: Not every campaign mission has been played through on this version yet."
+      }
+    ],
+    "notes": {
+      "en": "Native PC port with widescreen, high FPS, KBM support, split-screen, System Link multiplayer (online via virtual LAN). Built from player's own Rev 1 copy; first launch recompiles it.",
+      "pt-br": "Port nativo para PC com widescreen, alto FPS, suporte a teclado e mouse, tela dividida e multiplayer System Link (online via LAN virtual). Construído a partir da cópia Rev 1 do jogador; a primeira execução recompila o jogo."
+    }
+  },
+  {
+    "slug": "ridgeracer7-qilinrecomp",
+    "name": "Ridge Racer 7",
+    "repo": "Qilin1066/RidgeRacer7--QilinRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "QilinRecomp",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "ios",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "ridge-racer-7",
+        "tier": "ingame",
+        "source": "README: Runs from start-up through its logos, title film and menus to its first race, with the 3D world drawn, music, films, a controller and saves. Some drawing is still wrong, and it has only been built and run on Windows."
+      }
+    ],
+    "notes": {
+      "en": "Static recomp of Ridge Racer 7 (PS3) to C++23; supports widescreen, high resolution, 120 fps with interpolation, texture packs, SMAA and FSR 1; runs on desktop, ARM (incl. Raspberry Pi), and iOS/iPad via Mac build.",
+      "pt-br": "Recompilação estática de Ridge Racer 7 (PS3) para C++23; suporta widescreen, alta resolução, 120 fps com interpolação, pacotes de texturas, SMAA e FSR 1; roda em desktop, ARM (incluindo Raspberry Pi) e iOS/iPad via build no Mac."
+    }
+  },
+  {
+    "slug": "tvc-stars",
+    "name": "TvC Stars",
+    "repo": "kensaiken/TvC-Stars",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "tatsunoko-vs-capcom-ultimate-all-stars",
+        "tier": "ingame",
+        "source": "README: Versión 0.1.0: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado)."
+      }
+    ],
+    "notes": {
+      "en": "Native Windows port of the Wii fighting game via static recompilation of main.dol; supports up to 4x+ internal resolution, widescreen, HD texture packs, native controller support for Xbox/DualSense/Switch Pro, and runs at stable 60 fps.",
+      "pt-br": "Port nativo para Windows do jogo de luta do Wii via recompilação estática do main.dol; suporta resolução interna de até 4x ou mais, tela panorâmica, pacotes de texturas HD, suporte nativo a controles Xbox/DualSense/Switch Pro e roda a 60 fps estáveis."
+    }
+  },
+  {
+    "slug": "mariokartdd-qilinrecomp",
+    "name": "Mario Kart: Double Dash!!",
+    "repo": "Qilin1066/MarioKartDD--QilinRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "QilinRecomp",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos",
+      "ios",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "mario-kart-double-dash",
+        "tier": "ingame",
+        "source": "README: The game plays from the disc through the opening movie, the title and every menu into races, a whole cup, time trials with ghosts, split screen and battle, with sound and memory cards."
+      }
+    ],
+    "notes": {
+      "en": "Native port via static recompilation with enhancements including any aspect ratio (Hor+), high frame rates via interpolation, FSR, texture packs, anisotropic filtering, and 5.1 audio. Runs on desktop, ARM Linux (Raspberry Pi), macOS, and iOS/iPadOS. Status covers full menus and gameplay modes but does not claim the game is fully completable end-to-end.",
+      "pt-br": "Port nativo via recompilação estática com melhorias como qualquer proporção de tela (Hor+), altas taxas de quadros por interpolação, FSR, pacotes de texturas, filtragem anisotrópica e áudio 5.1. Roda em desktop, Linux ARM (Raspberry Pi), macOS e iOS/iPadOS. O status cobre menus completos e modos de jogabilidade, mas não afirma que o jogo é totalmente completável do início ao fim."
+    }
+  },
+  {
+    "slug": "alicemacnessreturns",
+    "name": "AliceMacnessReturns",
+    "repo": "TheCodeGuardian/AliceMacnessReturns",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "macos",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "alice-madness-returns",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Unofficial native port for Apple Silicon Macs (arm64) using local recompilation of the Xbox 360 executable; tested on M4 but no full playthrough validated; uses MoltenVK.",
+      "pt-br": "Port nativo não oficial para Macs Apple Silicon (arm64) via recompilação local do executável de Xbox 360; testado em M4 mas sem validação de jogatina completa; usa MoltenVK."
+    }
+  },
+  {
+    "slug": "fzerogx-nx",
+    "name": "F-Zero GX",
+    "repo": "Thaolia/FZeroGX-nx",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "devkitA64",
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "deko3d"
+    ],
+    "games": [
+      {
+        "id": "f-zero-gx",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Built from fzero-gx-decomp sources compiled for AArch64 with a custom platform layer replacing GameCube APIs (GX→deko3d renderer, memory cards, launcher). Runs on real Switch hardware and Ryujinx; no emulation, assets loaded from user disc.",
+      "pt-br": "Construído a partir das fontes da decompilação fzero-gx-decomp compiladas para AArch64 com uma camada de plataforma customizada substituindo as APIs do GameCube (renderizador GX→deko3d, memory cards, launcher). Roda no hardware real do Switch e no Ryujinx; sem emulação, assets carregados do disco do usuário."
     }
   }
 ]

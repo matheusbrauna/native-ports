@@ -3040,5 +3040,35 @@
     "title": "Tekken Tag Tournament",
     "console": "ps2",
     "titleIds": []
+  },
+  {
+    "id": "yakuza-dead-souls",
+    "title": "Yakuza: Dead Souls",
+    "console": "ps3",
+    "titleIds": []
+  },
+  {
+    "id": "mechassault",
+    "title": "MechAssault",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "ridge-racer-7",
+    "title": "Ridge Racer 7",
+    "console": "ps3",
+    "titleIds": []
+  },
+  {
+    "id": "tatsunoko-vs-capcom-ultimate-all-stars",
+    "title": "Tatsunoko vs. Capcom: Ultimate All-Stars",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "f-zero-gx",
+    "title": "F-Zero GX",
+    "console": "gamecube",
+    "titleIds": []
   }
 ]

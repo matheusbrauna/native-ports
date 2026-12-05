@@ -4920,7 +4920,7 @@
     "games": [
       {
         "id": "devil-may-cry",
-        "tier": "ingame",
+        "tier": "wip",
         "source": "README: Status: work in progress. This is a reverse-engineering / bring-up project, NOT PLAYABLE — not a playable port."
       }
     ],

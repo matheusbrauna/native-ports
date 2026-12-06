@@ -1118,5 +1118,13 @@
   {
     "repo": "consolesplayingconsoles/dc-decomp-kickoff",
     "reason": "Triage: This is a decompilation toolchain and AI-assisted decomp pipeline, not a finished native port or static recompilation of a specific game."
+  },
+  {
+    "repo": "vs-sr-dev/ndskit",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "OMetaVR/DiOShonored",
+    "reason": "Likely a tool, list or emulator (matched its description)"
   }
 ]

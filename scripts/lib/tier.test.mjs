@@ -32,6 +32,7 @@ const NOT_COMPLETION = [
   "Full speed docked: 59-60 fps at 98-99.8 % game speed in the measured levels, docked with the CPU at 1785 MHz",
   "A Nintendo Switch homebrew port (.nro) of Bomberman 64: Recompiled.",
   "the whole game is compiled to AArch64 code",
+  "The whole game checked 1:1 against PCSX2",
   "you need the full game files",
   "not checked through the whole game",
   "a full play-through has not been verified",

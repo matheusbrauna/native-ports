@@ -9140,7 +9140,7 @@
     "games": [
       {
         "id": "timesplitters-2-ps2",
-        "tier": "playable",
+        "tier": "ingame",
         "source": "README: The whole game checked 1:1 against PCSX2, Co-op Story in one click, USA and PAL in the same matches, widescreen fixes everywhere, smoother mouse aiming, 7 % less CPU and a new launcher look."
       }
     ],

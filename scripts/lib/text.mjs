@@ -18,7 +18,7 @@ export const quoteOf = (source) => (source ?? "").replace(/^README:\s*/, "");
 const COMPLETION_SIGNAL = new RegExp(
   [
     // "the whole game plays like ..." is a goal, and "whole game playable 90 %" is unfinished.
-    String.raw`\b(?:entire|whole|full) games?\b(?!\s+(?:files|data|dump|rom|iso|image|disc|is not|is compiled|was compiled|plays like|playable\s*\|?\s*\d))`,
+    String.raw`\b(?:entire|whole|full) games?\b(?!\s+(?:files|data|dump|rom|iso|image|disc|checked|is not|is compiled|was compiled|plays like|playable\s*\|?\s*\d))`,
     String.raw`\bbeginning to end\b`,
     String.raw`\bstart to finish\b`,
     String.raw`\bend to end\b`,

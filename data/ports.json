@@ -4118,21 +4118,17 @@
       "linux",
       "steamdeck"
     ],
-    "graphics": [
-      "Direct3D 11",
-      "Metal",
-      "Vulkan"
-    ],
+    "graphics": [],
     "games": [
       {
         "id": "dead-or-alive-2-ultimate",
-        "tier": "ingame",
-        "source": "README: This is an alpha. Story, Watch and the attract demo play on every stage, but many modes and characters have not been played through yet."
+        "tier": "unrated",
+        "source": null
       }
     ],
     "notes": {
-      "en": "Native Xbox port of Dead or Alive 2 Ultimate via static recompilation with xboxrecomp. Now features online play with rollback netcode, up to 4K widescreen, full unlocks, jukebox, mods, and Steam Deck support; still alpha with many modes untested.",
-      "pt-br": "Port nativo do Xbox de Dead or Alive 2 Ultimate via recompilação estática com xboxrecomp. Agora inclui jogo online com rollback netcode, até 4K em widescreen, todos os desbloqueios, jukebox, mods e suporte a Steam Deck; ainda em alpha com muitos modos não testados."
+      "en": "Native Xbox port of Dead or Alive 2 Ultimate featuring rollback netcode, up to 4K widescreen, mod support, and Steam Deck compatibility. The README no longer states a playability status, focusing instead on decompilation progress.",
+      "pt-br": "Port nativo de Xbox de Dead or Alive 2 Ultimate com rollback netcode, até 4K widescreen, suporte a mods e compatibilidade com Steam Deck. O README não especifica mais um estado de jogabilidade, focando no progresso da descompilação."
     }
   },
   {
@@ -16248,6 +16244,94 @@
     "notes": {
       "en": "Built from fzero-gx-decomp sources compiled for AArch64 with a custom platform layer replacing GameCube APIs (GX→deko3d renderer, memory cards, launcher). Runs on real Switch hardware and Ryujinx; no emulation, assets loaded from user disc.",
       "pt-br": "Construído a partir das fontes da decompilação fzero-gx-decomp compiladas para AArch64 com uma camada de plataforma customizada substituindo as APIs do GameCube (renderizador GX→deko3d, memory cards, launcher). Roda no hardware real do Switch e no Ryujinx; sem emulação, assets carregados do disco do usuário."
+    }
+  },
+  {
+    "slug": "saintsrow-xexrecomp",
+    "name": "Saints Row - XEX Recomp",
+    "repo": "TGP482/SaintsRow-XEXRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "Xbox 360 XEX Recomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "DirectX 12",
+      "DirectX 11",
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "saints-row",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Unofficial PC port using static recompilation, offering DirectX 11/12 and Vulkan renderers, extended visual settings, texture modding, and direct IP System Link multiplayer.",
+      "pt-br": "Porte não oficial para PC por recompilação estática, com suporte a DirectX 11/12 e Vulkan, configurações visuais aprimoradas, mods de textura e multijogador System Link via IP direto."
+    }
+  },
+  {
+    "slug": "3dnewland",
+    "name": "3DNewLand",
+    "repo": "gminustwo/3DNewLand",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows",
+      "macos",
+      "android"
+    ],
+    "graphics": [
+      "Vulkan",
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "super-mario-3d-land",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of the 3DS platformer featuring a single-screen layout with touch elements mapped to overlay menus and buttons, widescreen and ultrawide support, and frame rates up to 144 FPS.",
+      "pt-br": "Recompilação estática do jogo de plataforma do 3DS com layout em tela única adaptando elementos de toque em menus e botões sobrepostos, suporte a widescreen e ultrawide e taxas de quadros de até 144 FPS."
+    }
+  },
+  {
+    "slug": "skywardrecomp",
+    "name": "SkywardRecomp",
+    "repo": "Ramasanjaya22/SkywardRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "LAS Recomp",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan",
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "the-legend-of-zelda-skyward-sword-hd",
+        "tier": "playable",
+        "source": "README: Overall: 100%"
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Skyward Sword HD with Vulkan and Metal renderers, DLSS and FSR upscaling, ultrawide support, and texture pack modding.",
+      "pt-br": "Recompilação estática de Skyward Sword HD com renderizadores Vulkan e Metal, upscaling por DLSS e FSR, suporte a ultrawide e mods de pacotes de textura."
     }
   }
 ]

@@ -1130,5 +1130,13 @@
   {
     "repo": "fthomys/ReSettlered4",
     "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "AliGothenburg/VagrantStory-Port",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "zwaetschge/sims-legacy-android",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
   }
 ]

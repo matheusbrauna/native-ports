@@ -3070,5 +3070,17 @@
     "title": "F-Zero GX",
     "console": "gamecube",
     "titleIds": []
+  },
+  {
+    "id": "super-mario-3d-land",
+    "title": "Super Mario 3D Land",
+    "console": "3ds",
+    "titleIds": []
+  },
+  {
+    "id": "the-legend-of-zelda-skyward-sword-hd",
+    "title": "The Legend of Zelda: Skyward Sword HD",
+    "console": "switch",
+    "titleIds": []
   }
 ]

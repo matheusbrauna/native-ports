@@ -1698,12 +1698,12 @@
       {
         "id": "blast-corps",
         "tier": "unrated",
-        "source": "README: v0.84 beta candidate"
+        "source": null
       }
     ],
     "notes": {
-      "en": "Blast Corps for Linux and Windows with a new main menu in front of the original file selector.",
-      "pt-br": "Blast Corps para Linux e Windows com um novo menu principal antes do seletor de arquivos original."
+      "en": "Power Dozer reached its final release (v0.85) and was archived in favor of blastcorps-recomp.",
+      "pt-br": "O Power Dozer chegou à sua versão final (v0.85) e foi arquivado em favor do blastcorps-recomp."
     }
   },
   {
@@ -5575,12 +5575,12 @@
       {
         "id": "tekken-6",
         "tier": "wip",
-        "source": "README: the first genuine hybrid Android ARM64 debug APK is built and signed; Milestones 003 and 004 remain in progress. The game is not playable and the title screen and menus have not been reached."
+        "source": "README: Status (2026-12-10): the genuine hybrid Android ARM64 debug APK is built and signed; Milestones 003 and 004 remain in progress. The game is not playable and the title screen and menus have not been reached."
       }
     ],
     "notes": {
-      "en": "Azazel6 is an experimental native Android port of Tekken 6 for PSP using PSPRecomp static recompilation; a hybrid debug APK now builds and executes limited code on emulated ARM64 but remains far from playable.",
-      "pt-br": "Azazel6 é um port nativo experimental para Android de Tekken 6 para PSP usando recompilação estática via PSPRecomp; um APK híbrido de debug agora é compilado e executa código limitado em ARM64 emulado, mas ainda está longe de ser jogável."
+      "en": "Azazel6 is an experimental native Android port of Tekken 6 for PSP using PSPRecomp static recompilation; a hybrid debug APK executes limited code under ARM64 emulation, but remains far from playable.",
+      "pt-br": "Azazel6 é um port nativo experimental para Android de Tekken 6 para PSP usando recompilação estática via PSPRecomp; um APK híbrido de debug executa código limitado sob emulação ARM64, mas ainda está longe de ser jogável."
     }
   },
   {
@@ -8130,12 +8130,12 @@
       {
         "id": "nhl-hitz-pro",
         "tier": "ingame",
-        "source": "README: The intro movies, menus, team select and full matches all play, in widescreen, at up to 5x the Xbox's resolution and up to 240 fps."
+        "source": "README: The intro movies, menus, team select and full matches all play, in widescreen, at up to 5x the Xbox's resolution and up to 240 fps, with up to four players on one PC or online, Windows and Linux together."
       }
     ],
     "notes": {
-      "en": "A static recompilation of NHL Hitz Pro for Windows and Linux using xboxrecomp, with widescreen, up to 5x resolution, up to 240 fps, 4-player controller support via SDL3, and an optional 4x hi-res texture pack.",
-      "pt-br": "Uma recompilação estática de NHL Hitz Pro para Windows e Linux usando xboxrecomp, com widescreen, até 5x de resolução, até 240 fps, suporte a 4 controles via SDL3 e pacote opcional de texturas em 4x."
+      "en": "A static recompilation of NHL Hitz Pro for Windows and Linux using xboxrecomp, featuring widescreen rendering up to 5x resolution, 240 fps, 4-player local and online multiplayer, and an optional hi-res texture pack.",
+      "pt-br": "Uma recompilação estática de NHL Hitz Pro para Windows e Linux usando xboxrecomp, com renderização em widescreen até 5x de resolução, 240 fps, multijogador local e online para até 4 jogadores e pacote opcional de texturas em alta resolução."
     }
   },
   {
@@ -16332,6 +16332,289 @@
     "notes": {
       "en": "Static recompilation of Skyward Sword HD with Vulkan and Metal renderers, DLSS and FSR upscaling, ultrawide support, and texture pack modding.",
       "pt-br": "Recompilação estática de Skyward Sword HD com renderizadores Vulkan e Metal, upscaling por DLSS e FSR, suporte a ultrawide e mods de pacotes de textura."
+    }
+  },
+  {
+    "slug": "shizzox",
+    "name": "ShizzoX",
+    "repo": "NoRain211/ShizzoX",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows",
+      "macos"
+    ],
+    "graphics": [
+      "Direct3D 11",
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "dead-or-alive-xtreme-beach-volleyball",
+        "tier": "playable",
+        "source": "README: Fully playable as of 0.4 Beta."
+      }
+    ],
+    "notes": {
+      "en": "Native port of Dead or Alive Xtreme Beach Volleyball for Windows, macOS, Linux, and Steam Deck built via static recompilation.",
+      "pt-br": "Port nativo de Dead or Alive Xtreme Beach Volleyball para Windows, macOS, Linux e Steam Deck feito via recompilação estática."
+    }
+  },
+  {
+    "slug": "resistance-fall-of-man-recomp",
+    "name": "Resistance: Fall of Man",
+    "repo": "miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps3recomp",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows"
+    ],
+    "graphics": [
+      "Direct3D 12"
+    ],
+    "games": [
+      {
+        "id": "resistance-fall-of-man",
+        "tier": "ingame",
+        "source": "README: Every chapter has been played on my PC, and a player finished the whole campaign on 0.3.1 (#48), but I haven't completed it in one run yet."
+      }
+    ],
+    "notes": {
+      "en": "A native PC port of the PS3 launch title Resistance: Fall of Man, recompiled via a modified ps3recomp with a custom Direct3D 12 renderer. Features high frame rates, upscaling technologies (DLSS, FSR 3.1, XeSS), native mouse control, and local co-op.",
+      "pt-br": "Port nativo para PC do jogo de lançamento do PS3 Resistance: Fall of Man, recompilado via ps3recomp modificado com renderizador Direct3D 12 próprio. Inclui suporte a altas taxas de quadros, upscaling (DLSS, FSR 3.1, XeSS), controle nativo pelo mouse e co-op local."
+    }
+  },
+  {
+    "slug": "shizzo2u",
+    "name": "Shizzo2U",
+    "repo": "NoRain211/Shizzo2U",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows",
+      "macos"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "dead-or-alive-2-ultimate",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation port of Dead or Alive 2 Ultimate for Windows, macOS, and Linux with Steam Deck support and rollback netcode.",
+      "pt-br": "Port por recompilação estática de Dead or Alive 2 Ultimate para Windows, macOS e Linux com suporte a Steam Deck e netcode com rollback."
+    }
+  },
+  {
+    "slug": "resistance3port",
+    "name": "Resistance 3",
+    "repo": "miroslavdanutalexandru-alt/Resistance3Port",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps3recomp",
+    "platforms": [
+      "windows",
+      "linux",
+      "steamdeck"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "resistance-3",
+        "tier": "ingame",
+        "source": "README: Every chapter has been played on my PC, but the campaign hasn't been completed in one run yet."
+      }
+    ],
+    "notes": {
+      "en": "A static recompilation of Resistance 3 for PC built with ps3recomp and RPCS3's Vulkan renderer, supporting high frame rates, ultrawide resolutions, DLSS/FSR upscaling, and mouse and keyboard controls.",
+      "pt-br": "Uma recompilação estática de Resistance 3 para PC feita com ps3recomp e o renderizador Vulkan do RPCS3, com suporte a altas taxas de quadros, resoluções ultrawide, upscaling DLSS/FSR e controles de mouse e teclado."
+    }
+  },
+  {
+    "slug": "resistance2port",
+    "name": "Resistance 2",
+    "repo": "miroslavdanutalexandru-alt/Resistance2Port",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps3recomp",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "resistance-2",
+        "tier": "ingame",
+        "source": "README: Every chapter has been played on my PC, but the campaign hasn't been completed in one run yet."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Resistance 2 for Windows and Linux/Steam Deck using ps3recomp and RPCS3's Vulkan renderer.",
+      "pt-br": "Recompilação estática de Resistance 2 para Windows e Linux/Steam Deck utilizando ps3recomp e o renderizador Vulkan do RPCS3."
+    }
+  },
+  {
+    "slug": "shizzo3",
+    "name": "Shizzo3",
+    "repo": "NoRain211/Shizzo3",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [
+      "Direct3D 11",
+      "Vulkan",
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "dead-or-alive-3",
+        "tier": "ingame",
+        "source": "README: Playable, in early testing."
+      }
+    ],
+    "notes": {
+      "en": "Native port of Dead or Alive 3 for original Xbox using static recompilation, running on Windows, macOS, and Linux.",
+      "pt-br": "Port nativo de Dead or Alive 3 do Xbox original usando recompilação estática, rodando no Windows, macOS e Linux."
+    }
+  },
+  {
+    "slug": "catherine-full-body-pc",
+    "name": "Catherine: Full Body PC Port",
+    "repo": "saulob/catherine-full-body-pc",
+    "upstream": null,
+    "kind": "port",
+    "technique": "runtime",
+    "toolchain": "shadPS4",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "catherine-full-body",
+        "tier": "ingame",
+        "source": "README: 60 FPS has been played through."
+      }
+    ],
+    "notes": {
+      "en": "Runs the PS4 version of Catherine: Full Body natively on Windows and Linux using a Vulkan renderer, with high frame rate support up to 240 FPS and online multiplayer.",
+      "pt-br": "Roda a versão de PS4 de Catherine: Full Body nativamente no Windows e Linux usando um renderizador Vulkan, com suporte a taxa de quadros de até 240 FPS e multijogador online."
+    }
+  },
+  {
+    "slug": "daytona-recomp",
+    "name": "Daytona USA",
+    "repo": "springah/daytona_recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows",
+      "macos"
+    ],
+    "graphics": [
+      "Direct3D 12",
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "daytona-usa",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Unofficial static recompilation of Daytona USA (Xbox 360) for Windows, Linux, Steam Deck, and macOS using ReXGlue with a native Direct3D 12 and Vulkan renderer.",
+      "pt-br": "Recompilação estática não oficial de Daytona USA (Xbox 360) para Windows, Linux, Steam Deck e macOS usando ReXGlue com renderizador nativo em Direct3D 12 e Vulkan."
+    }
+  },
+  {
+    "slug": "starfox-assault-recomp",
+    "name": "Star Fox: Assault",
+    "repo": "Elroy1995/starfox-assault-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "star-fox-assault",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Native static recompilation of Star Fox: Assault for PC, featuring 60 fps support, widescreen, upscaled resolutions, and VS bots.",
+      "pt-br": "Recompilação estática nativa de Star Fox: Assault para PC, trazendo suporte a 60 fps, widescreen, resoluções aprimoradas e bots no modo VS."
+    }
+  },
+  {
+    "slug": "ds3-recomp",
+    "name": "Dark Souls III",
+    "repo": "Lazaer-YZY/ds3-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "Bloodborne Android Rebuild Tool",
+    "platforms": [
+      "android"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "dark-souls-iii",
+        "tier": "ingame",
+        "source": "README: Play-tested through the opening areas (Cemetery of Ash, Firelink Shrine, High Wall of Lothric) on the AYN Thor and the Galaxy S10."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Dark Souls III for PS4 to native Android ARM64, featuring Vulkan rendering via Turnip and dual-screen companion HUD support for devices like the AYN Thor.",
+      "pt-br": "Recompilação estática de Dark Souls III do PS4 para Android ARM64 nativo, trazendo renderização Vulkan via Turnip e suporte a HUD de tela dupla para dispositivos como o AYN Thor."
     }
   }
 ]

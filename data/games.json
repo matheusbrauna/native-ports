@@ -3142,5 +3142,35 @@
     "title": "Hatsune Miku: Project DIVA F 2nd",
     "console": "ps3",
     "titleIds": []
+  },
+  {
+    "id": "monster-hunter-4-ultimate",
+    "title": "Monster Hunter 4 Ultimate",
+    "console": "3ds",
+    "titleIds": []
+  },
+  {
+    "id": "breakdown",
+    "title": "Breakdown",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "viewtiful-joe",
+    "title": "Viewtiful Joe",
+    "console": "gamecube",
+    "titleIds": []
+  },
+  {
+    "id": "punch-out",
+    "title": "Punch-Out!!",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "hunter-the-reckoning-redeemer",
+    "title": "Hunter: The Reckoning - Redeemer",
+    "console": "xbox",
+    "titleIds": []
   }
 ]

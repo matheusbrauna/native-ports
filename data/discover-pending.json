@@ -590,5 +590,9 @@
   {
     "repo": "mr-finster/vf4-recomp",
     "reason": "Triage accepted it, but: new status quote has no status signal for Virtua Fighter 4: \"All five versions, cart and GD-ROM | Working\""
+  },
+  {
+    "repo": "rages4calm/FinalFantasyMysticQuestSNESRecomp",
+    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Final Fantasy Mystic Quest)"
   }
 ]

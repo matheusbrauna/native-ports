@@ -1170,5 +1170,9 @@
   {
     "repo": "Caliko06/maxpayne-re",
     "reason": "Triage: Ports of PC games and ports targeting only the browser are out of scope."
+  },
+  {
+    "repo": "ElGuslml/NativeXRenderer",
+    "reason": "Triage: This repository is a rendering engine library for Xbox 360 static recompilation projects rather than a game port itself."
   }
 ]

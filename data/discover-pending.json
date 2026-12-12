@@ -574,5 +574,21 @@
   {
     "repo": "anarqz/mkwmp-ps5",
     "reason": "Triage accepted it, but: Draft entry is invalid: platforms may only contain linux, steamdeck, windows, macos, android, ios, arm, switch"
+  },
+  {
+    "repo": "CameronStorer/MKDSrust",
+    "reason": "Triage accepted it, but: Console \"ds\" is not in the catalog yet (Mario Kart DS)"
+  },
+  {
+    "repo": "Cybermoon14/xc3-ns2-recomp",
+    "reason": "Triage accepted it, but: Console \"switch2\" is not in the catalog yet (Xenoblade Chronicles 3 — Nintendo Switch 2 Edition)"
+  },
+  {
+    "repo": "hcc35980-ai/FASTRMX-Recomp",
+    "reason": "Triage accepted it, but: new status quote has no status signal for FAST RMX: \"Championship, all leagues and cups | Works\""
+  },
+  {
+    "repo": "mr-finster/vf4-recomp",
+    "reason": "Triage accepted it, but: new status quote has no status signal for Virtua Fighter 4: \"All five versions, cart and GD-ROM | Working\""
   }
 ]

@@ -1138,5 +1138,37 @@
   {
     "repo": "zwaetschge/sims-legacy-android",
     "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "TheBozos/BozoEngine",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "trzz1214/RenHDrum",
+    "reason": "Triage: RenHDrum is a haptic engine library and tool for emulators and recompilations, not a game port."
+  },
+  {
+    "repo": "endercodezz/P3P3DS",
+    "reason": "Triage: Ports whose primary console target is a console other than Nintendo Switch are out of scope."
+  },
+  {
+    "repo": "fthomys/ReSettlered2",
+    "reason": "Triage: Ports of DOS PC games are out of scope for the catalog."
+  },
+  {
+    "repo": "ibuhs/NativeiOSPorts",
+    "reason": "Triage: Curated lists and indexes of game ports are out of scope."
+  },
+  {
+    "repo": "eendor/battle-realms-recomp",
+    "reason": "Triage: Ports of Windows PC games are out of scope."
+  },
+  {
+    "repo": "miroslavdanutalexandru-alt/shaderscan",
+    "reason": "Triage: This repository is a utility tool for pre-seeding shader caches, not a game port itself."
+  },
+  {
+    "repo": "Caliko06/maxpayne-re",
+    "reason": "Triage: Ports of PC games and ports targeting only the browser are out of scope."
   }
 ]

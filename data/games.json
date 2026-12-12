@@ -3082,5 +3082,65 @@
     "title": "The Legend of Zelda: Skyward Sword HD",
     "console": "switch",
     "titleIds": []
+  },
+  {
+    "id": "resistance-fall-of-man",
+    "title": "Resistance: Fall of Man",
+    "console": "ps3",
+    "titleIds": []
+  },
+  {
+    "id": "resistance-3",
+    "title": "Resistance 3",
+    "console": "ps3",
+    "titleIds": []
+  },
+  {
+    "id": "resistance-2",
+    "title": "Resistance 2",
+    "console": "ps3",
+    "titleIds": []
+  },
+  {
+    "id": "catherine-full-body",
+    "title": "Catherine: Full Body",
+    "console": "ps4",
+    "titleIds": []
+  },
+  {
+    "id": "daytona-usa",
+    "title": "Daytona USA",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "star-fox-assault",
+    "title": "Star Fox: Assault",
+    "console": "gamecube",
+    "titleIds": []
+  },
+  {
+    "id": "dark-souls-iii",
+    "title": "Dark Souls III",
+    "console": "ps4",
+    "titleIds": []
+  },
+  {
+    "id": "grand-theft-auto-san-andreas",
+    "title": "Grand Theft Auto: San Andreas",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "need-for-speed-hot-pursuit-remastered",
+    "title": "Need for Speed: Hot Pursuit Remastered",
+    "console": "switch",
+    "titleIds": []
+  },
+  {
+    "id": "hatsune-miku-project-diva-f-2nd",
+    "title": "Hatsune Miku: Project DIVA F 2nd",
+    "console": "ps3",
+    "titleIds": []
   }
 ]

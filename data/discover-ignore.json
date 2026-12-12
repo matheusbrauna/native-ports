@@ -1166,5 +1166,9 @@
   {
     "repo": "miroslavdanutalexandru-alt/shaderscan",
     "reason": "Triage: This repository is a utility tool for pre-seeding shader caches, not a game port itself."
+  },
+  {
+    "repo": "Caliko06/maxpayne-re",
+    "reason": "Triage: Ports of PC games and ports targeting only the browser are out of scope."
   }
 ]

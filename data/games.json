@@ -3124,5 +3124,23 @@
     "title": "Dark Souls III",
     "console": "ps4",
     "titleIds": []
+  },
+  {
+    "id": "grand-theft-auto-san-andreas",
+    "title": "Grand Theft Auto: San Andreas",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "need-for-speed-hot-pursuit-remastered",
+    "title": "Need for Speed: Hot Pursuit Remastered",
+    "console": "switch",
+    "titleIds": []
+  },
+  {
+    "id": "hatsune-miku-project-diva-f-2nd",
+    "title": "Hatsune Miku: Project DIVA F 2nd",
+    "console": "ps3",
+    "titleIds": []
   }
 ]

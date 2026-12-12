@@ -586,5 +586,9 @@
   {
     "repo": "hcc35980-ai/FASTRMX-Recomp",
     "reason": "Triage accepted it, but: new status quote has no status signal for FAST RMX: \"Championship, all leagues and cups | Works\""
+  },
+  {
+    "repo": "mr-finster/vf4-recomp",
+    "reason": "Triage accepted it, but: new status quote has no status signal for Virtua Fighter 4: \"All five versions, cart and GD-ROM | Working\""
   }
 ]

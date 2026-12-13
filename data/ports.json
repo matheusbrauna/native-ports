@@ -1698,12 +1698,12 @@
       {
         "id": "blast-corps",
         "tier": "unrated",
-        "source": "README: v0.84 beta candidate"
+        "source": null
       }
     ],
     "notes": {
-      "en": "Blast Corps for Linux and Windows with a new main menu in front of the original file selector.",
-      "pt-br": "Blast Corps para Linux e Windows com um novo menu principal antes do seletor de arquivos original."
+      "en": "Power Dozer reached its final release (v0.85) and was archived in favor of blastcorps-recomp.",
+      "pt-br": "O Power Dozer chegou à sua versão final (v0.85) e foi arquivado em favor do blastcorps-recomp."
     }
   },
   {
@@ -3158,19 +3158,20 @@
     "platforms": [
       "windows",
       "linux",
-      "steamdeck"
+      "steamdeck",
+      "android"
     ],
     "graphics": [],
     "games": [
       {
         "id": "monster-hunter-freedom-unite",
         "tier": "playable",
-        "source": "README: On the PSP games, single player can be played from start to finish."
+        "source": "README: On the Freedom games, single player can be played from start to finish."
       }
     ],
     "notes": {
-      "en": "Static recompilation ports of multiple PSP Monster Hunter games (plus one 3DS title in development) to Windows and Linux (including Steam Deck), with single-player marked playable from start to finish, modern features, and online play support.",
-      "pt-br": "Ports por recompilação estática de vários jogos Monster Hunter do PSP (mais um título de 3DS em desenvolvimento) para Windows e Linux (incluindo Steam Deck), com modo um jogador marcado como jogável do início ao fim, recursos modernos e suporte a jogo online."
+      "en": "Static recompilation ports of PSP Monster Hunter games and 3DS previews to Windows, Linux, Steam Deck, and Android, with single-player playable from start to finish on Freedom titles.",
+      "pt-br": "Ports por recompilação estática de jogos Monster Hunter do PSP e prévias de 3DS para Windows, Linux, Steam Deck e Android, com modo um jogador jogável do início ao fim nos títulos Freedom."
     }
   },
   {
@@ -5575,12 +5576,12 @@
       {
         "id": "tekken-6",
         "tier": "wip",
-        "source": "README: the first genuine hybrid Android ARM64 debug APK is built and signed; Milestones 003 and 004 remain in progress. The game is not playable and the title screen and menus have not been reached."
+        "source": "README: The game is not playable and the title screen and menus have not been reached."
       }
     ],
     "notes": {
-      "en": "Azazel6 is an experimental native Android port of Tekken 6 for PSP using PSPRecomp static recompilation; a hybrid debug APK now builds and executes limited code on emulated ARM64 but remains far from playable.",
-      "pt-br": "Azazel6 é um port nativo experimental para Android de Tekken 6 para PSP usando recompilação estática via PSPRecomp; um APK híbrido de debug agora é compilado e executa código limitado em ARM64 emulado, mas ainda está longe de ser jogável."
+      "en": "Azazel6 is an experimental native Android port of Tekken 6 for PSP using PSPRecomp static recompilation; a hybrid debug APK executes limited code under ARM64 emulation, but remains far from playable.",
+      "pt-br": "Azazel6 é um port nativo experimental para Android de Tekken 6 para PSP usando recompilação estática via PSPRecomp; um APK híbrido de debug executa código limitado sob emulação ARM64, mas ainda está longe de ser jogável."
     }
   },
   {
@@ -8130,12 +8131,12 @@
       {
         "id": "nhl-hitz-pro",
         "tier": "ingame",
-        "source": "README: The intro movies, menus, team select and full matches all play, in widescreen, at up to 5x the Xbox's resolution and up to 240 fps."
+        "source": "README: The intro movies, menus, team select and full matches all play, in widescreen, at up to 5x the Xbox's resolution and up to 240 fps, with up to four players on one PC or online, Windows and Linux together."
       }
     ],
     "notes": {
-      "en": "A static recompilation of NHL Hitz Pro for Windows and Linux using xboxrecomp, with widescreen, up to 5x resolution, up to 240 fps, 4-player controller support via SDL3, and an optional 4x hi-res texture pack.",
-      "pt-br": "Uma recompilação estática de NHL Hitz Pro para Windows e Linux usando xboxrecomp, com widescreen, até 5x de resolução, até 240 fps, suporte a 4 controles via SDL3 e pacote opcional de texturas em 4x."
+      "en": "A static recompilation of NHL Hitz Pro for Windows and Linux using xboxrecomp, featuring widescreen rendering up to 5x resolution, 240 fps, 4-player local and online multiplayer, and an optional hi-res texture pack.",
+      "pt-br": "Uma recompilação estática de NHL Hitz Pro para Windows e Linux usando xboxrecomp, com renderização em widescreen até 5x de resolução, 240 fps, multijogador local e online para até 4 jogadores e pacote opcional de texturas em alta resolução."
     }
   },
   {
@@ -9130,19 +9131,19 @@
       "windows"
     ],
     "graphics": [
-      "Vulkan",
-      "Direct3D 11"
+      "OpenGL",
+      "Vulkan"
     ],
     "games": [
       {
         "id": "timesplitters-2-ps2",
-        "tier": "ingame",
-        "source": "README: The whole game checked 1:1 against PCSX2, Co-op Story in one click, USA and PAL in the same matches, widescreen fixes everywhere, smoother mouse aiming, 7 % less CPU and a new launcher look."
+        "tier": "unrated",
+        "source": null
       }
     ],
     "notes": {
-      "en": "Mature native recompilation (Crystal Cut 1.5 The Rework) verified 1:1 against PCSX2, with online lobbies, 4-player Story co-op, restored cut content, weak-PC optimizations, and a launcher; a full rework has been completed.",
-      "pt-br": "Recompilação nativa madura (Crystal Cut 1.5 The Rework) verificada 1:1 contra o PCSX2, com lobbies online, co-op da história para 4 jogadores, conteúdo cortado restaurado, otimizações para PCs fracos e launcher; a reformulação completa foi finalizada."
+      "en": "Native PS2 recompilation for Windows, Linux, and Steam Deck featuring a custom OpenGL and Vulkan renderer, 4-player online story co-op, restored cut content, and 60 fps performance.",
+      "pt-br": "Recompilação nativa de PS2 para Windows, Linux e Steam Deck com renderizador próprio em OpenGL e Vulkan, modo história cooperativo online para 4 jogadores, conteúdo cortado restaurado e desempenho a 60 fps."
     }
   },
   {
@@ -9237,48 +9238,49 @@
       "linux"
     ],
     "graphics": [
-      "Direct3D 12"
+      "Direct3D 12",
+      "Vulkan"
     ],
     "games": [
       {
         "id": "ratchet-clank-tools-of-destruction",
         "tier": "ingame",
-        "source": "README: a scripted new game from an empty install plays about 11 minutes in Metropolis without a crash; not playable through yet"
+        "source": "README: Tools of Destruction, the earlier focus, was played by hand from its first level, with known bugs."
       },
       {
         "id": "ratchet-clank-future-quest-for-booty",
-        "tier": "ingame",
-        "source": "README: a scripted new game from a fresh install reaches the ship deck, with about 90 seconds of scripted play without errors (one run); not playable"
+        "tier": "unrated",
+        "source": null
       },
       {
         "id": "ratchet-clank-future-a-crack-in-time",
-        "tier": "intro",
-        "source": "README: a scripted new game reaches its first level (greatclocka) and plays its opening cutscenes, in 4 of 4 runs; player control there is not confirmed; not playable"
+        "tier": "unrated",
+        "source": null
       },
       {
         "id": "ratchet-clank-all-4-one",
         "tier": "ingame",
-        "source": "README: a scripted new game reaches its first level, luminopolis, and the picture stops about 468 seconds in (scripted run, 2026-11-18); it is not in the player's control yet"
+        "source": "README: A scripted save run recorded movement in Luminopolis on 2026-11-24, and scripted save starts had reached locations 1–8 by 2026-11-30."
       },
       {
         "id": "ratchet-clank-full-frontal-assault",
-        "tier": "wip",
-        "source": "README: builds and installs its data (1.05 update); the screen stays black; not playable"
+        "tier": "unrated",
+        "source": null
       },
       {
         "id": "ratchet-clank-into-the-nexus",
-        "tier": "intro",
-        "source": "README: builds (1.01 update); installs its data and shows its intro movie, then the lobby stays black; not playable"
+        "tier": "unrated",
+        "source": null
       },
       {
         "id": "ratchet-clank-collection",
-        "tier": "ingame",
-        "source": "README: each game builds into its own program; a scripted new game reaches its first level with the player under scripted control; not playable"
+        "tier": "unrated",
+        "source": null
       }
     ],
     "notes": {
-      "en": "Static recompilation project for Ratchet & Clank PS3 games using ps3recomp. Now includes Linux launcher support via Proton; focus shifted to All 4 One with improved scripted progress, but no game is fully playable.",
-      "pt-br": "Projeto de recompilação estática para jogos de Ratchet & Clank no PS3 usando ps3recomp. Agora inclui suporte a launcher no Linux via Proton; foco mudou para All 4 One com progresso scriptado melhorado, mas nenhum jogo é totalmente jogável."
+      "en": "Static recompilation project for PS3 Ratchet & Clank games updated to version 0.4.2. Focus is currently on All 4 One, which has reached locations 1–8 via scripted saves, while Tools of Destruction was played by hand from its first level.",
+      "pt-br": "Projeto de recompilação estática para jogos de Ratchet & Clank do PS3 atualizado para a versão 0.4.2. O foco atual é All 4 One, que alcançou os locais 1–8 via saves scriptados, enquanto Tools of Destruction foi jogado manualmente a partir da primeira fase."
     }
   },
   {
@@ -9512,8 +9514,8 @@
     "games": [
       {
         "id": "diablo-iii-reaper-of-souls-ultimate-evil-edition",
-        "tier": "ingame",
-        "source": "README: Playable. Developed on Linux (AMD Radeon 780M / 760M, Mesa) with the Brazilian 1.47 and US 1.00 dumps, and played by the community on the hardware below:"
+        "tier": "unrated",
+        "source": null
       }
     ],
     "notes": {
@@ -9717,19 +9719,19 @@
       "windows"
     ],
     "graphics": [
-      "Direct3D 11",
+      "OpenGL",
       "Vulkan"
     ],
     "games": [
       {
         "id": "timesplitters-2-ps2",
-        "tier": "ingame",
-        "source": "README: The whole game checked 1:1 against PCSX2, Co-op Story in one click, USA and PAL in the same matches, widescreen fixes everywhere, smoother mouse aiming, 7 % less CPU and a new launcher look."
+        "tier": "unrated",
+        "source": null
       }
     ],
     "notes": {
-      "en": "Now a full native recompilation (Crystal Cut 1.5 rework) verified 1:1 against PCSX2, with online lobbies, 4-player Story co-op, restored cut content, 60 FPS, true widescreen, and runs on weak PCs; a full rework was completed.",
-      "pt-br": "Agora uma recompilação nativa completa (Crystal Cut 1.5 rework) verificada 1:1 contra o PCSX2, com lobbies online, co-op da história para 4 jogadores, conteúdo cortado restaurado, 60 FPS, widescreen real e roda em PCs fracos; uma reformulação completa foi concluída."
+      "en": "Native PS2 recompilation featuring online lobbies, 4-player online Story co-op, restored cut content, 60 FPS, widescreen, and a custom OpenGL and Vulkan renderer.",
+      "pt-br": "Recompilação nativa do PS2 com salas online, co-op da história online para até 4 jogadores, conteúdo cortado restaurado, 60 FPS, widescreen e um renderizador próprio em OpenGL e Vulkan."
     }
   },
   {
@@ -9901,19 +9903,20 @@
     "technique": "recomp",
     "toolchain": "PS2Recomp",
     "platforms": [
+      "linux",
       "windows"
     ],
     "graphics": [],
     "games": [
       {
         "id": "dirge-of-cerberus-final-fantasy-vii",
-        "tier": "wip",
-        "source": "README: O port ainda vai começar."
+        "tier": "ingame",
+        "source": "README: Jogável nos nossos testes com o motor 0.1.41: abertura, menus, o prólogo e o capítulo seguinte rodam com imagem e som; salvar (inclusive o salvamento temporário do menu de pausa) e carregar pelo cartão de memória funcionaram, e o save state salva e carrega."
       }
     ],
     "notes": {
-      "en": "Early work-in-progress static recompilation PC port of the PlayStation 2 game targeting Windows.",
-      "pt-br": "Port nativo para PC por recompilação estática em início de desenvolvimento para Windows."
+      "en": "Static recompilation PC port of Dirge of Cerberus: Final Fantasy VII for Windows and Linux (via Proton), currently reaching gameplay up through the prologue and second chapter.",
+      "pt-br": "Port nativo por recompilação estática de Dirge of Cerberus: Final Fantasy VII para Windows e Linux (via Proton), atualmente executando o prólogo e o capítulo seguinte."
     }
   },
   {
@@ -11227,7 +11230,7 @@
     "toolchain": "Recomp",
     "platforms": [
       "linux",
-      "steamdeck",
+      "macos",
       "windows"
     ],
     "graphics": [
@@ -11238,12 +11241,12 @@
       {
         "id": "whiplash",
         "tier": "ingame",
-        "source": "README: The opening levels (the training lab and the lobby around it) have been played through on Windows and Linux; the rest of the game hasn't been played on Unchained yet."
+        "source": "README: The opening levels (the training lab and the lobby around it) have been played through on Windows and Linux, and run on macOS too; the rest of the game hasn't been played through on Unchained yet."
       }
     ],
     "notes": {
-      "en": "Early WIP static recomp of Whiplash (Xbox 2003) with widescreen, FSR 1, modern HUD, controller prompts, in-game menu and texture mod support. Made with AI assistance; testers wanted for broader hardware.",
-      "pt-br": "Recompilação estática inicial de Whiplash (Xbox 2003) com widescreen, FSR 1, HUD moderno, prompts de controle, menu no jogo e suporte a mods de textura. Feito com ajuda de IA; testers são bem-vindos para mais hardware."
+      "en": "Early WIP static recomp of Whiplash (Xbox 2003) for Windows, Linux, and macOS (Apple Silicon) with widescreen, FSR 1, modern HUD, controller prompts, in-game menu and texture mod support. Made with AI assistance; testers wanted for broader hardware.",
+      "pt-br": "Recompilação estática inicial de Whiplash (Xbox 2003) para Windows, Linux e macOS (Apple Silicon) com widescreen, FSR 1, HUD moderno, prompts de controle, menu no jogo e suporte a mods de textura. Feito com ajuda de IA; testers são bem-vindos para mais hardware."
     }
   },
   {
@@ -11838,19 +11841,25 @@
     "technique": "recomp",
     "toolchain": "Recomp",
     "platforms": [
-      "windows"
+      "linux",
+      "steamdeck",
+      "windows",
+      "macos"
     ],
-    "graphics": [],
+    "graphics": [
+      "Metal",
+      "Vulkan"
+    ],
     "games": [
       {
         "id": "twisted-metal-2",
-        "tier": "ingame",
-        "source": "README: A PC port of Twisted Metal 2 (PlayStation, 1996) for Windows. The game's own code is recompiled from your copy of the game and runs on a native PC runtime, with online play, split-screen and many optional improvements."
+        "tier": "unrated",
+        "source": null
       }
     ],
     "notes": {
-      "en": "Recompiles the original PS1 executable (or hybrid with decomp changes); features online rollback netcode, up to 4-player split-screen, widescreen, Vanilla Plus toggles, mod support. Requires user's own USA disc image.",
-      "pt-br": "Recompila o executável original do PS1 (ou híbrido com mudanças da decompilação); inclui netcode rollback online, split-screen para até 4 jogadores, widescreen, toggles Vanilla Plus e suporte a mods. Requer imagem do disco USA do usuário."
+      "en": "Recompiles the original PS1 executable (or hybrid with decomp changes) for Windows, macOS, and Linux/Steam Deck. Features online rollback netcode, up to 4-player split-screen, widescreen, Vanilla Plus toggles, and mod support.",
+      "pt-br": "Recompila o executável original do PS1 (ou híbrido com mudanças da decompilação) para Windows, macOS e Linux/Steam Deck. Inclui netcode rollback online, split-screen para até 4 jogadores, widescreen, toggles Vanilla Plus e suporte a mods."
     }
   },
   {
@@ -12080,6 +12089,8 @@
     "technique": "recomp",
     "toolchain": "ReXGlue",
     "platforms": [
+      "linux",
+      "steamdeck",
       "windows"
     ],
     "graphics": [
@@ -12089,13 +12100,13 @@
     "games": [
       {
         "id": "outrun-online-arcade",
-        "tier": "ingame",
-        "source": "README: Race through all 15 stages and 5 goals at up to 4K and 60 FPS"
+        "tier": "unrated",
+        "source": null
       }
     ],
     "notes": {
-      "en": "Native PC port with D3D12/Vulkan renderer, up to 4K/60 FPS, LAN multiplayer, HD HUD, and full controller/keyboard/mouse support. The entire game runs from start to finish.",
-      "pt-br": "Port nativo para PC com renderizador D3D12/Vulkan, até 4K/60 FPS, multiplayer LAN, HUD em HD e suporte completo a controles, teclado e mouse. O jogo inteiro roda do início ao fim."
+      "en": "Native PC port for Windows and Linux/Steam Deck with D3D12 and Vulkan renderers, high refresh rate support, LAN multiplayer, and full controller, keyboard, and mouse controls.",
+      "pt-br": "Port nativo para Windows e Linux/Steam Deck com renderizadores D3D12 e Vulkan, suporte a altas taxas de atualização, multiplayer LAN e suporte completo a controles, teclado e mouse."
     }
   },
   {
@@ -12416,12 +12427,12 @@
       {
         "id": "tokyo-mirage-sessions-fe-encore",
         "tier": "ingame",
-        "source": "README: v0.2.3 beta. It is tested up to chapter 3 with saving and loading, on NVIDIA RTX and AMD Radeon (desktop and handheld), a GeForce 920MX laptop and Steam Deck. Anything after that is unknown territory, as are Intel GPUs and other Linux PCs: bug reports are very welcome."
+        "source": "README: v0.2.7 beta. It is tested up to chapter 3 with saving and loading, on NVIDIA RTX and AMD Radeon (desktop and handheld), a GeForce 920MX laptop and Steam Deck. Anything after that is unknown territory, as are Intel GPUs and other Linux PCs: bug reports are very welcome."
       }
     ],
     "notes": {
-      "en": "AI-assisted static recomp of the 1.0.0 Switch version to native x64; supports up to 4K/240fps, DLSS/FSR3, mods, and many QoL features. v0.2.3 beta tested up to chapter 3 on NVIDIA/AMD including Steam Deck (Linux experimental).",
-      "pt-br": "Recompilação estática assistida por IA da versão 1.0.0 do Switch para x64 nativo; suporta até 4K/240fps, DLSS/FSR3, mods e vários recursos de qualidade de vida. Beta v0.2.3 testado até o capítulo 3 em NVIDIA/AMD incluindo Steam Deck (Linux experimental)."
+      "en": "AI-assisted static recomp of the 1.0.0 Switch version to native x64; supports up to 4K/240fps, DLSS/FSR3, mods, and many QoL features. v0.2.7 beta tested up to chapter 3 on NVIDIA/AMD including Steam Deck (Linux experimental).",
+      "pt-br": "Recompilação estática assistida por IA da versão 1.0.0 do Switch para x64 nativo; suporta até 4K/240fps, DLSS/FSR3, mods e vários recursos de qualidade de vida. Beta v0.2.7 testado até o capítulo 3 em NVIDIA/AMD incluindo Steam Deck (Linux experimental)."
     }
   },
   {
@@ -13128,34 +13139,37 @@
       "windows"
     ],
     "graphics": [
-      "Direct3D 11",
+      "DirectX 11",
+      "DirectX 12",
+      "Vulkan",
+      "D3D11",
       "wgpu"
     ],
     "games": [
       {
         "id": "koudelka",
         "tier": "ingame",
-        "source": "README: All 4 games run at locked native 60 FPS (PS2 PAL discs auto-detect 50 Hz, overridable via --ntsc) for accurate timing, audio, and cutscenes, with on-demand Turbo Fast-Forward (Tab hold / F3 toggle / gamepad L3 toggle & R3 hold). Expect Beta quirks and please report issues you discover!"
+        "source": "README: All four games boot and have been played to the first battle (some further), but none has been signed off start to finish yet: 0 of 26 milestones in PLAYABILITY.md."
       },
       {
         "id": "shadow-hearts",
         "tier": "ingame",
-        "source": "README: All 4 games run at locked native 60 FPS (PS2 PAL discs auto-detect 50 Hz, overridable via --ntsc) for accurate timing, audio, and cutscenes, with on-demand Turbo Fast-Forward (Tab hold / F3 toggle / gamepad L3 toggle & R3 hold). Expect Beta quirks and please report issues you discover!"
+        "source": "README: All four games boot and have been played to the first battle (some further), but none has been signed off start to finish yet: 0 of 26 milestones in PLAYABILITY.md."
       },
       {
         "id": "shadow-hearts-covenant",
         "tier": "ingame",
-        "source": "README: All 4 games run at locked native 60 FPS (PS2 PAL discs auto-detect 50 Hz, overridable via --ntsc) for accurate timing, audio, and cutscenes, with on-demand Turbo Fast-Forward (Tab hold / F3 toggle / gamepad L3 toggle & R3 hold). Expect Beta quirks and please report issues you discover!"
+        "source": "README: All four games boot and have been played to the first battle (some further), but none has been signed off start to finish yet: 0 of 26 milestones in PLAYABILITY.md."
       },
       {
         "id": "shadow-hearts-from-the-new-world",
         "tier": "ingame",
-        "source": "README: All 4 games run at locked native 60 FPS (PS2 PAL discs auto-detect 50 Hz, overridable via --ntsc) for accurate timing, audio, and cutscenes, with on-demand Turbo Fast-Forward (Tab hold / F3 toggle / gamepad L3 toggle & R3 hold). Expect Beta quirks and please report issues you discover!"
+        "source": "README: All four games boot and have been played to the first battle (some further), but none has been signed off start to finish yet: 0 of 26 milestones in PLAYABILITY.md."
       }
     ],
     "notes": {
-      "en": "Stable v1.0.0 unified launcher for the full Émigré Collection with native static recompilation, co-op multiplayer (Beta), mod engine, widescreen, high-res scaling, post-FX, HD texture/FMV support, and per-game enhancements like model swaps and Director's Cut upgrader. All titles remain in active Beta with expected quirks.",
-      "pt-br": "Launcher estável v1.0.0 unificado para a coleção Émigré completa com recompilação estática nativa, multiplayer co-op (Beta), engine de mods, widescreen, escalonamento em alta resolução, pós-efeitos e suporte a texturas/FMV em HD, além de melhorias por jogo como trocas de modelos e upgrader de Director's Cut. Todos os títulos permanecem em Beta ativo com quirks esperados."
+      "en": "Static recompilation project for 64-bit Windows covering Koudelka and all three Shadow Hearts games. All four titles reach gameplay up to at least the first battle using user-provided disc images.",
+      "pt-br": "Projeto de recompilação estática para Windows 64-bit cobrindo Koudelka e os três jogos Shadow Hearts. Todos os quatro títulos chegam à jogabilidade ao menos até a primeira batalha usando imagens de disco do usuário."
     }
   },
   {
@@ -14178,12 +14192,12 @@
       {
         "id": "shining-force-exa",
         "tier": "ingame",
-        "source": "README: 0.8.1.1 Beta, playable at native 60 FPS on Windows x64 (plus an experimental Linux x64 / Steam Deck build) for both USA (SLUS-21567) and Japan (SLPM-66646) releases. Includes an optional experimental Geo RT prototype (hardware ray tracing) alongside AMD FSR 3.1/4 (with FSR 3.1 built in on Linux), NVIDIA DLSS 3/4/4.5, DLSS Ray Reconstruction, and DLSS Frame Generation (all disabled by default). See CHANGELOG.md for recent changes. A full start-to-finish playthrough has not been verified yet."
+        "source": "README: 0.9.0 Beta, playable on Windows x64 (plus an experimental Linux x64 / Steam Deck build) for both USA (SLUS-21567) and Japan (SLPM-66646) releases at native 60 FPS, with optional 120/144/240 Hz 3D interpolation and Dynamic FPS. Includes the upgraded optional Geo RT renderer (Normal and High quality tiers), AMD FSR 3.1/4 (with FSR 3.1.4 built in on Linux), NVIDIA DLSS 3/4/4.5, DLSS Ray Reconstruction, and hardware-gated DLSS Frame Generation (all disabled by default). See CHANGELOG.md for recent changes. A full start-to-finish playthrough has not been verified yet."
       }
     ],
     "notes": {
-      "en": "Now at v0.8.1.1 Beta with optional experimental Geo RT ray-traced shadows/reflections/GI, DLSS 4.5, FSR 4, and other upscaling; full campaign verification still pending.",
-      "pt-br": "Agora na v0.8.1.1 Beta com Geo RT experimental opcional (sombras/reflexos/GI com ray tracing), DLSS 4.5, FSR 4 e outros upscaling; verificação completa da campanha ainda pendente."
+      "en": "Updated to v0.9.0 Beta featuring the Geo RT v2 renderer with ReSTIR direct illumination and high-FPS 3D interpolation, though full playthrough verification remains pending.",
+      "pt-br": "Atualizado para a v0.9.0 Beta apresentando o renderizador Geo RT v2 com iluminação direta ReSTIR e interpolação 3D em alta taxa de quadros, embora a verificação completa da campanha siga pendente."
     }
   },
   {
@@ -14580,12 +14594,12 @@
       {
         "id": "watch-dogs",
         "tier": "ingame",
-        "source": "README: Save/load verified on Switch hardware; full campaign, TU4 and DLC remain unverified"
+        "source": "README: Boot, menus, audio, cutscenes and in-game mission triggers run crash-free on physical Nintendo Switch hardware, while 3D rendering accuracy and gameplay frame rate are still being optimized."
       }
     ],
     "notes": {
-      "en": "Experimental static recompilation from Xbox 360; now reaches stable menus/audio/cutscenes/saves on real Switch hardware with 15–25.9 FPS in 3D gameplay, but lighting fix and full campaign still pending; no binary releases.",
-      "pt-br": "Recompilação estática experimental de Xbox 360; agora chega a menus/áudio/cutscenes/saves estáveis no hardware Switch real com 15–25.9 FPS em jogabilidade 3D, mas correção de iluminação e campanha completa ainda pendentes; sem releases binárias."
+      "en": "Experimental static recompilation from Xbox 360 reaching 19.7–26.5 FPS in 3D gameplay on Switch with full 3D lighting, shadows, textures, and in-place DLC loading verified; full campaign remains unverified.",
+      "pt-br": "Recompilação estática experimental de Xbox 360 alcançando 19,7–26,5 FPS na jogabilidade 3D no Switch com iluminação 3D, sombras, texturas e carregamento de DLC verificados; a campanha completa permanece não verificada."
     }
   },
   {
@@ -15594,12 +15608,12 @@
       {
         "id": "timesplitters-4",
         "tier": "ingame",
-        "source": "README: Performance varies by hardware, scene, and bot count. Three- and four-player split-screen are experimental."
+        "source": "README: Three- and four-player split-screen are experimental."
       }
     ],
     "notes": {
-      "en": "Launcher for the PS3 tech demo prototype; includes menus, arcade modes, bots, and split-screen. Runtime distributed separately.",
-      "pt-br": "Launcher para o protótipo tech demo de PS3; inclui menus, modos arcade, bots e split-screen. Runtime distribuído separadamente."
+      "en": "Launcher for the PS3 tech demo prototype; includes arcade modes, bots, local split-screen, and a fan-made story mission. Runtime distributed separately.",
+      "pt-br": "Launcher para o protótipo tech demo de PS3; inclui modos arcade, bots, split-screen local e uma missão de história criada por fãs. Runtime distribuído separadamente."
     }
   },
   {
@@ -16332,6 +16346,538 @@
     "notes": {
       "en": "Static recompilation of Skyward Sword HD with Vulkan and Metal renderers, DLSS and FSR upscaling, ultrawide support, and texture pack modding.",
       "pt-br": "Recompilação estática de Skyward Sword HD com renderizadores Vulkan e Metal, upscaling por DLSS e FSR, suporte a ultrawide e mods de pacotes de textura."
+    }
+  },
+  {
+    "slug": "shizzox",
+    "name": "ShizzoX",
+    "repo": "NoRain211/ShizzoX",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows",
+      "macos"
+    ],
+    "graphics": [
+      "Direct3D 11",
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "dead-or-alive-xtreme-beach-volleyball",
+        "tier": "playable",
+        "source": "README: Fully playable as of 0.4 Beta."
+      }
+    ],
+    "notes": {
+      "en": "Native port of Dead or Alive Xtreme Beach Volleyball for Windows, macOS, Linux, and Steam Deck built via static recompilation.",
+      "pt-br": "Port nativo de Dead or Alive Xtreme Beach Volleyball para Windows, macOS, Linux e Steam Deck feito via recompilação estática."
+    }
+  },
+  {
+    "slug": "resistance-fall-of-man-recomp",
+    "name": "Resistance: Fall of Man",
+    "repo": "miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps3recomp",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows"
+    ],
+    "graphics": [
+      "Direct3D 12"
+    ],
+    "games": [
+      {
+        "id": "resistance-fall-of-man",
+        "tier": "ingame",
+        "source": "README: Every chapter has been played on my PC, and a player finished the whole campaign on 0.3.1 (#48), but I haven't completed it in one run yet."
+      }
+    ],
+    "notes": {
+      "en": "A native PC port of the PS3 launch title Resistance: Fall of Man, recompiled via a modified ps3recomp with a custom Direct3D 12 renderer. Features high frame rates, upscaling technologies (DLSS, FSR 3.1, XeSS), native mouse control, and local co-op.",
+      "pt-br": "Port nativo para PC do jogo de lançamento do PS3 Resistance: Fall of Man, recompilado via ps3recomp modificado com renderizador Direct3D 12 próprio. Inclui suporte a altas taxas de quadros, upscaling (DLSS, FSR 3.1, XeSS), controle nativo pelo mouse e co-op local."
+    }
+  },
+  {
+    "slug": "shizzo2u",
+    "name": "Shizzo2U",
+    "repo": "NoRain211/Shizzo2U",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows",
+      "macos"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "dead-or-alive-2-ultimate",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation port of Dead or Alive 2 Ultimate for Windows, macOS, and Linux with Steam Deck support and rollback netcode.",
+      "pt-br": "Port por recompilação estática de Dead or Alive 2 Ultimate para Windows, macOS e Linux com suporte a Steam Deck e netcode com rollback."
+    }
+  },
+  {
+    "slug": "resistance3port",
+    "name": "Resistance 3",
+    "repo": "miroslavdanutalexandru-alt/Resistance3Port",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps3recomp",
+    "platforms": [
+      "windows",
+      "linux",
+      "steamdeck"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "resistance-3",
+        "tier": "ingame",
+        "source": "README: Every chapter has been played on my PC, but the campaign hasn't been completed in one run yet."
+      }
+    ],
+    "notes": {
+      "en": "A static recompilation of Resistance 3 for PC built with ps3recomp and RPCS3's Vulkan renderer, supporting high frame rates, ultrawide resolutions, DLSS/FSR upscaling, and mouse and keyboard controls.",
+      "pt-br": "Uma recompilação estática de Resistance 3 para PC feita com ps3recomp e o renderizador Vulkan do RPCS3, com suporte a altas taxas de quadros, resoluções ultrawide, upscaling DLSS/FSR e controles de mouse e teclado."
+    }
+  },
+  {
+    "slug": "resistance2port",
+    "name": "Resistance 2",
+    "repo": "miroslavdanutalexandru-alt/Resistance2Port",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps3recomp",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "resistance-2",
+        "tier": "ingame",
+        "source": "README: Every chapter has been played on my PC, but the campaign hasn't been completed in one run yet."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Resistance 2 for Windows and Linux/Steam Deck using ps3recomp and RPCS3's Vulkan renderer.",
+      "pt-br": "Recompilação estática de Resistance 2 para Windows e Linux/Steam Deck utilizando ps3recomp e o renderizador Vulkan do RPCS3."
+    }
+  },
+  {
+    "slug": "shizzo3",
+    "name": "Shizzo3",
+    "repo": "NoRain211/Shizzo3",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [
+      "Direct3D 11",
+      "Vulkan",
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "dead-or-alive-3",
+        "tier": "ingame",
+        "source": "README: Playable, in early testing."
+      }
+    ],
+    "notes": {
+      "en": "Native port of Dead or Alive 3 for original Xbox using static recompilation, running on Windows, macOS, and Linux.",
+      "pt-br": "Port nativo de Dead or Alive 3 do Xbox original usando recompilação estática, rodando no Windows, macOS e Linux."
+    }
+  },
+  {
+    "slug": "catherine-full-body-pc",
+    "name": "Catherine: Full Body PC Port",
+    "repo": "saulob/catherine-full-body-pc",
+    "upstream": null,
+    "kind": "port",
+    "technique": "runtime",
+    "toolchain": "shadPS4",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "catherine-full-body",
+        "tier": "ingame",
+        "source": "README: 60 FPS has been played through."
+      }
+    ],
+    "notes": {
+      "en": "Runs the PS4 version of Catherine: Full Body natively on Windows and Linux using a Vulkan renderer, with high frame rate support up to 240 FPS and online multiplayer.",
+      "pt-br": "Roda a versão de PS4 de Catherine: Full Body nativamente no Windows e Linux usando um renderizador Vulkan, com suporte a taxa de quadros de até 240 FPS e multijogador online."
+    }
+  },
+  {
+    "slug": "daytona-recomp",
+    "name": "Daytona USA",
+    "repo": "springah/daytona_recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows",
+      "macos"
+    ],
+    "graphics": [
+      "Direct3D 12",
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "daytona-usa",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Unofficial static recompilation of Daytona USA (Xbox 360) for Windows, Linux, Steam Deck, and macOS using ReXGlue with a native Direct3D 12 and Vulkan renderer.",
+      "pt-br": "Recompilação estática não oficial de Daytona USA (Xbox 360) para Windows, Linux, Steam Deck e macOS usando ReXGlue com renderizador nativo em Direct3D 12 e Vulkan."
+    }
+  },
+  {
+    "slug": "starfox-assault-recomp",
+    "name": "Star Fox: Assault",
+    "repo": "Elroy1995/starfox-assault-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "star-fox-assault",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Native static recompilation of Star Fox: Assault for PC, featuring 60 fps support, widescreen, upscaled resolutions, and VS bots.",
+      "pt-br": "Recompilação estática nativa de Star Fox: Assault para PC, trazendo suporte a 60 fps, widescreen, resoluções aprimoradas e bots no modo VS."
+    }
+  },
+  {
+    "slug": "ds3-recomp",
+    "name": "Dark Souls III",
+    "repo": "Lazaer-YZY/ds3-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "Bloodborne Android Rebuild Tool",
+    "platforms": [
+      "android"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "dark-souls-iii",
+        "tier": "ingame",
+        "source": "README: Play-tested through the opening areas (Cemetery of Ash, Firelink Shrine, High Wall of Lothric) on the AYN Thor and the Galaxy S10."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Dark Souls III for PS4 to native Android ARM64, featuring Vulkan rendering via Turnip and dual-screen companion HUD support for devices like the AYN Thor.",
+      "pt-br": "Recompilação estática de Dark Souls III do PS4 para Android ARM64 nativo, trazendo renderização Vulkan via Turnip e suporte a HUD de tela dupla para dispositivos como o AYN Thor."
+    }
+  },
+  {
+    "slug": "gta-sa-ps2-recompiled",
+    "name": "GTA San Andreas PS2 Recompiled",
+    "repo": "batinium/gta-sa-ps2-recompiled",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "PS2Recomp",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "graphics": [
+      "Direct3D 11",
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "grand-theft-auto-san-andreas",
+        "tier": "ingame",
+        "source": "README: Missions and long sessions have had light testing through playing random missions. Crashes are possible."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of GTA San Andreas (PS2) using PS2Recomp. Adds mouse/keyboard support, high frame rates, widescreen support, local co-op, and mod support.",
+      "pt-br": "Recompilação estática do GTA San Andreas (PS2) usando PS2Recomp. Adiciona suporte a mouse e teclado, altas taxas de quadros, tela widescreen, co-op local e suporte a mods."
+    }
+  },
+  {
+    "slug": "sfassault-recomp",
+    "name": "Star Fox: Assault PC Port",
+    "repo": "bossman-CT/sfassault-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "gcn-recomp",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "star-fox-assault",
+        "tier": "playable",
+        "source": "README: Playable start to finish on Windows."
+      }
+    ],
+    "notes": {
+      "en": "Native PC port of Star Fox: Assault using gcn-recomp, playable from start to finish on Windows with support for widescreen and resolution scaling.",
+      "pt-br": "Port nativo para PC de Star Fox: Assault usando gcn-recomp, jogável do início ao fim no Windows com suporte a widescreen e aumento de resolução."
+    }
+  },
+  {
+    "slug": "nfshpr-nx2android",
+    "name": "Need for Speed: Hot Pursuit Remastered",
+    "repo": "andrlshk/nfshpr_nx2android",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "nx2android",
+    "platforms": [
+      "android"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "need-for-speed-hot-pursuit-remastered",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "An Android port of Need for Speed: Hot Pursuit Remastered for Nintendo Switch built with nx2android, featuring a Vulkan renderer and touch controls.",
+      "pt-br": "Um port para Android de Need for Speed: Hot Pursuit Remastered do Nintendo Switch feito com nx2android, trazendo renderização em Vulkan e controles de toque."
+    }
+  },
+  {
+    "slug": "divaf2ndrecomp",
+    "name": "Hatsune Miku: Project DIVA F 2nd",
+    "repo": "Amiiax/DivaF2ndRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps3recomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Direct3D 12"
+    ],
+    "games": [
+      {
+        "id": "hatsune-miku-project-diva-f-2nd",
+        "tier": "playable",
+        "source": "README: The game boots, plays songs from start to finish at 60 fps and saves."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of the PS3 rhythm game for Windows with a Direct3D 12 renderer, 60 fps support, in-game options menu, and mod support.",
+      "pt-br": "Recompilação estática do jogo de ritmo do PS3 para Windows com renderizador Direct3D 12, suporte a 60 fps, menu de opções no jogo e suporte a mods."
+    }
+  },
+  {
+    "slug": "mh4u-project-zax",
+    "name": "MH4U-Project Zax",
+    "repo": "ZaxParra22/MH4U-Project-Zax",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "MH4UltimateDC",
+    "platforms": [
+      "android"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "monster-hunter-4-ultimate",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Unofficial Android port of Monster Hunter 4 Ultimate built via static recompilation with custom touch controls, online multiplayer rooms, and HD texture pack support.",
+      "pt-br": "Port não oficial de Monster Hunter 4 Ultimate para Android feito via recompilação estática com controles de toque customizados, salas multiplayer online e suporte a packs de textura HD."
+    }
+  },
+  {
+    "slug": "breakdown-xbox-pc-recomp",
+    "name": "Breakdown",
+    "repo": "CaiusCodes/Breakdown-Xbox-PC-Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XboxXBE-Recomp",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows"
+    ],
+    "graphics": [
+      "Direct3D 12",
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "breakdown",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "PC port of Breakdown for Original Xbox created using XboxXBE-Recomp. Features high frame rate support, widescreen, mouse aiming, and texture pack support.",
+      "pt-br": "Port para PC de Breakdown do Xbox original criado com XboxXBE-Recomp. Possui suporte a altas taxas de quadros, widescreen, mira com mouse e suporte a pacotes de textura."
+    }
+  },
+  {
+    "slug": "recompful-joe",
+    "name": "Recompful Joe",
+    "repo": "IlluminaeX/Recompful-Joe",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wiikit",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "viewtiful-joe",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Viewtiful Joe for Windows with controller prompt replacement, render scaling, and RetroAchievements integration.",
+      "pt-br": "Recompilação estática de Viewtiful Joe para Windows com substituição de ícones de botões, escala de renderização e suporte a RetroAchievements."
+    }
+  },
+  {
+    "slug": "punchoutwii-qilinrecomp",
+    "name": "Punch-Out!!",
+    "repo": "Qilin1066/PunchOutWii--QilinRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "android",
+      "arm",
+      "ios",
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "punch-out",
+        "tier": "ingame",
+        "source": "README: The game runs, with sound, from boot through the menus into fights at 60 frames a second."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Punch-Out!! for Wii to C++23 with a Vulkan renderer, supporting ultrawide resolutions and high frame rates.",
+      "pt-br": "Recompilação estática de Punch-Out!! de Wii para C++23 com renderizador Vulkan, suporte a resoluções ultrawide e altas taxas de quadros."
+    }
+  },
+  {
+    "slug": "hunter-redeemer-recomp",
+    "name": "Hunter: The Reckoning - Redeemer",
+    "repo": "dalves408/hunter-redeemer-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XboxXBE-Recomp",
+    "platforms": [
+      "windows",
+      "steamdeck",
+      "linux"
+    ],
+    "graphics": [
+      "Direct3D 11"
+    ],
+    "games": [
+      {
+        "id": "hunter-the-reckoning-redeemer",
+        "tier": "ingame",
+        "source": "README: 1.0: intro movies, menus, character select and play with keyboard, mouse or gamepad, online play for 4 and the costume packs."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Hunter: The Reckoning - Redeemer for Windows with Direct3D 11 rendering, widescreen support, up to 5x render scale, 4-player online multiplayer, and optional high-resolution textures.",
+      "pt-br": "Recompilação estática de Hunter: The Reckoning - Redeemer para Windows com renderização Direct3D 11, suporte a widescreen, escala de renderização de até 5x, multijogador online para 4 jogadores e pacote opcional de texturas em alta resolução."
     }
   }
 ]

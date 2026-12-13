@@ -3172,5 +3172,35 @@
     "title": "Hunter: The Reckoning - Redeemer",
     "console": "xbox",
     "titleIds": []
+  },
+  {
+    "id": "new-super-mario-bros-u",
+    "title": "New Super Mario Bros. U",
+    "console": "wiiu",
+    "titleIds": []
+  },
+  {
+    "id": "panzer-dragoon-orta",
+    "title": "Panzer Dragoon Orta",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "need-for-speed-most-wanted-2012",
+    "title": "Need for Speed: Most Wanted (2012)",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "pokemon-rumble",
+    "title": "Pokémon Rumble",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "the-lord-of-the-rings-the-third-age-xbox",
+    "title": "The Lord of the Rings: The Third Age",
+    "console": "xbox",
+    "titleIds": []
   }
 ]

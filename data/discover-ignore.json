@@ -1174,5 +1174,21 @@
   {
     "repo": "ElGuslml/NativeXRenderer",
     "reason": "Triage: This repository is a rendering engine library for Xbox 360 static recompilation projects rather than a game port itself."
+  },
+  {
+    "repo": "sunryze-git/rpxrecomp",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
+    "reason": "Triage: The repository is a static recompilation of a PC (Windows) game, which is out of scope."
+  },
+  {
+    "repo": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android",
+    "reason": "Triage: Ports of Windows and DOS PC games are out of scope."
+  },
+  {
+    "repo": "RetroWave64/re3-recomp",
+    "reason": "Triage: Ports of Windows and DOS PC games are out of scope."
   }
 ]

@@ -9911,7 +9911,7 @@
       {
         "id": "dirge-of-cerberus-final-fantasy-vii",
         "tier": "ingame",
-        "source": "README: Jogável nos nossos testes com o motor 0.1.41: abertura, menus, o prólogo e o capítulo seguinte rodam com imagem e som; salvar (inclusive o salvamento temporário do menu de pausa) e carregar pelo cartão de memória funcionaram, e o save state salva e carrega."
+        "source": "README: Jogável nos nossos testes com o motor 0.1.45, no Windows e no Linux / SteamOS: abertura, menus, o prólogo e o capítulo seguinte rodam com imagem e som; salvar (inclusive o salvamento temporário do menu de pausa) e carregar pelo cartão de memória funcionaram, e o save state salva e carrega."
       }
     ],
     "notes": {
@@ -10047,7 +10047,7 @@
       {
         "id": "j-stars-victory-vs",
         "tier": "ingame",
-        "source": "README: The default build (the v19 tree, built on ps3recomp v0.19.0; the installer switch is --tree current) lifts and builds on Windows (Direct3D 12) and boots, plays the opening movie, the menus and fights with sound, at about 30 frames per second in the demo and in Free Battle on one Windows machine (its earlier v18 build, on toolkit v0.18.0, ran at 16 to 22)."
+        "source": "README: Lift, build, boot, opening movie, menus, fights with sound"
       }
     ],
     "notes": {
@@ -14192,12 +14192,12 @@
       {
         "id": "shining-force-exa",
         "tier": "ingame",
-        "source": "README: 0.9.0 Beta, playable on Windows x64 (plus an experimental Linux x64 / Steam Deck build) for both USA (SLUS-21567) and Japan (SLPM-66646) releases at native 60 FPS, with optional 120/144/240 Hz 3D interpolation and Dynamic FPS. Includes the upgraded optional Geo RT renderer (Normal and High quality tiers), AMD FSR 3.1/4 (with FSR 3.1.4 built in on Linux), NVIDIA DLSS 3/4/4.5, DLSS Ray Reconstruction, and hardware-gated DLSS Frame Generation (all disabled by default). See CHANGELOG.md for recent changes. A full start-to-finish playthrough has not been verified yet."
+        "source": "README: 0.9.1 Beta, playable on Windows x64 (plus an experimental Linux x64 / Steam Deck build) for both USA (SLUS-21567) and Japan (SLPM-66646) releases at native 60 FPS, with optional 120/144/240 Hz 3D interpolation and Dynamic FPS. Includes the upgraded optional Geo RT renderer (Normal and High quality tiers), native keyboard & mouse controls with full remapping, AMD FSR 3.1/4 (with FSR 3.1.4 built in on Linux), NVIDIA DLSS 3/4/4.5, DLSS Ray Reconstruction, and hardware-gated DLSS Frame Generation (all optional features disabled by default). See CHANGELOG.md for recent changes. A full start-to-finish playthrough has not been verified yet."
       }
     ],
     "notes": {
-      "en": "Updated to v0.9.0 Beta featuring the Geo RT v2 renderer with ReSTIR direct illumination and high-FPS 3D interpolation, though full playthrough verification remains pending.",
-      "pt-br": "Atualizado para a v0.9.0 Beta apresentando o renderizador Geo RT v2 com iluminação direta ReSTIR e interpolação 3D em alta taxa de quadros, embora a verificação completa da campanha siga pendente."
+      "en": "Updated to v0.9.1 Beta featuring native keyboard and mouse controls with full remapping, though full start-to-finish playthrough verification remains pending.",
+      "pt-br": "Atualizado para a v0.9.1 Beta trazendo suporte nativo a teclado e mouse com remapeamento completo, embora a verificação da campanha do início ao fim permaneça pendente."
     }
   },
   {
@@ -15577,17 +15577,20 @@
     "platforms": [
       "windows"
     ],
-    "graphics": [],
+    "graphics": [
+      "Direct3D 11",
+      "OpenGL 3.3"
+    ],
     "games": [
       {
         "id": "ape-escape-3",
         "tier": "ingame",
-        "source": "README: The Windows build is playable internally."
+        "source": "README: These results come from a full campaign playthrough across several Windows development builds."
       }
     ],
     "notes": {
-      "en": "Early internal build focused on single-player campaign with plans for QoL, randomizer, widescreen, higher FPS, and multiplayer; uses player's own European PS2 disc.",
-      "pt-br": "Build interno inicial focado na campanha single-player com planos de QoL, randomizer, widescreen, FPS mais alto e multiplayer; usa o disco PS2 Europeu do próprio jogador."
+      "en": "Public Windows beta port featuring resolution scaling, frame generation up to 250 FPS, and full campaign completion using a European PS2 disc image.",
+      "pt-br": "Port beta público para Windows com ajuste de resolução, geração de quadros até 250 FPS e conclusão completa da campanha usando uma imagem de disco do PS2 europeu."
     }
   },
   {
@@ -15764,22 +15767,22 @@
     "toolchain": "ReXGlue",
     "platforms": [
       "linux",
-      "steamdeck",
-      "arm"
+      "windows"
     ],
     "graphics": [
-      "Vulkan"
+      "Vulkan",
+      "D3D12"
     ],
     "games": [
       {
         "id": "child-of-eden",
         "tier": "playable",
-        "source": "README: The game boots and is playable, and the first two archives (Matrix and Evolution) have been played from start to finish by a person on a ROG Ally."
+        "source": "README: The game boots and can be played from start to finish with a controller, and the first two archives (Matrix and Evolution) have been completed by a person on a ROG Ally."
       }
     ],
     "notes": {
-      "en": "Static recomp of the 2011 Xbox 360 release using ReXGlue; runs at 60 fps on Linux x86_64 and ROG Ally (Steam Deck/ARM Linux). All six archives completed with cheats; first two fully by a human. VR experiments and gyro aiming included.",
-      "pt-br": "Recompilação estática da versão de Xbox 360 de 2011 usando ReXGlue; roda a 60 fps no Linux x86_64 e ROG Ally (Steam Deck/ARM Linux). Todos os seis arquivos foram completados com cheats; os dois primeiros foram zerados por uma pessoa. Inclui experimentos de VR e mira com giroscópio."
+      "en": "Static recompilation of the 2011 Xbox 360 release using ReXGlue for Linux and Windows. Matrix and Evolution have been completed by a human on a ROG Ally, while test bots completed all six archives with cheats.",
+      "pt-br": "Recompilação estática do lançamento de 2011 do Xbox 360 usando ReXGlue para Linux e Windows. Matrix e Evolution foram zerados por uma pessoa no ROG Ally, enquanto bots de teste concluíram todos os seis arquivos usando cheats."
     }
   },
   {
@@ -16163,18 +16166,20 @@
       "windows"
     ],
     "graphics": [
+      "Vulkan",
+      "DirectX 11",
       "OpenGL"
     ],
     "games": [
       {
         "id": "tatsunoko-vs-capcom-ultimate-all-stars",
         "tier": "ingame",
-        "source": "README: Versión 0.1.0: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado)."
+        "source": "README: Versión 0.4.3: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback."
       }
     ],
     "notes": {
-      "en": "Native Windows port of the Wii fighting game via static recompilation of main.dol; supports up to 4x+ internal resolution, widescreen, HD texture packs, native controller support for Xbox/DualSense/Switch Pro, and runs at stable 60 fps.",
-      "pt-br": "Port nativo para Windows do jogo de luta do Wii via recompilação estática do main.dol; suporta resolução interna de até 4x ou mais, tela panorâmica, pacotes de texturas HD, suporte nativo a controles Xbox/DualSense/Switch Pro e roda a 60 fps estáveis."
+      "en": "Native Windows port of the Wii fighting game via static recompilation; supports Vulkan, DirectX 11, and OpenGL renderers, rollback netcode for online play, up to 4x internal resolution, HD textures, and runs at 60 fps.",
+      "pt-br": "Port nativo para Windows do jogo de luta do Wii via recompilação estática; suporta renderizadores Vulkan, DirectX 11 e OpenGL, netcode com rollback para modo online, resolução interna de até 4x, texturas HD e roda a 60 fps."
     }
   },
   {
@@ -16878,6 +16883,196 @@
     "notes": {
       "en": "Static recompilation of Hunter: The Reckoning - Redeemer for Windows with Direct3D 11 rendering, widescreen support, up to 5x render scale, 4-player online multiplayer, and optional high-resolution textures.",
       "pt-br": "Recompilação estática de Hunter: The Reckoning - Redeemer para Windows com renderização Direct3D 11, suporte a widescreen, escala de renderização de até 5x, multijogador online para 4 jogadores e pacote opcional de texturas em alta resolução."
+    }
+  },
+  {
+    "slug": "nsmbu-recomp",
+    "name": "New Super Mario Bros. U",
+    "repo": "nsmbu-recomp/nsmbu-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "windows",
+      "macos",
+      "android",
+      "ios",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan",
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "new-super-mario-bros-u",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of New Super Mario Bros. U for Wii U running on Windows, macOS, Linux, Android, and iOS.",
+      "pt-br": "Recompilação estática de New Super Mario Bros. U do Wii U executável no Windows, macOS, Linux, Android e iOS."
+    }
+  },
+  {
+    "slug": "thps2x-recompiled",
+    "name": "Tony Hawk's Pro Skater 2X",
+    "repo": "almost-drowned-rat/THPS2X-Recompiled",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "tony-hawks-pro-skater-2x",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Tony Hawk's Pro Skater 2X for Windows and Linux with a Vulkan renderer, support for 120 fps, widescreen, and custom soundtracks.",
+      "pt-br": "Recompilação estática de Tony Hawk's Pro Skater 2X para Windows e Linux com renderizador Vulkan, suporte a 120 fps, tela widescreen e trilhas sonoras customizadas."
+    }
+  },
+  {
+    "slug": "orta-recompiled",
+    "name": "Orta Recompiled",
+    "repo": "almost-drowned-rat/Orta-Recompiled",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "xboxrecomp",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "panzer-dragoon-orta",
+        "tier": "playable",
+        "source": "README: Playable from the first episode to the end credits - I played it through myself."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Panzer Dragoon Orta (Xbox) for Windows and Linux using xboxrecomp and Vulkan 1.3. Features resolution scaling up to 4K, widescreen/ultrawide options, and in-game performance settings.",
+      "pt-br": "Recompilação estática de Panzer Dragoon Orta (Xbox) para Windows e Linux usando xboxrecomp e Vulkan 1.3. Possui suporte a resoluções até 4K, opções ultrawide e configurações internas no jogo."
+    }
+  },
+  {
+    "slug": "god-of-war-2-recompiled",
+    "name": "God of War II Recompiled",
+    "repo": "almost-drowned-rat/God-of-War-2-Recompiled",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2recomp-option-p",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "god-of-war-ii",
+        "tier": "ingame",
+        "source": "README: The game is playable, but expect bugs - reports are very welcome (see Known issues)."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of God of War II (PS2) for Windows using Vulkan 1.3 and SDL3, featuring 120 Hz support, widescreen rendering, and an integrated settings menu.",
+      "pt-br": "Recompilação estática de God of War II (PS2) para Windows usando Vulkan 1.3 e SDL3, com suporte a 120 Hz, suporte a widescreen e menu de configurações integrado."
+    }
+  },
+  {
+    "slug": "mw12-nx",
+    "name": "MW12 NX",
+    "repo": "keikaruu/mw12-nx",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "deko3d"
+    ],
+    "games": [
+      {
+        "id": "need-for-speed-most-wanted-2012",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "An unofficial Nintendo Switch port of the Xbox 360 racing game using static recompilation and a deko3d renderer.",
+      "pt-br": "Um port não oficial do jogo de corrida de Xbox 360 para Nintendo Switch usando recompilação estática e um renderizador deko3d."
+    }
+  },
+  {
+    "slug": "rumblerecomp",
+    "name": "RumbleRecomp",
+    "repo": "ToShredsYouSay/RumbleRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "DolRecomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan",
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "pokemon-rumble",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Pokémon Rumble (WiiWare) for Windows using DolRecomp, featuring widescreen support, custom texture packs, and offline achievements.",
+      "pt-br": "Recompilação estática de Pokémon Rumble (WiiWare) para Windows usando DolRecomp, com suporte a widescreen, pacotes de textura personalizados e conquistas offline."
+    }
+  },
+  {
+    "slug": "thirdage-recomp",
+    "name": "The Lord of the Rings: The Third Age",
+    "repo": "Revan67/ThirdAge-Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XboxRecomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "the-lord-of-the-rings-the-third-age-xbox",
+        "tier": "ingame",
+        "source": "README: A separate local muted diagnostic completed the opening encounter, played Idrial's cinematic, and returned control in Eregion."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of the Xbox version of The Lord of the Rings: The Third Age for Windows using XboxRecomp, reaching early gameplay in testing.",
+      "pt-br": "Recompilação estática da versão de Xbox de The Lord of the Rings: The Third Age para Windows usando XboxRecomp, chegando ao início do jogo nos testes."
     }
   }
 ]

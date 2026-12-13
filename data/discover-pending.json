@@ -594,5 +594,9 @@
   {
     "repo": "rages4calm/FinalFantasyMysticQuestSNESRecomp",
     "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Final Fantasy Mystic Quest)"
+  },
+  {
+    "repo": "krixsan/Sengoku-Basara-2-Heroes-Port-PC",
+    "reason": "Triage was unsure: The README does not clarify whether the project uses static recompilation or is a pre-configured emulator wrapper."
   }
 ]

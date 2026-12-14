@@ -1,7 +1,7 @@
 ---
 import Icon from "./Icon.astro";
 import Pager from "./Pager.astro";
-import { groups, entries, defaultOrder, repoUrl, isRetired, TIERS, PLATFORMS, CONSOLES, TECHNIQUES, type Lang, type Entry } from "../lib/catalog";
+import { groups, entries, defaultOrder, repoUrl, isRetired, hasDeckTest, TIERS, PLATFORMS, CONSOLES, TECHNIQUES, type Lang, type Entry } from "../lib/catalog";
 import { t, path, formatNumber, formatDate, age } from "../lib/i18n";
 import { PAGE_SIZE, pageCount } from "../lib/pagination";
 
@@ -16,6 +16,7 @@ const usedPlatforms = PLATFORMS.filter((p) => entries.some((e) => e.port.platfor
 const usedConsoles = CONSOLES.filter((c) => entries.some((e) => e.game.console === c));
 const usedTechniques = TECHNIQUES.filter((tq) => entries.some((e) => e.port.technique === tq));
 const countWhere = (fn: (e: Entry) => boolean) => entries.filter(fn).length;
+const deckCount = countWhere((e) => hasDeckTest(e.deck));
 const toolLabel = (e: Entry) => e.port.toolchain ?? s.techniques[e.port.technique].label;
 
 const searchText = (e: Entry) =>
@@ -83,6 +84,15 @@ const pages = pageCount(seen);
           <button type="button" class="chip" data-platform={p} aria-pressed="false">{s.platforms[p]} <span class="n data" data-platform-count={p}>{entries.filter((e) => e.port.platforms.includes(p)).length}</span></button>
         ))}
       </fieldset>
+      {deckCount > 0 && (
+        <div class="deck-filter">
+          <label class="deck-check">
+            <input id="deck" type="checkbox" name="deck" value="tested" aria-describedby="deck-filter-hint" />
+            <span>{s.deck.filter} <span class="n data">{deckCount}</span></span>
+          </label>
+          <span class="deck-hint" id="deck-filter-hint">{s.deck.filterHint}</span>
+        </div>
+      )}
       <button type="button" id="reset" class="reset" hidden><Icon name="x" size={14} />{s.filters.reset}</button>
     </div>
   </form>
@@ -148,6 +158,7 @@ const pages = pageCount(seen);
                   data-console={game.console}
                   data-technique={e.port.technique}
                   data-tier={e.tier}
+                  data-deck={hasDeckTest(e.deck) ? "tested" : undefined}
                   data-platforms={e.port.platforms.join(" ")}
                   data-stars={f?.stars ?? 0}
                   data-pushed={f?.pushedAt ? Date.parse(f.pushedAt) : 0}
@@ -243,6 +254,13 @@ const pages = pageCount(seen);
     color: var(--ink); font: inherit; font-size: var(--step-0); cursor: pointer;
   }
   .select select option { background: var(--panel); }
+  .deck-filter { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xs) var(--space-md); width: 100%; }
+  .deck-check {
+    display: inline-flex; align-items: center; gap: var(--space-sm); color: var(--ink-2); font-size: var(--step--1); cursor: pointer;
+  }
+  .deck-check input { width: 16px; height: 16px; margin: 0; accent-color: var(--ink-2); cursor: pointer; }
+  .deck-check .n { color: var(--ink-3); }
+  .deck-hint { color: var(--ink-3); font-size: var(--step--1); }
   .chips, .legend { min-width: 0; min-inline-size: 0; border: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xs); }
   .chips legend { float: left; margin-right: var(--space-xs); color: var(--ink-2); font-size: var(--step--1); }
   .chip {
@@ -389,7 +407,7 @@ const pages = pageCount(seen);
     .intro p { font-size: var(--step--1); }
     .controls { margin-top: var(--space-md); gap: var(--space-sm); }
     .filter-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-sm); }
-    .select-game, .chips, .reset { grid-column: 1 / -1; }
+    .select-game, .chips, .deck-filter, .deck-check, .reset { grid-column: 1 / -1; }
     .select-game { order: -1; }
     .select { min-width: 0; }
     .select > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

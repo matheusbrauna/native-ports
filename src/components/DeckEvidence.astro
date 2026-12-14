@@ -1,0 +1,58 @@
+---
+import { publishedDeck, repoUrl, type DeckEvidence, type Lang } from "../lib/catalog";
+import { t, formatIsoDate } from "../lib/i18n";
+
+interface Props {
+  lang: Lang;
+  repo: string;
+  evidence?: DeckEvidence | null;
+  /** Game title when the port lists more than one. */
+  game?: string;
+  /** One discreet line for the game page; the port page gets the full block. */
+  compact?: boolean;
+}
+const { lang, repo, evidence, game = null, compact = false } = Astro.props;
+const s = t[lang].deck;
+const shown = publishedDeck(evidence);
+const label = !shown ? (compact ? s.noneShort : s.none) : shown.state === "tested" ? s.tested : s.declared;
+const heading = game ? `${game} · ${s.title}` : s.title;
+---
+<div class:list={["deck", { compact }]} data-deck-state={shown?.state ?? "none"}>
+  {compact ? (
+    <p class="compact-line"><span class="compact-title">{s.title}:</span> {label}</p>
+  ) : (
+    <>
+      <h3>{heading}</h3>
+      <p class="state">{label}</p>
+      {shown ? (
+        <>
+          <blockquote class="quote" lang="en">{shown.quote}</blockquote>
+          <dl class="fields">
+            <div><dt>{s.version}</dt><dd>{shown.version ? <span lang="en">{shown.version}</span> : s.notStated}</dd></div>
+            <div><dt>{s.performance}</dt><dd>{shown.performance ? <span lang="en">{shown.performance}</span> : s.notStated}</dd></div>
+            <div><dt>{s.limitations}</dt><dd>{shown.limitations ? <span lang="en">{shown.limitations}</span> : s.notStated}</dd></div>
+            <div><dt>{s.recorded}</dt><dd><time datetime={shown.recordedAt}>{formatIsoDate(shown.recordedAt, lang)}</time></dd></div>
+            <div><dt>{s.source}</dt><dd><a href={repoUrl(repo)}>{repo}</a></dd></div>
+          </dl>
+          <p class="hint">{shown.state === "tested" ? s.hint : s.declaredHint}</p>
+        </>
+      ) : null}
+    </>
+  )}
+</div>
+
+<style>
+  .deck { margin-top: var(--space-xl); padding: var(--space-lg); background: var(--panel); border-radius: var(--radius); max-width: var(--measure); }
+  .deck h3 { font-size: var(--step-1); }
+  .state { margin-top: var(--space-xs); font-weight: 700; color: var(--ink); }
+  .quote { margin-top: var(--space-md); padding-left: var(--space-md); border-left: 2px solid var(--line-strong); color: var(--ink-2); font-size: var(--step--1); overflow-wrap: anywhere; }
+  .fields { margin-top: var(--space-md); display: grid; gap: 0; }
+  .fields > div { display: grid; grid-template-columns: 1fr auto; gap: var(--space-md); padding: var(--space-xs) 0; border-bottom: 1px solid var(--line); }
+  .fields > div:last-child { border-bottom: 0; }
+  dt { color: var(--ink-3); font-size: var(--step--1); }
+  dd { text-align: right; font-size: var(--step--1); color: var(--ink); overflow-wrap: anywhere; }
+  .hint { margin-top: var(--space-sm); color: var(--ink-3); font-size: var(--step--1); }
+  .compact { margin-top: var(--space-xs); padding: 0; background: none; }
+  .compact-line { color: var(--ink-3); font-size: var(--step--1); }
+  .compact-title { color: var(--ink-3); }
+</style>

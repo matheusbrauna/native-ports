@@ -91,6 +91,23 @@ const en = {
     code: "Code",
     data: "Data",
   },
+  deck: {
+    title: "Steam Deck",
+    tested: "Steam Deck test documented",
+    declared: "Declared support, no documented test",
+    none: "No recorded Steam Deck test evidence",
+    noneShort: "No recorded Deck test evidence",
+    source: "Source",
+    recorded: "Recorded",
+    version: "Version tested",
+    performance: "Performance",
+    limitations: "Limitations",
+    notStated: "not stated",
+    hint: "A run report in the project's README, checked by a person. A bad or partial result gets the same prominence as a good one.",
+    declaredHint: "The project offers a Deck build or names the device, but no run report was recorded. This is not a documented test.",
+    filter: "Documented Steam Deck test",
+    filterHint: "Ports with a Steam Deck run report that a person checked. Not the same as declared support.",
+  },
   detail: {
     back: "All ports",
     games: "Games", game: "Game", titleIds: "Title IDs", tier: "Status", evidence: "Status source",
@@ -175,6 +192,23 @@ const ptbr: typeof en = {
     code: "Código",
     data: "Dados",
   },
+  deck: {
+    title: "Steam Deck",
+    tested: "Teste no Steam Deck documentado",
+    declared: "Suporte declarado, sem teste documentado",
+    none: "Sem evidência de teste no Steam Deck registrada",
+    noneShort: "Sem evidência de teste no Deck",
+    source: "Origem",
+    recorded: "Registrado",
+    version: "Versão testada",
+    performance: "Desempenho",
+    limitations: "Limitações",
+    notStated: "não informado",
+    hint: "Relato de execução no README do projeto, conferido por uma pessoa. Resultado ruim ou parcial tem o mesmo destaque de um bom.",
+    declaredHint: "O projeto oferece um build para o Deck ou cita o aparelho, mas nenhum relato de execução foi registrado. Não é um teste documentado.",
+    filter: "Com teste documentado no Steam Deck",
+    filterHint: "Ports com relato de teste no Steam Deck conferido por uma pessoa. Não é o mesmo que suporte declarado.",
+  },
   detail: {
     back: "Todos os ports",
     games: "Jogos", game: "Jogo", titleIds: "IDs do título", tier: "Status", evidence: "Fonte do status",
@@ -194,6 +228,14 @@ export function formatNumber(n: number, lang: Lang): string {
 
 export function formatDate(iso: string, lang: Lang): string {
   return new Intl.DateTimeFormat(locale[lang], { day: "numeric", month: "short", year: "numeric" }).format(new Date(iso));
+}
+
+/** A date-only value (YYYY-MM-DD) formatted without a timezone shifting the day. */
+export function formatIsoDate(iso: string, lang: Lang): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Intl.DateTimeFormat(locale[lang], { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).format(
+    new Date(Date.UTC(y, m - 1, d)),
+  );
 }
 
 /** Compact age relative to the build: "3 d", "5 h", "2 mo". */

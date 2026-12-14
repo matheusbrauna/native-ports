@@ -7,8 +7,10 @@ export type Tier = "playable" | "ingame" | "intro" | "wip" | "unrated";
 export type Platform = "linux" | "steamdeck" | "windows" | "macos" | "android" | "ios" | "arm" | "switch";
 export type Console = "ps4" | "xbox360" | "xbox" | "n64" | "gamecube" | "wii" | "wiiu" | "3ds" | "switch" | "ps1" | "ps2" | "ps3" | "psp" | "32x" | "dreamcast" | "naomi2" | "pc";
 export type Technique = "runtime" | "recomp";
+export type DeckState = "tested" | "declared" | "pending";
 
 export const TIERS: Tier[] = ["playable", "ingame", "intro", "wip", "unrated"];
+export const DECK_STATES: DeckState[] = ["tested", "declared", "pending"];
 export const PLATFORMS: Platform[] = ["windows", "linux", "steamdeck", "macos", "android", "ios", "arm", "switch"];
 export const CONSOLES: Console[] = ["xbox360", "xbox", "ps4", "n64", "gamecube", "wii", "wiiu", "3ds", "switch", "ps1", "ps2", "ps3", "psp", "32x", "dreamcast", "naomi2", "pc"];
 export const TECHNIQUES: Technique[] = ["recomp", "runtime"];
@@ -21,10 +23,21 @@ export interface Game {
   version?: string;
 }
 
+export interface DeckEvidence {
+  state: DeckState;
+  quote: string;
+  recordedAt: string;
+  version: string | null;
+  performance: string | null;
+  limitations: string | null;
+  stale: boolean;
+}
+
 export interface PortGame {
   id: string;
   tier: Tier;
   source: string | null;
+  steamDeck?: DeckEvidence;
 }
 
 export interface RepoFacts {
@@ -61,6 +74,7 @@ export interface Entry {
   game: Game;
   tier: Tier;
   source: string | null;
+  deck?: DeckEvidence;
 }
 
 export const games = gamesJson as Game[];
@@ -81,8 +95,18 @@ export function getGame(id: string): Game {
 }
 
 export const entries: Entry[] = ports.flatMap((port) =>
-  port.games.map((pg) => ({ port, game: getGame(pg.id), tier: pg.tier, source: pg.source })),
+  port.games.map((pg) => ({ port, game: getGame(pg.id), tier: pg.tier, source: pg.source, deck: pg.steamDeck })),
 );
+
+/** Evidence the site may show: a person-backed test or a declared build. Pending and stale stay hidden. */
+export function publishedDeck(e?: DeckEvidence | null): DeckEvidence | null {
+  return e && !e.stale && (e.state === "tested" || e.state === "declared") ? e : null;
+}
+
+/** Only a person records "tested", so the catalog filter asks for exactly that, never for declared support. */
+export function hasDeckTest(e?: DeckEvidence | null): boolean {
+  return Boolean(e && e.state === "tested" && !e.stale);
+}
 
 /** Games that have at least one entry, most-ported first, then by title. */
 export const groups = games

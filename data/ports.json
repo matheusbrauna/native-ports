@@ -5190,7 +5190,16 @@
       {
         "id": "crystal-defenders",
         "tier": "playable",
-        "source": "README: A whole game has been played on a real PC under Bazzite, a Linux close to SteamOS, in Steam's Game Mode with the new Steam Controller, with no problem seen; it has not been tried on a Steam Deck yet."
+        "source": "README: A whole game has been played on a real PC under Bazzite, a Linux close to SteamOS, in Steam's Game Mode with the new Steam Controller, with no problem seen; it has not been tried on a Steam Deck yet.",
+        "steamDeck": {
+          "state": "pending",
+          "quote": "On a Steam Deck, add crystal_defenders.sh to Steam as a non-Steam game, without forcing a compatibility tool.",
+          "recordedAt": "2026-12-13",
+          "version": null,
+          "performance": null,
+          "limitations": "has not been tried on a Steam Deck yet",
+          "stale": false
+        }
       }
     ],
     "notes": {
@@ -12427,7 +12436,16 @@
       {
         "id": "tokyo-mirage-sessions-fe-encore",
         "tier": "ingame",
-        "source": "README: v0.2.7 beta. It is tested up to chapter 3 with saving and loading, on NVIDIA RTX and AMD Radeon (desktop and handheld), a GeForce 920MX laptop and Steam Deck. Anything after that is unknown territory, as are Intel GPUs and other Linux PCs: bug reports are very welcome."
+        "source": "README: v0.2.7 beta. It is tested up to chapter 3 with saving and loading, on NVIDIA RTX and AMD Radeon (desktop and handheld), a GeForce 920MX laptop and Steam Deck. Anything after that is unknown territory, as are Intel GPUs and other Linux PCs: bug reports are very welcome.",
+        "steamDeck": {
+          "state": "pending",
+          "quote": "It is tested up to chapter 3 with saving and loading, on NVIDIA RTX and AMD Radeon (desktop and handheld), a GeForce 920MX laptop and Steam Deck.",
+          "recordedAt": "2026-12-13",
+          "version": "v0.2.7 beta",
+          "performance": null,
+          "limitations": null,
+          "stale": false
+        }
       }
     ],
     "notes": {
@@ -14192,7 +14210,16 @@
       {
         "id": "shining-force-exa",
         "tier": "ingame",
-        "source": "README: 0.9.0 Beta, playable on Windows x64 (plus an experimental Linux x64 / Steam Deck build) for both USA (SLUS-21567) and Japan (SLPM-66646) releases at native 60 FPS, with optional 120/144/240 Hz 3D interpolation and Dynamic FPS. Includes the upgraded optional Geo RT renderer (Normal and High quality tiers), AMD FSR 3.1/4 (with FSR 3.1.4 built in on Linux), NVIDIA DLSS 3/4/4.5, DLSS Ray Reconstruction, and hardware-gated DLSS Frame Generation (all disabled by default). See CHANGELOG.md for recent changes. A full start-to-finish playthrough has not been verified yet."
+        "source": "README: 0.9.0 Beta, playable on Windows x64 (plus an experimental Linux x64 / Steam Deck build) for both USA (SLUS-21567) and Japan (SLPM-66646) releases at native 60 FPS, with optional 120/144/240 Hz 3D interpolation and Dynamic FPS. Includes the upgraded optional Geo RT renderer (Normal and High quality tiers), AMD FSR 3.1/4 (with FSR 3.1.4 built in on Linux), NVIDIA DLSS 3/4/4.5, DLSS Ray Reconstruction, and hardware-gated DLSS Frame Generation (all disabled by default). See CHANGELOG.md for recent changes. A full start-to-finish playthrough has not been verified yet.",
+        "steamDeck": {
+          "state": "pending",
+          "quote": "An experimental Linux x64 / Steam Deck build",
+          "recordedAt": "2026-12-13",
+          "version": null,
+          "performance": null,
+          "limitations": "real-hardware verification and AppImage packaging planned next",
+          "stale": false
+        }
       }
     ],
     "notes": {

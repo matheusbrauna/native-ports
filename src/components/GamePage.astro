@@ -1,5 +1,6 @@
 ---
 import Icon from "./Icon.astro";
+import DeckEvidence from "./DeckEvidence.astro";
 import { groups, defaultOrder, repoUrl, bestTier, tierCounts, platformsOf, TIERS, type Lang, type Game, type Entry } from "../lib/catalog";
 import { t, path, formatNumber, formatDate, age } from "../lib/i18n";
 
@@ -91,6 +92,7 @@ const lede =
               <a class="name" href={path(`/ports/${e.port.slug}/`, lang)}>{e.port.name}</a>
               <a class="repo data" href={repoUrl(e.port.repo)}>{e.port.repo}<Icon name="external" size={12} /></a>
               <span class="note">{e.port.notes[lang]}</span>
+              <DeckEvidence lang={lang} repo={e.port.repo} evidence={e.deck} compact />
             </th>
             <td><span class="tier" data-tier={e.tier} title={e.source ?? s.tiers[e.tier].hint}>{s.tiers[e.tier].label}</span></td>
             <td class="hide-sm sub">{e.port.platforms.map((p) => s.platforms[p]).join(", ") || "—"}</td>

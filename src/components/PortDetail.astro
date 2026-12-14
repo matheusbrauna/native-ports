@@ -1,5 +1,6 @@
 ---
 import Icon from "./Icon.astro";
+import DeckEvidence from "./DeckEvidence.astro";
 import { getGame, repoUrl, type Lang, type Port } from "../lib/catalog";
 import { t, path, formatNumber, formatDate } from "../lib/i18n";
 
@@ -49,6 +50,16 @@ const f = port.facts;
         </tbody>
       </table>
       <p class="own">{d.ownCopy}</p>
+      <div class="deck-list">
+        {port.games.map((pg) => (
+          <DeckEvidence
+            lang={lang}
+            repo={port.repo}
+            evidence={pg.steamDeck}
+            game={port.games.length > 1 ? getGame(pg.id).title : undefined}
+          />
+        ))}
+      </div>
     </section>
 
     <section aria-labelledby="facts-h" class="facts">

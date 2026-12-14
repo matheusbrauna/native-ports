@@ -12,6 +12,26 @@ test("wiiu and 3ds are allowed source consoles", () => {
   assert.deepEqual(checkGame(game("3ds")), []);
 });
 
+test("snes and gba are allowed source consoles", () => {
+  assert.ok(CONSOLES.includes("snes"));
+  assert.ok(CONSOLES.includes("gba"));
+  assert.deepEqual(checkGame(game("snes")), []);
+  assert.deepEqual(checkGame(game("gba")), []);
+});
+
+test("gb, nes, uppercase and empty consoles are rejected", () => {
+  for (const console of ["gb", "nes", "SNES", ""]) {
+    const errors = checkGame(game(console));
+    assert.equal(errors.length, 1, console);
+    assert.match(errors[0], /console must be one of/);
+    assert.match(errors[0], /\bsnes\b/);
+    assert.match(errors[0], /\bgba\b/);
+  }
+  const missing = checkGame({ id: "example-game", title: "Example", titleIds: [] });
+  assert.equal(missing.length, 1);
+  assert.match(missing[0], /console must be one of/);
+});
+
 test("a console outside the list is rejected", () => {
   const errors = checkGame(game("switch2"));
   assert.equal(errors.length, 1);
@@ -120,4 +140,10 @@ test("English and Portuguese labels name Wii U and Nintendo 3DS", async () => {
   const i18n = await readFile(new URL("../../src/lib/i18n.ts", import.meta.url), "utf8");
   assert.equal([...i18n.matchAll(/wiiu: "Wii U"/g)].length, 2);
   assert.equal([...i18n.matchAll(/"3ds": "Nintendo 3DS"/g)].length, 2);
+});
+
+test("English and Portuguese labels name Super Nintendo and Game Boy Advance", async () => {
+  const i18n = await readFile(new URL("../../src/lib/i18n.ts", import.meta.url), "utf8");
+  assert.equal([...i18n.matchAll(/snes: "Super Nintendo \(SNES\)"/g)].length, 2);
+  assert.equal([...i18n.matchAll(/gba: "Game Boy Advance \(GBA\)"/g)].length, 2);
 });

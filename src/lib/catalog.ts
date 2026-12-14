@@ -5,14 +5,14 @@ import githubJson from "../data/github.json";
 export type Lang = "en" | "pt-br";
 export type Tier = "playable" | "ingame" | "intro" | "wip" | "unrated";
 export type Platform = "linux" | "steamdeck" | "windows" | "macos" | "android" | "ios" | "arm" | "switch";
-export type Console = "ps4" | "xbox360" | "xbox" | "n64" | "gamecube" | "wii" | "wiiu" | "3ds" | "switch" | "ps1" | "ps2" | "ps3" | "psp" | "32x" | "dreamcast" | "naomi2" | "pc";
+export type Console = "ps4" | "xbox360" | "xbox" | "snes" | "n64" | "gamecube" | "wii" | "wiiu" | "gba" | "3ds" | "switch" | "ps1" | "ps2" | "ps3" | "psp" | "32x" | "dreamcast" | "naomi2" | "pc";
 export type Technique = "runtime" | "recomp";
 export type DeckState = "tested" | "declared" | "pending";
 
 export const TIERS: Tier[] = ["playable", "ingame", "intro", "wip", "unrated"];
 export const DECK_STATES: DeckState[] = ["tested", "declared", "pending"];
 export const PLATFORMS: Platform[] = ["windows", "linux", "steamdeck", "macos", "android", "ios", "arm", "switch"];
-export const CONSOLES: Console[] = ["xbox360", "xbox", "ps4", "n64", "gamecube", "wii", "wiiu", "3ds", "switch", "ps1", "ps2", "ps3", "psp", "32x", "dreamcast", "naomi2", "pc"];
+export const CONSOLES: Console[] = ["xbox360", "xbox", "ps4", "snes", "n64", "gamecube", "wii", "wiiu", "gba", "3ds", "switch", "ps1", "ps2", "ps3", "psp", "32x", "dreamcast", "naomi2", "pc"];
 export const TECHNIQUES: Technique[] = ["recomp", "runtime"];
 
 export interface Game {

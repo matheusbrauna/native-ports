@@ -15,6 +15,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { PLATFORMS, checkPort } from "./lib/schema.mjs";
 import { askJson, llmConfigured, TIER_RULES } from "./lib/llm.mjs";
+import { reviewDeckEvidence } from "./lib/deck.mjs";
 import { guardPlayable, hasStatusSignal, quoteIn, quoteOf, unmark } from "./lib/text.mjs";
 
 const args = process.argv.slice(2);
@@ -52,7 +53,7 @@ Reply with one JSON object and nothing else:
   "graphics": graphics APIs or renderers the README names, or [],
   "notes": { "en": "one or two sentences on what stands out now", "pt-br": "the same in natural Brazilian Portuguese" }
 }
-List every game of the current entry, by its id. Keep a field as it is when the README does not contradict it.
+List every game of the current entry, by its id. Keep a field as it is when the README does not contradict it. Never claim a Steam Deck test or support in "notes": Deck mentions stay in the steamDeck data and a person decides them.
 ${TIER_RULES}`;
 
 const draft = (port, readme) =>
@@ -116,32 +117,83 @@ function revise(port, answer, readme) {
 
 const warnings = [];
 const flagged = [];
+// Deck evidence changes are reported apart from the status draft: they are data edits, not a
+// model suggestion, and a stale record never becomes current again on its own.
+const deckChanges = [];
+const deckPending = [];
+const deckStale = [];
+
+function markDeckStale(port, reason, readme = null, repoAvailable = true) {
+  for (const g of port.games) {
+    if (!g.steamDeck) continue;
+    const result = reviewDeckEvidence(g.steamDeck, { readme, repoAvailable, archived: false });
+    const title = titleOf(g.id);
+    if (result.action === "mark-stale") {
+      if (!g.steamDeck.stale) {
+        g.steamDeck = { ...g.steamDeck, stale: true };
+        deckChanges.push({ port, game: title, reason });
+      }
+    } else if (result.action === "keep-stale") {
+      deckStale.push({ port, game: title, reason: result.reason });
+    } else if (result.action === "keep-pending") {
+      deckPending.push({ port, game: title });
+    }
+  }
+}
+
 for (const port of ports) {
+  let repo;
   try {
-    const repo = await github(`/repos/${port.repo}`);
-    if (!repo) {
-      warnings.push({ port, text: "Repository unavailable (deleted, renamed or private)" });
-      continue;
-    }
-    if (repo.archived) warnings.push({ port, text: "Repository archived" });
-    const quoted = port.games.filter((g) => g.source);
-    if (!quoted.length) continue;
-    const file = await github(`/repos/${port.repo}/readme`);
-    if (!file) {
-      warnings.push({ port, text: "README missing" });
-      continue;
-    }
-    const readme = Buffer.from(file.content ?? "", file.encoding === "base64" ? "base64" : "utf8").toString("utf8");
-    const gone = quoted.filter((g) => !quoteIn(quoteOf(g.source), readme));
-    if (!gone.length) {
-      state[port.repo] = "verified";
-    } else if (!state[port.repo]) {
-      state[port.repo] = file.sha;
-    } else if (state[port.repo] !== file.sha) {
-      flagged.push({ port, readme, sha: file.sha, games: gone });
-    }
+    repo = await github(`/repos/${port.repo}`);
+  } catch (e) {
+    // A rate limit or a 5xx is temporary: leave every field as it is and try again next run.
+    warnings.push({ port, text: `Could not check: ${e.message}` });
+    continue;
+  }
+  if (!repo) {
+    warnings.push({ port, text: "Repository unavailable (deleted, renamed or private)" });
+    markDeckStale(port, "repository unavailable", null, false);
+    continue;
+  }
+  if (repo.archived) warnings.push({ port, text: "Repository archived" });
+  const quoted = port.games.filter((g) => g.source);
+  const hasDeck = port.games.some((g) => g.steamDeck);
+  if (!quoted.length && !hasDeck) continue;
+  let file;
+  try {
+    file = await github(`/repos/${port.repo}/readme`);
   } catch (e) {
     warnings.push({ port, text: `Could not check: ${e.message}` });
+    continue;
+  }
+  if (!file) {
+    warnings.push({ port, text: "README missing" });
+    markDeckStale(port, "README missing");
+    continue;
+  }
+  const readme = Buffer.from(file.content ?? "", file.encoding === "base64" ? "base64" : "utf8").toString("utf8");
+  // Deck evidence is rechecked for every port, including one with no status quote.
+  for (const g of port.games) {
+    if (!g.steamDeck) continue;
+    const result = reviewDeckEvidence(g.steamDeck, { readme, archived: Boolean(repo.archived) });
+    const title = titleOf(g.id);
+    if (result.action === "mark-stale" && !g.steamDeck.stale) {
+      g.steamDeck = { ...g.steamDeck, stale: true };
+      deckChanges.push({ port, game: title, reason: result.reason });
+    } else if (result.action === "keep-pending") {
+      deckPending.push({ port, game: title });
+    } else if (result.action === "keep-stale") {
+      deckStale.push({ port, game: title, reason: result.reason });
+    }
+  }
+  if (!quoted.length) continue;
+  const gone = quoted.filter((g) => !quoteIn(quoteOf(g.source), readme));
+  if (!gone.length) {
+    state[port.repo] = "verified";
+  } else if (!state[port.repo]) {
+    state[port.repo] = file.sha;
+  } else if (state[port.repo] !== file.sha) {
+    flagged.push({ port, readme, sha: file.sha, games: gone });
   }
 }
 
@@ -180,12 +232,21 @@ await writeFile(statePath, JSON.stringify(sorted, null, 2) + "\n");
 
 const cell = (s) => String(s).replace(/\|/g, "\\|").replace(/\n/g, " ");
 const link = (p) => `[${p.name}](https://github.com/${p.repo})`;
-const lines = [`## Review of listed ports: ${updates.length} updated, ${warnings.length} to look at`, ""];
+const lines = [`## Review of listed ports: ${updates.length} updated, ${deckChanges.length} Steam Deck records marked stale, ${warnings.length} to look at`, ""];
 lines.push(`${ports.length} ports checked; ${flagged.length} changed their README since their status was last checked.${stopped ? ` Model stopped: ${stopped}` : ""}`, "");
 if (updates.length) {
   lines.push("### Updated", "", "| Port | Field | Before | After |", "|---|---|---|---|");
   for (const u of updates) for (const c of u.changes) lines.push(`| ${link(u.port)} | ${c.field} | ${cell(c.before)} | ${cell(c.after)} |`);
   lines.push("", ...updates.map((u) => `- ${link(u.port)} (${u.model}): ${cell(u.reason)}`), "");
+}
+if (deckChanges.length) {
+  lines.push("### Steam Deck evidence marked stale", "", ...deckChanges.map((d) => `- ${link(d.port)} · ${d.game}: ${cell(d.reason)}`), "");
+}
+if (deckPending.length) {
+  lines.push("### Steam Deck evidence awaiting a person", "", ...deckPending.map((d) => `- ${link(d.port)} · ${d.game}: mentions the Steam Deck; a person decides`), "");
+}
+if (deckStale.length) {
+  lines.push("### Steam Deck evidence stale, not reactivated", "", ...deckStale.map((d) => `- ${link(d.port)} · ${d.game}: ${cell(d.reason)}`), "");
 }
 if (warnings.length) lines.push("### To look at", "", ...warnings.map((w) => `- ${link(w.port)}: ${w.text}`), "");
 const md = lines.join("\n") + "\n";

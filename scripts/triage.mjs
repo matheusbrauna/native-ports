@@ -15,6 +15,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { CONSOLES, PLATFORMS, TIERS, TECHNIQUES, checkGame, checkPort, slugify } from "./lib/schema.mjs";
 import { askJson, llmConfigured, TIER_RULES } from "./lib/llm.mjs";
+import { automationDeckEvidence } from "./lib/deck.mjs";
 import { guardPlayable, hasStatusSignal, plain, quoteIn, unmark } from "./lib/text.mjs";
 
 const args = process.argv.slice(2);
@@ -78,7 +79,13 @@ Reply with one JSON object and nothing else:
       "title": "the title of the version the port runs, keeping words like Remastered, HD or Definitive Edition",
       "console": the console of that version, ideally one of ${JSON.stringify(CONSOLES)}; name it plainly otherwise, e.g. "gamecube",
       "tier": ${TIERS.map((t) => `"${t}"`).join(" | ")},
-      "quote": "the README sentence that states the status, copied character for character as plain text without markdown, or null"
+      "quote": "the README sentence that states the status, copied character for character as plain text without markdown, or null",
+      "steamDeck": null or {
+        "quote": "the whole README sentence or table row about the Steam Deck for this game, copied character for character as plain text without markdown, or null",
+        "version": "the version that sentence applies to, literally copied, or null",
+        "performance": "the FPS, resolution or settings the README states for the Steam Deck, literally, or null",
+        "limitations": "a limitation the README states for the Steam Deck, literally, or null"
+      }
     }],
     "notes": {
       "en": "one or two sentences on what stands out: features, platforms, state",
@@ -87,6 +94,9 @@ Reply with one JSON object and nothing else:
   }
 }
 ${TIER_RULES}
+
+Steam Deck: fill "steamDeck" whenever the README mentions the Steam Deck for that game, including a negative, uncertain, planned or broken mention. Copy the whole README sentence (or the full line of the table) that mentions the Deck as the quote, literally, and fill version, performance and limitations only when the README states them for the Deck. The code stores it as pending and hidden; a person decides later. Only Linux, Bazzite, a ROG Ally, SteamOS or Proton without the words "Steam Deck" is not a mention. Do not decide the state yourself; the code ignores any state you send. Never claim a Steam Deck test or support in "notes": Deck mentions belong in "steamDeck".
+
 The game is the exact version whose code the port runs, which is the dump the player has to supply. A remaster or re-release on a newer console is a different game on that console: God of War III Remastered is "ps4", not the PS3 original. A game released for the original Nintendo Switch is "switch" even when it also runs on Switch 2; only a Switch 2 game, including a "Nintendo Switch 2 Edition", is "switch2". A Wii U game is "wiiu", not "wii". A Nintendo 3DS game is "3ds". Match an id from the list only for that same version. "switch" in console is the machine the game was released for; "switch" in platforms is the machine the port runs on. "pc" names a Windows PC original. Reject those; a maintainer adds them by hand.
 "entry" is required when the decision is "accept" and null otherwise.`;
 
@@ -110,6 +120,10 @@ README>>>`);
 function buildEntry(repo, entry, readme) {
   const newGames = [];
   const portGames = [];
+  const deckPending = [];
+  const platforms = [...new Set(entry.platforms ?? [])];
+  const canonicalTitle = (g) =>
+    games.find((x) => x.id === g.id)?.title ?? newGames.find((x) => x.id === g.id)?.title ?? g.title ?? null;
   for (const g of entry.games ?? []) {
     let id = g.id && games.some((x) => x.id === g.id) ? g.id : null;
     if (!id) {
@@ -136,7 +150,11 @@ function buildEntry(repo, entry, readme) {
       tier = guardPlayable(tier, quote);
       source = `README: ${unmark(quote)}`;
     }
-    portGames.push({ id, tier, source });
+    // The code, not the model, decides: any literal Deck mention is pending and hidden.
+    const title = canonicalTitle(g) ?? g.title ?? null;
+    const steamDeck = automationDeckEvidence(g.steamDeck, { readme });
+    if (steamDeck) deckPending.push({ game: title ?? id, quote: steamDeck.quote });
+    portGames.push(steamDeck ? { id, tier, source, steamDeck } : { id, tier, source });
   }
 
   let slug = slugify(repo.name);
@@ -149,7 +167,7 @@ function buildEntry(repo, entry, readme) {
     kind: repo.fork ? "fork" : "port",
     technique: entry.technique,
     toolchain: entry.toolchain ?? null,
-    platforms: [...new Set(entry.platforms ?? [])],
+    platforms,
     graphics: entry.graphics ?? [],
     games: portGames,
     notes: { en: entry.notes?.en, "pt-br": entry.notes?.["pt-br"] },
@@ -157,10 +175,11 @@ function buildEntry(repo, entry, readme) {
   const gameIds = new Set([...games, ...newGames].map((g) => g.id));
   const errors = [...newGames.flatMap(checkGame), ...checkPort(port, gameIds)];
   if (errors.length) return { problem: `Draft entry is invalid: ${errors.join("; ")}` };
-  return { port, newGames };
+  return { port, newGames, deckPending };
 }
 
 const report = [];
+const deckPending = [];
 const record = (c, outcome, reason, model = "") => report.push({ repo: c.repo, issue: c.issue ?? null, outcome, reason, model });
 const submitted = candidates.filter((c) => c.issue);
 const found = candidates.filter((c) => !c.issue).sort((a, b) => Number(a.group === "decomp") - Number(b.group === "decomp") || b.stars - a.stars);
@@ -246,6 +265,7 @@ for (const c of queue) {
       } else {
         games.push(...built.newGames);
         ports.push(built.port);
+        for (const d of built.deckPending ?? []) deckPending.push({ repo: c.repo, ...d });
         const added = built.newGames.length ? ` (new game: ${built.newGames.map((g) => g.title).join(", ")})` : "";
         record(c, "added", `${why}${added}`, model);
       }
@@ -271,6 +291,17 @@ const lines = [
   "|---|---|---|---|",
   ...report.map((r) => `| ${r.repo ? `[${r.repo}](https://github.com/${r.repo})` : "-"}${r.issue ? ` (#${r.issue})` : ""} | ${r.outcome} | ${r.model || "-"} | ${r.reason.replace(/\|/g, "\\|").replace(/\n/g, " ")} |`),
 ];
+if (deckPending.length) {
+  const cite = (quote) => `\`${quote.replace(/`/g, "'").replace(/\|/g, "\\|").replace(/\n/g, " ")}\``;
+  lines.push(
+    "",
+    "### Steam Deck evidence awaiting a person",
+    "",
+    "Every record below is `pending` and hidden from the site. A person promotes it to `declared` or `tested` (or removes it) in a human-reviewed pull request; the daily automatic merge never publishes Deck evidence.",
+    "",
+    ...deckPending.map((d) => `- [${d.repo}](https://github.com/${d.repo}) · ${d.game} — pending (hidden): ${cite(d.quote)}`),
+  );
+}
 const md = lines.join("\n") + "\n";
 if (reportPath) await writeFile(reportPath, md);
 if (decisionsPath) await writeFile(decisionsPath, JSON.stringify(report.filter((r) => r.issue), null, 2) + "\n");

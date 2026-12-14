@@ -10,6 +10,7 @@ interface State {
   technique: string;
   platforms: Set<string>;
   tiers: Set<string>;
+  deck: boolean;
   sort: SortKey;
   dir: 1 | -1;
   page: number;
@@ -27,6 +28,8 @@ export function initCatalog(): void {
   const game = root.querySelector<HTMLSelectElement>("#game")!;
   const consoleSel = root.querySelector<HTMLSelectElement>("#console")!;
   const technique = root.querySelector<HTMLSelectElement>("#technique")!;
+  // The checkbox is absent while no port has a documented test; the rest keeps working.
+  const deck = root.querySelector<HTMLInputElement>("#deck");
   const chips = [...root.querySelectorAll<HTMLButtonElement>("[data-platform]")];
   const toggles = [...root.querySelectorAll<HTMLButtonElement>("[data-tier-toggle]")];
   const strip = root.querySelector<HTMLElement>(".strip")!;
@@ -58,6 +61,7 @@ export function initCatalog(): void {
       technique: p.get("technique") ?? "",
       platforms: list("platform"),
       tiers: list("status"),
+      deck: Boolean(deck && p.get("deck") === "tested"),
       sort,
       dir,
       page: readPage(p.get("page")),
@@ -72,6 +76,7 @@ export function initCatalog(): void {
     if (state.technique) p.set("technique", state.technique);
     if (state.platforms.size) p.set("platform", [...state.platforms].join(","));
     if (state.tiers.size) p.set("status", [...state.tiers].join(","));
+    if (state.deck) p.set("deck", "tested");
     if (state.sort !== "pushed" || state.dir !== DEFAULT_DIR.pushed) {
       p.set("sort", state.sort);
       p.set("dir", state.dir === 1 ? "asc" : "desc");
@@ -90,6 +95,7 @@ export function initCatalog(): void {
   function matchesBase(row: HTMLTableRowElement, terms: string[]): boolean {
     const d = row.dataset;
     if (!matchesScope(d)) return false;
+    if (state.deck && d.deck !== "tested") return false;
     if (state.platforms.size) {
       const plats = (d.platforms ?? "").split(" ");
       if (![...state.platforms].some((p) => plats.includes(p))) return false;
@@ -100,6 +106,7 @@ export function initCatalog(): void {
   function matchesExceptPlatform(row: HTMLTableRowElement, terms: string[]): boolean {
     const d = row.dataset;
     if (!matchesScope(d)) return false;
+    if (state.deck && d.deck !== "tested") return false;
     if (state.tiers.size && !state.tiers.has(d.tier!)) return false;
     return terms.every((term) => (d.text ?? "").includes(term));
   }
@@ -189,7 +196,7 @@ export function initCatalog(): void {
 
     count.textContent = s.count(matching.size, gamesShown.size);
     empty.hidden = matching.size > 0;
-    reset.hidden = !(state.q || state.game || state.console || state.technique || state.platforms.size || state.tiers.size);
+    reset.hidden = !(state.q || state.game || state.console || state.technique || state.platforms.size || state.tiers.size || state.deck);
     renderPager(pages);
     syncGameOptions();
     writeUrl();
@@ -260,9 +267,9 @@ export function initCatalog(): void {
   }
 
   function clearAll(): void {
-    state.q = ""; state.game = ""; state.console = ""; state.technique = ""; state.platforms.clear(); state.tiers.clear();
+    state.q = ""; state.game = ""; state.console = ""; state.technique = ""; state.platforms.clear(); state.tiers.clear(); state.deck = false;
     state.page = 1;
-    q.value = ""; game.value = ""; consoleSel.value = ""; technique.value = "";
+    q.value = ""; game.value = ""; consoleSel.value = ""; technique.value = ""; if (deck) deck.checked = false;
     apply();
     q.focus();
   }
@@ -289,6 +296,7 @@ export function initCatalog(): void {
   state.game = game.value = pick(game, state.game);
   state.console = consoleSel.value = pick(consoleSel, state.console);
   state.technique = technique.value = pick(technique, state.technique);
+  if (deck) deck.checked = state.deck;
   consoleSel.addEventListener("change", () => {
     updateFilters(() => {
       state.console = consoleSel.value;
@@ -297,6 +305,7 @@ export function initCatalog(): void {
     });
   });
   technique.addEventListener("change", () => { updateFilters(() => { state.technique = technique.value; }); });
+  if (deck) deck.addEventListener("change", () => { updateFilters(() => { state.deck = deck.checked; }); });
   q.addEventListener("input", () => { updateFilters(() => { state.q = q.value.trim(); }); });
   game.addEventListener("change", () => { updateFilters(() => { state.game = game.value; }); });
   chips.forEach((c) => c.addEventListener("click", () => { updateFilters(() => { toggle(state.platforms, c.dataset.platform!); }); }));
@@ -340,6 +349,7 @@ export function initCatalog(): void {
     game.value = state.game;
     consoleSel.value = state.console;
     technique.value = state.technique;
+    if (deck) deck.checked = state.deck;
     apply();
   });
   document.addEventListener("keydown", (e) => {

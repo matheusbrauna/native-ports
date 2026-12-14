@@ -30,14 +30,15 @@ A catalog scoped to native ports only, organized by original console, technique 
 
 ## Operating Context
 
-- Games live in `data/games.json` (title, original console, title IDs); ports in `data/ports.json` (repo, technique, toolchain, kind, platforms, graphics API, declared status per game with its source, upstream, bilingual notes). New ports arrive through a GitHub issue template or pull request.
+- Games live in `data/games.json` (title, original console, title IDs); ports in `data/ports.json` (repo, technique, toolchain, kind, platforms, graphics API, declared status per game with its source, optional Steam Deck evidence per game, upstream, bilingual notes). Steam Deck evidence is separate from the general status: a literal README quote becomes hidden `pending` when the automation finds it, and only a person publishes it as a documented test or declared support. Absence of evidence stays absence, never "incompatible". New ports arrive through a GitHub issue template or pull request.
 - `npm run discover` lists repositories from the scene's GitHub topics that are not catalogued yet; a person reads each README before adding it. Nothing is published automatically.
 - Live repository facts (stars, last push, latest release, license, archived) are fetched at build time.
 - Status shown for a port is the status its own README declares; the site never upgrades or invents it. Mature releases that never state a status show "Not stated".
 
 ## Capabilities and Constraints
 
-- Catalog with instant search and filters by console, game, technique, platform and status; filter state lives in the URL so a filtered view can be shared.
+- Catalog with instant search and filters by console, game, technique, platform, status and documented Steam Deck test; the Deck checkbox appears only once a person has confirmed the first documented test, so it never opens an empty list. Filter state lives in the URL so a filtered view can be shared.
+- Per-port detail page with the Steam Deck evidence of each game (state, literal quote, version, performance and limitations only when the README states them); the game page shows each port's state; the catalog filter includes partial or bad results and never implies the game works well.
 - Per-port detail page; About page explaining the techniques; Submit page; build timestamp.
 - Bilingual: English by default, Brazilian Portuguese alternate (`/pt-br/`).
 - **Out of scope:** decompilations (hand-rewritten source), emulators, recompilation tools on their own, curated lists, ports whose only target is a console other than Nintendo Switch, or the browser. Ports and recompilations that run on Nintendo Switch are in scope, including when Switch is their only target. Nintendo Switch 2 stays out of scope.

@@ -9920,12 +9920,12 @@
       {
         "id": "dirge-of-cerberus-final-fantasy-vii",
         "tier": "ingame",
-        "source": "README: Jogável nos nossos testes com o motor 0.1.41: abertura, menus, o prólogo e o capítulo seguinte rodam com imagem e som; salvar (inclusive o salvamento temporário do menu de pausa) e carregar pelo cartão de memória funcionaram, e o save state salva e carrega."
+        "source": "README: Jogável nos nossos testes com o motor 0.1.45, no Windows e no Linux / SteamOS: abertura, menus, o prólogo e o capítulo seguinte rodam com imagem e som; salvar (inclusive o salvamento temporário do menu de pausa) e carregar pelo cartão de memória funcionaram, e o save state salva e carrega."
       }
     ],
     "notes": {
-      "en": "Static recompilation PC port of Dirge of Cerberus: Final Fantasy VII for Windows and Linux (via Proton), currently reaching gameplay up through the prologue and second chapter.",
-      "pt-br": "Port nativo por recompilação estática de Dirge of Cerberus: Final Fantasy VII para Windows e Linux (via Proton), atualmente executando o prólogo e o capítulo seguinte."
+      "en": "Beta static-recompilation port for Windows and Linux/SteamOS (Proton), now on engine 0.1.45 with the VU1 geometry processor running as native code. The README still stops at the prologue and second chapter, with later stages still under test.",
+      "pt-br": "Port beta por recompilação estática para Windows e Linux/SteamOS (via Proton), agora no motor 0.1.45, com o processador de geometria VU1 rodando como código nativo. O README ainda para no prólogo e no capítulo seguinte, e as fases mais adiante seguem em teste."
     }
   },
   {
@@ -14204,13 +14204,16 @@
       "windows"
     ],
     "graphics": [
-      "Vulkan"
+      "Vulkan",
+      "AMD FSR",
+      "NVIDIA DLSS",
+      "paraLLEl-GS"
     ],
     "games": [
       {
         "id": "shining-force-exa",
         "tier": "ingame",
-        "source": "README: 0.9.0 Beta, playable on Windows x64 (plus an experimental Linux x64 / Steam Deck build) for both USA (SLUS-21567) and Japan (SLPM-66646) releases at native 60 FPS, with optional 120/144/240 Hz 3D interpolation and Dynamic FPS. Includes the upgraded optional Geo RT renderer (Normal and High quality tiers), AMD FSR 3.1/4 (with FSR 3.1.4 built in on Linux), NVIDIA DLSS 3/4/4.5, DLSS Ray Reconstruction, and hardware-gated DLSS Frame Generation (all disabled by default). See CHANGELOG.md for recent changes. A full start-to-finish playthrough has not been verified yet.",
+        "source": "README: A full start-to-finish playthrough has not been verified yet.",
         "steamDeck": {
           "state": "pending",
           "quote": "An experimental Linux x64 / Steam Deck build",
@@ -14223,8 +14226,8 @@
       }
     ],
     "notes": {
-      "en": "Updated to v0.9.0 Beta featuring the Geo RT v2 renderer with ReSTIR direct illumination and high-FPS 3D interpolation, though full playthrough verification remains pending.",
-      "pt-br": "Atualizado para a v0.9.0 Beta apresentando o renderizador Geo RT v2 com iluminação direta ReSTIR e interpolação 3D em alta taxa de quadros, embora a verificação completa da campanha siga pendente."
+      "en": "The project is now at 0.9.1.1 Beta, with the status line still describing the game as playable at native 60 FPS on Windows x64 and experimental Linux x64. The README says a full start-to-finish playthrough has not been verified yet, so the entry stays ingame.",
+      "pt-br": "O projeto agora está na versão 0.9.1.1 Beta, e a linha de status ainda descreve o jogo como jogável a 60 FPS nativos no Windows x64 e no Linux x64 experimental. O README diz que uma campanha completa do início ao fim ainda não foi verificada, então a entrada permanece como ingame."
     }
   },
   {
@@ -14620,13 +14623,13 @@
     "games": [
       {
         "id": "watch-dogs",
-        "tier": "ingame",
-        "source": "README: Boot, menus, audio, cutscenes and in-game mission triggers run crash-free on physical Nintendo Switch hardware, while 3D rendering accuracy and gameplay frame rate are still being optimized."
+        "tier": "unrated",
+        "source": null
       }
     ],
     "notes": {
-      "en": "Experimental static recompilation from Xbox 360 reaching 19.7–26.5 FPS in 3D gameplay on Switch with full 3D lighting, shadows, textures, and in-place DLC loading verified; full campaign remains unverified.",
-      "pt-br": "Recompilação estática experimental de Xbox 360 alcançando 19,7–26,5 FPS na jogabilidade 3D no Switch com iluminação 3D, sombras, texturas e carregamento de DLC verificados; a campanha completa permanece não verificada."
+      "en": "The README now reports about 19 FPS in 3D gameplay on Switch, with lighting, shadows, and DLC loading verified, but it states no status tier and does not say the campaign can be finished. The old status line that said boot, menus, and in-game triggers run crash-free is gone.",
+      "pt-br": "O README agora informa cerca de 19 FPS na jogabilidade 3D no Switch, com iluminação, sombras e carregamento de DLC verificados, mas não declara um estado de progresso e não diz que a campanha pode ser concluída. A antiga linha de status, que dizia que o boot, os menus e os gatilhos de missão rodam sem travar, foi removida."
     }
   },
   {
@@ -15604,17 +15607,20 @@
     "platforms": [
       "windows"
     ],
-    "graphics": [],
+    "graphics": [
+      "Direct3D 11",
+      "OpenGL 3.3"
+    ],
     "games": [
       {
         "id": "ape-escape-3",
         "tier": "ingame",
-        "source": "README: The Windows build is playable internally."
+        "source": "README: These results come from a full campaign playthrough across several Windows development builds."
       }
     ],
     "notes": {
-      "en": "Early internal build focused on single-player campaign with plans for QoL, randomizer, widescreen, higher FPS, and multiplayer; uses player's own European PS2 disc.",
-      "pt-br": "Build interno inicial focado na campanha single-player com planos de QoL, randomizer, widescreen, FPS mais alto e multiplayer; usa o disco PS2 Europeu do próprio jogador."
+      "en": "The README reports a full campaign playthrough reaching All Clear at 90% progress, with Time Attack, Survival and the three minigames still under testing. Known issues include crashes in Monkey Movie Studio and the minigames, and performance can drop below full PAL speed.",
+      "pt-br": "O README informa uma campanha completa até All Clear com 90% de progresso, e Time Attack, Survival e os três minigames ainda estão em teste. Problemas conhecidos incluem travamentos no Monkey Movie Studio e nos minigames, e o desempenho pode cair abaixo da velocidade PAL completa."
     }
   },
   {
@@ -15791,22 +15797,22 @@
     "toolchain": "ReXGlue",
     "platforms": [
       "linux",
-      "steamdeck",
-      "arm"
+      "windows"
     ],
     "graphics": [
-      "Vulkan"
+      "Vulkan",
+      "D3D12"
     ],
     "games": [
       {
         "id": "child-of-eden",
         "tier": "playable",
-        "source": "README: The game boots and is playable, and the first two archives (Matrix and Evolution) have been played from start to finish by a person on a ROG Ally."
+        "source": "README: The game boots and can be played from start to finish with a controller,"
       }
     ],
     "notes": {
-      "en": "Static recomp of the 2011 Xbox 360 release using ReXGlue; runs at 60 fps on Linux x86_64 and ROG Ally (Steam Deck/ARM Linux). All six archives completed with cheats; first two fully by a human. VR experiments and gyro aiming included.",
-      "pt-br": "Recompilação estática da versão de Xbox 360 de 2011 usando ReXGlue; roda a 60 fps no Linux x86_64 e ROG Ally (Steam Deck/ARM Linux). Todos os seis arquivos foram completados com cheats; os dois primeiros foram zerados por uma pessoa. Inclui experimentos de VR e mira com giroscópio."
+      "en": "Playable from start to finish with a controller; Matrix and Evolution were completed by a person on a ROG Ally, while the other four archives have only been finished by a bot with cheats. The README also adds a Windows build that runs with Vulkan or D3D12 and an Xbox Series X|S Developer Mode package.",
+      "pt-br": "Jogável do início ao fim com controle; Matrix e Evolution foram zerados por uma pessoa em um ROG Ally, enquanto os outros quatro arquivos foram concluídos apenas por um bot com cheats. O README também inclui uma build para Windows que roda com Vulkan ou D3D12 e um pacote para Xbox Series X|S no Modo Desenvolvedor."
     }
   },
   {
@@ -16190,18 +16196,20 @@
       "windows"
     ],
     "graphics": [
+      "Vulkan",
+      "DirectX 11",
       "OpenGL"
     ],
     "games": [
       {
         "id": "tatsunoko-vs-capcom-ultimate-all-stars",
         "tier": "ingame",
-        "source": "README: Versión 0.1.0: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado)."
+        "source": "README: Versión 0.4.3: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback."
       }
     ],
     "notes": {
-      "en": "Native Windows port of the Wii fighting game via static recompilation of main.dol; supports up to 4x+ internal resolution, widescreen, HD texture packs, native controller support for Xbox/DualSense/Switch Pro, and runs at stable 60 fps.",
-      "pt-br": "Port nativo para Windows do jogo de luta do Wii via recompilação estática do main.dol; suporta resolução interna de até 4x ou mais, tela panorâmica, pacotes de texturas HD, suporte nativo a controles Xbox/DualSense/Switch Pro e roda a 60 fps estáveis."
+      "en": "Version 0.4.3 is now reported as completable end to end, with arcade, versus, training, survival, gallery, videos and saves, and it adds online play with GGPO-style rollback netcode. The port still runs natively on Windows and needs the user's own PAL (STKP08) disc.",
+      "pt-br": "A versão 0.4.3 agora é descrita como zerável do início ao fim, com arcade, versus, treino, sobrevivência, galeria, vídeos e save, e acrescenta jogo online com netcode de rollback estilo GGPO. O port continua rodando nativamente no Windows e exige um disco PAL (STKP08) próprio do usuário."
     }
   },
   {

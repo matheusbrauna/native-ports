@@ -594,5 +594,13 @@
   {
     "repo": "rages4calm/FinalFantasyMysticQuestSNESRecomp",
     "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Final Fantasy Mystic Quest)"
+  },
+  {
+    "repo": "mr-finster/akmw40",
+    "reason": "Triage accepted it, but: Console \"master system\" is not in the catalog yet (Alex Kidd in Miracle World)"
+  },
+  {
+    "repo": "andrlshk/bpr_nx2android",
+    "reason": "Triage was unsure: The README describes a Switch-to-Android port built on nx2android but never states whether the game code is statically recompiled or run through a runtime, so the technique would have to be guessed."
   }
 ]

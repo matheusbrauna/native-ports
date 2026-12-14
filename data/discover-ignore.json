@@ -1174,5 +1174,9 @@
   {
     "repo": "ElGuslml/NativeXRenderer",
     "reason": "Triage: This repository is a rendering engine library for Xbox 360 static recompilation projects rather than a game port itself."
+  },
+  {
+    "repo": "ibuhs/Xenith",
+    "reason": "Triage: This is a multi-game launcher app that runs ports built in separate repositories and also bundles Switch and streaming features, so it is a tool rather than a single game port."
   }
 ]

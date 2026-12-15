@@ -16819,7 +16819,16 @@
       {
         "id": "final-fantasy-tactics-advance",
         "tier": "ingame",
-        "source": "README: Most of the game is now playable with this mode."
+        "source": "README: Most of the game is now playable with this mode.",
+        "steamDeck": {
+          "state": "pending",
+          "quote": "Steam Deck support, with a dedicated installer (the Linux installer also works).",
+          "recordedAt": "2026-12-15",
+          "version": null,
+          "performance": null,
+          "limitations": null,
+          "stale": false
+        }
       }
     ],
     "notes": {

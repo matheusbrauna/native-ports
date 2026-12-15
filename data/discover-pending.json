@@ -1,9 +1,5 @@
 [
   {
-    "repo": "Jorge262007/FFTARecomp",
-    "reason": "Triage accepted it, but: Console \"gba\" is not in the catalog yet (Final Fantasy Tactics Advance)"
-  },
-  {
     "repo": "Nycolazs/WindWakerHD-Android-Plus",
     "reason": "Triage accepted it, but: Console \"wii u\" is not in the catalog yet (The Legend of Zelda: The Wind Waker HD)"
   },
@@ -20,14 +16,6 @@
     "reason": "Triage accepted it, but: Console \"sega model 1\" is not in the catalog yet (Virtua Fighter)"
   },
   {
-    "repo": "james2doyle/ffta-recomp",
-    "reason": "Triage accepted it, but: Console \"gba\" is not in the catalog yet (Final Fantasy Tactics Advance)"
-  },
-  {
-    "repo": "mstan/DragonBallZBuusFuryRecomp",
-    "reason": "Triage accepted it, but: Console \"gba\" is not in the catalog yet (Dragon Ball Z: Buu's Fury)"
-  },
-  {
     "repo": "kittycache9/OpenSA2",
     "reason": "Triage accepted it, but: Console \"pc\" is not in the catalog yet (Sonic Adventure 2)"
   },
@@ -42,10 +30,6 @@
   {
     "repo": "luisxl15/METAL-GEAR-SOLID-2-Sons-of-Liberty-for-Android",
     "reason": "Triage accepted it, but: Console \"nvidia-shield\" is not in the catalog yet (Metal Gear Solid 2: Sons of Liberty HD)"
-  },
-  {
-    "repo": "Cacodemontube/DoomSNESRecomp",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Doom)"
   },
   {
     "repo": "0bAndyWirus/DQ9-Decomp",
@@ -84,10 +68,6 @@
     "reason": "Triage accepted it, but: Console \"dos\" is not in the catalog yet (Theme Park)"
   },
   {
-    "repo": "MauricioSuporte/SuperBomberman5SNESRecomp",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Super Bomberman 5)"
-  },
-  {
     "repo": "LaurentGarcia/sega-rally-recomp",
     "reason": "Triage accepted it, but: Console \"model2\" is not in the catalog yet (Sega Rally Championship)"
   },
@@ -124,10 +104,6 @@
     "reason": "Triage accepted it, but: Console \"3ds\" is not in the catalog yet (Pilotwings Resort)"
   },
   {
-    "repo": "rages4calm/LagoonSNESRecomp",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Lagoon)"
-  },
-  {
     "repo": "drakolordx7/pokopia-recomp",
     "reason": "Triage accepted it, but: Console \"switch2\" is not in the catalog yet (Pokémon Pokopia)"
   },
@@ -157,7 +133,7 @@
   },
   {
     "repo": "irregbex/CartChase2P",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Donkey Kong Country)"
+    "reason": "Mod/derivative of DKC1Recomp with bundled base; needs an inclusion decision for game mods"
   },
   {
     "repo": "rages4calm/earthbound-companion",
@@ -168,20 +144,8 @@
     "reason": "Triage accepted it, but: Console \"switch2\" is not in the catalog yet (Pokémon Pokopia)"
   },
   {
-    "repo": "thebabyhippo303/nimbus-recompilation-project",
-    "reason": "Triage accepted it, but: Console \"gba\" is not in the catalog yet (Dragon Ball Z: Supersonic Warriors)"
-  },
-  {
     "repo": "MistblastClear/UEBulkExport-rpocket",
     "reason": "README missing or too short to judge"
-  },
-  {
-    "repo": "mstan/DragonBallZLegacyofGokuIIRecomp",
-    "reason": "Triage accepted it, but: Console \"gba\" is not in the catalog yet (Dragon Ball Z: The Legacy of Goku II)"
-  },
-  {
-    "repo": "mstan/DragonBallZLegacyOfGokuRecomp",
-    "reason": "Triage accepted it, but: Console \"gba\" is not in the catalog yet (Dragon Ball Z: The Legacy of Goku)"
   },
   {
     "repo": "OpenGP-dev/OpenGP",
@@ -213,15 +177,7 @@
   },
   {
     "repo": "Junior-Jones/Top-Gear-SNES-Static-Recomp",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Top Gear)"
-  },
-  {
-    "repo": "Junior-Jones/Jungle-Strike-SNES-Static-Recomp",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Jungle Strike)"
-  },
-  {
-    "repo": "Junior-Jones/SimCity-SNES-Static-Recomp",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (SimCity)"
+    "reason": "Binary S-SMP audio packages of unclear provenance; content review needed before listing"
   },
   {
     "repo": "Junior-Jones/Bubble-Bobble-NES-Static-Recomp",
@@ -229,7 +185,7 @@
   },
   {
     "repo": "Junior-Jones/Rock-N-Roll-Racing-SNES-Static-Recomp",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Rock n' Roll Racing)"
+    "reason": "Committed 64 KiB ARAM images of unclear provenance; content review needed before listing"
   },
   {
     "repo": "Junior-Jones/Adventure-Island-II-NES-Static-Recomp",
@@ -264,10 +220,6 @@
     "reason": "Triage accepted it, but: Console \"gameboy\" is not in the catalog yet (Pokémon Red)"
   },
   {
-    "repo": "looking-glassinsects/MagicalPopnRecomp",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Magical Pop'n)"
-  },
-  {
     "repo": "defaultdotcfg/rushlauncher",
     "reason": "Triage accepted it, but: Console \"xboxone\" is not in the catalog yet (ONRUSH)"
   },
@@ -282,10 +234,6 @@
   {
     "repo": "DallasXC/red-dead-recompilation",
     "reason": "Triage accepted it, but: Tier \"ingame\" for Red Dead Revolver cites a quote that is not in the README: \"\""
-  },
-  {
-    "repo": "rages4calm/secret-of-the-stars-companion",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Tecmo Secret of the Stars)"
   },
   {
     "repo": "mrchrisster/virtuatennis3-vr",
@@ -310,10 +258,6 @@
   {
     "repo": "zlinoliver/BotW-SheikahVision",
     "reason": "Triage accepted it, but: Console \"wiiu\" is not in the catalog yet (The Legend of Zelda: Breath of the Wild)"
-  },
-  {
-    "repo": "testsenvergonha-sys/AgrabahPort",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Disney's Aladdin)"
   },
   {
     "repo": "goodjoeth/gj-materia",
@@ -346,10 +290,6 @@
   {
     "repo": "VR-WakerHD/VR-WakerHD",
     "reason": "Triage accepted it, but: Console \"wiiu\" is not in the catalog yet (The Legend of Zelda: The Wind Waker HD)"
-  },
-  {
-    "repo": "sp00nznet/stuntrace",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Stunt Race FX)"
   },
   {
     "repo": "phoenixd123/sh3-pc",
@@ -396,10 +336,6 @@
     "reason": "Triage accepted it, but: Console \"wiiu\" is not in the catalog yet (Super Mario 3D World)"
   },
   {
-    "repo": "AlekayDevs/alttp-recomp",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (The Legend of Zelda: A Link to the Past)"
-  },
-  {
     "repo": "ProjectLeonidaL/leonida",
     "reason": "Triage accepted it, but: Console \"xboxseries\" is not in the catalog yet (Grand Theft Auto VI)"
   },
@@ -410,10 +346,6 @@
   {
     "repo": "Neguchads/cdos-nintendods-recomp",
     "reason": "Triage accepted it, but: Console \"nds\" is not in the catalog yet (Castlevania: Dawn of Sorrow)"
-  },
-  {
-    "repo": "ArgoxDevs/alttp-recomp",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (The Legend of Zelda: A Link to the Past)"
   },
   {
     "repo": "saulob/jurassic-park-trespasser-recomp",
@@ -490,10 +422,6 @@
   {
     "repo": "sumadeumas/pso-plus-recomp",
     "reason": "Triage accepted it, but: Draft entry is invalid: platforms may only contain linux, steamdeck, windows, macos, android, ios, arm, switch"
-  },
-  {
-    "repo": "OmegaElMegadivo/KAMO",
-    "reason": "Triage accepted it, but: Console \"gba\" is not in the catalog yet (Kirby & The Amazing Mirror)"
   },
   {
     "repo": "LunaSkyx/tpm3ds",
@@ -590,10 +518,6 @@
   {
     "repo": "mr-finster/vf4-recomp",
     "reason": "Triage accepted it, but: new status quote has no status signal for Virtua Fighter 4: \"All five versions, cart and GD-ROM | Working\""
-  },
-  {
-    "repo": "rages4calm/FinalFantasyMysticQuestSNESRecomp",
-    "reason": "Triage accepted it, but: Console \"snes\" is not in the catalog yet (Final Fantasy Mystic Quest)"
   },
   {
     "repo": "mr-finster/akmw40",

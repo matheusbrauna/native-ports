@@ -16507,5 +16507,422 @@
       "en": "Static recompilation of Hunter: The Reckoning - Redeemer for Windows with Direct3D 11 rendering, widescreen support, up to 5x render scale, 4-player online multiplayer, and optional high-resolution textures.",
       "pt-br": "Recompilação estática de Hunter: The Reckoning - Redeemer para Windows com renderização Direct3D 11, suporte a widescreen, escala de renderização de até 5x, multijogador online para 4 jogadores e pacote opcional de texturas em alta resolução."
     }
+  },
+  {
+    "slug": "alttp-recomp",
+    "name": "alttp-recomp",
+    "repo": "ArgoxDevs/alttp-recomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "android"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "the-legend-of-zelda-a-link-to-the-past",
+        "tier": "ingame",
+        "source": "README: A full playthrough is not proven yet."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of the USA release with snes-recomp, with launchers for Windows, Linux and Android. Beta: the intro, file select and all 133 dungeon entrances run, but a full playthrough is not proven yet.",
+      "pt-br": "Recompilação estática da versão americana com snes-recomp, com launchers para Windows, Linux e Android. Beta: a introdução, a seleção de arquivo e todas as 133 entradas de masmorra rodam, mas uma partida completa ainda não foi comprovada."
+    },
+    "technique": "recomp",
+    "toolchain": "snes-recomp"
+  },
+  {
+    "slug": "doomsnesrecomp",
+    "name": "DoomSNESRecomp",
+    "repo": "Cacodemontube/DoomSNESRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "doom",
+        "tier": "ingame",
+        "source": "README: A still in development, native PC port of SNES Doom!"
+      }
+    ],
+    "notes": {
+      "en": "Native static recompilation of SNES Doom with Super FX support, still in development. Finishing E1M8 continues to Episode 2 and finishing E2M8 continues to Episode 3.",
+      "pt-br": "Recompilação estática nativa do Doom de SNES com suporte a Super FX, ainda em desenvolvimento. Terminar E1M8 leva ao Episódio 2, e terminar E2M8 leva ao Episódio 3."
+    },
+    "technique": "recomp",
+    "toolchain": "SNESRecomp"
+  },
+  {
+    "slug": "superbomberman5snesrecomp",
+    "name": "SuperBomberman5SNESRecomp",
+    "repo": "MauricioSuporte/SuperBomberman5SNESRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "android"
+    ],
+    "graphics": [
+      "Direct3D 11",
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "super-bomberman-5",
+        "tier": "playable",
+        "source": "README: Gameplay is verified with scripted routes on Linux LLE and maintainer play on Windows, including a full campaign playthrough"
+      }
+    ],
+    "notes": {
+      "en": "Partial SNESRecomp port of Super Bomberman 5: PPU, APU, DMA and cartridge hardware are modeled, while most game logic still runs on the interpreter. Builds for Windows, Linux and Android, with online netplay; the Android build runs entirely on the interpreter.",
+      "pt-br": "Port parcial de Super Bomberman 5 com SNESRecomp: PPU, APU, DMA e hardware de cartucho são modelados, enquanto a maior parte da lógica ainda roda no interpretador. Builds para Windows, Linux e Android, com netplay online; a versão Android roda inteiramente no interpretador."
+    },
+    "technique": "recomp",
+    "toolchain": "SNESRecomp"
+  },
+  {
+    "slug": "lagoon-snes-recomp",
+    "name": "LagoonSNESRecomp",
+    "repo": "rages4calm/LagoonSNESRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "graphics": [
+      "Direct3D 11",
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "lagoon",
+        "tier": "playable",
+        "source": "README: The SNES Windows campaign was completed start to finish by the owner."
+      }
+    ],
+    "notes": {
+      "en": "Static SNES recompilation of Lagoon with native CPU execution and a Companion launcher. The Windows SNES campaign was completed start to finish; Linux and macOS builds are SNES-only.",
+      "pt-br": "Recompilação estática de Lagoon para SNES com execução nativa na CPU e launcher Companion. A campanha de SNES no Windows foi concluída do início ao fim; as builds para Linux e macOS são somente da versão SNES."
+    },
+    "technique": "recomp",
+    "toolchain": "SNESRecomp"
+  },
+  {
+    "slug": "secret-of-the-stars-companion",
+    "name": "Secret of the Stars Companion",
+    "repo": "rages4calm/secret-of-the-stars-companion",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "android"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "tecmo-secret-of-the-stars",
+        "tier": "ingame",
+        "source": "README: The port is feature-complete and available through the ROM-free launcher/source package. Campaign playtesting and bug fixes continue."
+      }
+    ],
+    "notes": {
+      "en": "Native Windows port of Tecmo Secret of the Stars with a Companion launcher, controller support, enhanced original pixels and experimental widescreen. Native execution keeps a guarded interpreter fallback; campaign playtesting continues, with Linux x86-64 and Android previews.",
+      "pt-br": "Port nativo para Windows de Tecmo Secret of the Stars com launcher Companion, suporte a controle, pixels originais aprimorados e widescreen experimental. A execução nativa mantém um interpretador de segurança; os testes da campanha continuam, com previews para Linux x86-64 e Android."
+    },
+    "technique": "recomp",
+    "toolchain": "snesrecomp"
+  },
+  {
+    "slug": "final-fantasy-mystic-quest-snes-recomp",
+    "name": "FinalFantasyMysticQuestSNESRecomp",
+    "repo": "rages4calm/FinalFantasyMysticQuestSNESRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "final-fantasy-mystic-quest",
+        "tier": "ingame",
+        "source": "README: The whole game is meant to be playable start to finish"
+      }
+    ],
+    "notes": {
+      "en": "Native Windows static recompilation of Final Fantasy Mystic Quest with OpenGL rendering, shaders and a randomizer. Public test builds are checked against 101 rooms, all 17 boss fights and 244 conversations, but the game is still a test release.",
+      "pt-br": "Recompilação estática nativa para Windows de Final Fantasy Mystic Quest com renderização OpenGL, shaders e randomizer. As builds públicas de teste são verificadas em 101 salas, todas as 17 lutas contra chefes e 244 conversas, mas o jogo ainda é uma versão de teste."
+    },
+    "technique": "recomp",
+    "toolchain": "snesrecomp"
+  },
+  {
+    "slug": "jungle-strike-snes-static-recomp",
+    "name": "Jungle Strike SNES Static Recomp",
+    "repo": "Junior-Jones/Jungle-Strike-SNES-Static-Recomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Win32 GDI"
+    ],
+    "games": [
+      {
+        "id": "jungle-strike",
+        "tier": "ingame",
+        "source": "README: Keyboard and SDL virtual-gamepad paths were tested across nine mission starts, including movement and firing."
+      }
+    ],
+    "notes": {
+      "en": "Windows x64 static recompilation of Jungle Strike with a native launcher, optional widescreen and 60 FPS processing. Movement and firing were tested across nine mission starts; physical USB and Bluetooth controllers were not tested.",
+      "pt-br": "Recompilação estática para Windows x64 de Jungle Strike com launcher nativo, widescreen opcional e processamento a 60 FPS. Movimento e tiro foram testados em nove inícios de missão; controles físicos USB e Bluetooth não foram testados."
+    },
+    "technique": "recomp",
+    "toolchain": null
+  },
+  {
+    "slug": "simcity-snes-static-recomp",
+    "name": "SimCity SNES Static Recomp",
+    "repo": "Junior-Jones/SimCity-SNES-Static-Recomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Win32 GDI"
+    ],
+    "games": [
+      {
+        "id": "simcity",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Native Windows static recompilation of SimCity with a Win32/GDI launcher, SDL3 gamepad input and DirectSound audio. The README does not declare a completion status.",
+      "pt-br": "Recompilação estática nativa para Windows de SimCity com launcher Win32/GDI, entrada de gamepad por SDL3 e áudio DirectSound. O README não declara status de conclusão."
+    },
+    "technique": "recomp",
+    "toolchain": null
+  },
+  {
+    "slug": "magical-popn-recomp",
+    "name": "MagicalPopnRecomp",
+    "repo": "looking-glassinsects/MagicalPopnRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "magical-popn",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Magical Pop'n's 65816 code to C for Windows 10 and 11, with an OpenGL renderer, widescreen and controller support. Linux support is planned; the README does not declare a completion status.",
+      "pt-br": "Recompilação estática do código 65816 de Magical Pop'n para C no Windows 10 e 11, com renderizador OpenGL, widescreen e suporte a controle. O suporte a Linux está planejado; o README não declara status de conclusão."
+    },
+    "technique": "recomp",
+    "toolchain": null
+  },
+  {
+    "slug": "agrabahport",
+    "name": "AgrabahPort",
+    "repo": "testsenvergonha-sys/AgrabahPort",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "disneys-aladdin",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Disney's Aladdin (SNES) into native C for Windows, Linux and macOS, with SDL3 input and audio plus OpenGL presentation. Features widescreen, CRT shaders, save states and rewind; the README does not declare a completion status.",
+      "pt-br": "Recompilação estática de Disney's Aladdin (SNES) para C nativo no Windows, Linux e macOS, com entrada e áudio por SDL3 e apresentação OpenGL. Inclui widescreen, shaders de CRT, save states e rewind; o README não declara status de conclusão."
+    },
+    "technique": "recomp",
+    "toolchain": "snesrecomp"
+  },
+  {
+    "slug": "stuntrace",
+    "name": "stuntrace",
+    "repo": "sp00nznet/stuntrace",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "stunt-race-fx",
+        "tier": "ingame",
+        "source": "README: Alpha. Unversioned. Playable from boot into a race."
+      }
+    ],
+    "notes": {
+      "en": "Incremental static recompilation of Stunt Race FX: 82 routines are hand-translated to C, while the rest runs on the original CPU through snesrecomp. Alpha build, playable from boot into a race.",
+      "pt-br": "Recompilação estática incremental de Stunt Race FX: 82 rotinas foram traduzidas à mão para C, enquanto o restante roda na CPU original via snesrecomp. Build alpha, jogável do boot até uma corrida."
+    },
+    "technique": "recomp",
+    "toolchain": "snesrecomp"
+  },
+  {
+    "slug": "fftarecomp",
+    "name": "FFTARecomp",
+    "repo": "Jorge262007/FFTARecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "android",
+      "steamdeck"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "final-fantasy-tactics-advance",
+        "tier": "ingame",
+        "source": "README: Most of the game is now playable with this mode."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Final Fantasy Tactics Advance for Windows, Linux, Android and Steam Deck, with mouse and touch support and a reworked save system. Work in progress; most of the game is playable with mouse and touch.",
+      "pt-br": "Recompilação estática de Final Fantasy Tactics Advance para Windows, Linux, Android e Steam Deck, com suporte a mouse e toque e sistema de save reformulado. Em desenvolvimento; a maior parte do jogo é jogável com mouse e toque."
+    },
+    "technique": "recomp",
+    "toolchain": "gba-recomp"
+  },
+  {
+    "slug": "dragon-ball-z-buus-fury-recomp",
+    "name": "Dragon Ball Z: Buu's Fury Recomp",
+    "repo": "mstan/DragonBallZBuusFuryRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "dragon-ball-z-buus-fury",
+        "tier": "ingame",
+        "source": "README: The USA release boots through its attract sequence and into gameplay."
+      }
+    ],
+    "notes": {
+      "en": "Experimental Windows x64 static recompilation of Dragon Ball Z: Buu's Fury. The USA release boots through its attract sequence into gameplay, and strict-static validation covers attract mode, gameplay and traversal fuzzing; a full playthrough has not been exhaustively tested.",
+      "pt-br": "Recompilação estática experimental para Windows x64 de Dragon Ball Z: Buu's Fury. A versão americana inicia pela sequência de atração e chega à jogabilidade, com validação estritamente estática de atração, jogabilidade e fuzzing de deslocamento; uma partida completa não foi testada exaustivamente."
+    },
+    "technique": "recomp",
+    "toolchain": "gbarecomp"
+  },
+  {
+    "slug": "dragon-ball-z-legacy-of-goku-recomp",
+    "name": "Dragon Ball Z: The Legacy of Goku Recomp",
+    "repo": "mstan/DragonBallZLegacyOfGokuRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "dragon-ball-z-the-legacy-of-goku",
+        "tier": "ingame",
+        "source": "README: The USA release boots through its attract sequence and into gameplay."
+      }
+    ],
+    "notes": {
+      "en": "Experimental Windows x64 static recompilation of Dragon Ball Z: The Legacy of Goku. The USA release boots through its attract sequence into gameplay, with adaptive view validated at 240 to 480 pixels; a full playthrough has not been exhaustively tested.",
+      "pt-br": "Recompilação estática experimental para Windows x64 de Dragon Ball Z: The Legacy of Goku. A versão americana inicia pela sequência de atração e chega à jogabilidade, com visão adaptativa validada de 240 a 480 pixels; uma partida completa não foi testada exaustivamente."
+    },
+    "technique": "recomp",
+    "toolchain": "gbarecomp"
+  },
+  {
+    "slug": "dragon-ball-z-legacy-of-goku-ii-recomp",
+    "name": "Dragon Ball Z: The Legacy of Goku II Recomp",
+    "repo": "mstan/DragonBallZLegacyofGokuIIRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "dragon-ball-z-the-legacy-of-goku-ii",
+        "tier": "ingame",
+        "source": "README: The USA release boots through its attract sequence and into gameplay."
+      }
+    ],
+    "notes": {
+      "en": "Experimental Windows x64 static recompilation of Dragon Ball Z: The Legacy of Goku II. The USA release boots through its attract sequence into gameplay, and strict-static validation covers a 6,000-frame traversal route; a full playthrough has not been exhaustively tested.",
+      "pt-br": "Recompilação estática experimental para Windows x64 de Dragon Ball Z: The Legacy of Goku II. A versão americana inicia pela sequência de atração e chega à jogabilidade, com validação estritamente estática de uma rota de deslocamento de 6.000 quadros; uma partida completa não foi testada exaustivamente."
+    },
+    "technique": "recomp",
+    "toolchain": "gbarecomp"
+  },
+  {
+    "slug": "kamo",
+    "name": "KAMO",
+    "repo": "OmegaElMegadivo/KAMO",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "kirby-the-amazing-mirror",
+        "tier": "ingame",
+        "source": "README: | Single player | ✅ Playable |"
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Kirby & The Amazing Mirror for Windows, with widescreen and online co-op for up to four players. Single player is playable; macOS and Linux builds are untested.",
+      "pt-br": "Recompilação estática de Kirby & The Amazing Mirror para Windows, com widescreen e coop online para até quatro jogadores. O modo um jogador é jogável; as builds para macOS e Linux não foram testadas."
+    },
+    "technique": "recomp",
+    "toolchain": "GBARecomp"
   }
 ]

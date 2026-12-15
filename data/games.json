@@ -3118,5 +3118,101 @@
     "title": "Hunter: The Reckoning - Redeemer",
     "console": "xbox",
     "titleIds": []
+  },
+  {
+    "id": "the-legend-of-zelda-a-link-to-the-past",
+    "title": "The Legend of Zelda: A Link to the Past",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "doom",
+    "title": "Doom",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "super-bomberman-5",
+    "title": "Super Bomberman 5",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "lagoon",
+    "title": "Lagoon",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "tecmo-secret-of-the-stars",
+    "title": "Tecmo Secret of the Stars",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "final-fantasy-mystic-quest",
+    "title": "Final Fantasy Mystic Quest",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "jungle-strike",
+    "title": "Jungle Strike",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "simcity",
+    "title": "SimCity",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "magical-popn",
+    "title": "Magical Pop'n",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "disneys-aladdin",
+    "title": "Disney's Aladdin",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "stunt-race-fx",
+    "title": "Stunt Race FX",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "final-fantasy-tactics-advance",
+    "title": "Final Fantasy Tactics Advance",
+    "console": "gba",
+    "titleIds": []
+  },
+  {
+    "id": "dragon-ball-z-buus-fury",
+    "title": "Dragon Ball Z: Buu's Fury",
+    "console": "gba",
+    "titleIds": []
+  },
+  {
+    "id": "dragon-ball-z-the-legacy-of-goku",
+    "title": "Dragon Ball Z: The Legacy of Goku",
+    "console": "gba",
+    "titleIds": []
+  },
+  {
+    "id": "dragon-ball-z-the-legacy-of-goku-ii",
+    "title": "Dragon Ball Z: The Legacy of Goku II",
+    "console": "gba",
+    "titleIds": []
+  },
+  {
+    "id": "kirby-the-amazing-mirror",
+    "title": "Kirby & The Amazing Mirror",
+    "console": "gba",
+    "titleIds": []
   }
 ]

@@ -482,12 +482,6 @@
     "titleIds": []
   },
   {
-    "id": "the-lord-of-the-rings-the-two-towers",
-    "title": "The Lord of the Rings: The Two Towers",
-    "console": "xbox",
-    "titleIds": []
-  },
-  {
     "id": "star-wars-episode-iii-revenge-of-the-sith",
     "title": "Star Wars: Episode III - Revenge of the Sith",
     "console": "xbox",
@@ -581,12 +575,6 @@
     "id": "shadow-of-the-colossus",
     "title": "Shadow of the Colossus",
     "console": "ps4",
-    "titleIds": []
-  },
-  {
-    "id": "fate-unlimited-codes",
-    "title": "Fate/unlimited codes",
-    "console": "psp",
     "titleIds": []
   },
   {
@@ -1016,24 +1004,6 @@
     "titleIds": []
   },
   {
-    "id": "quantum-of-solace",
-    "title": "Quantum of Solace",
-    "console": "xbox360",
-    "titleIds": []
-  },
-  {
-    "id": "james-bond-007-blood-stone",
-    "title": "James Bond 007: Blood Stone",
-    "console": "xbox360",
-    "titleIds": []
-  },
-  {
-    "id": "007-legends",
-    "title": "007 Legends",
-    "console": "xbox360",
-    "titleIds": []
-  },
-  {
     "id": "midnight-club-los-angeles-complete-edition",
     "title": "Midnight Club: Los Angeles Complete Edition",
     "console": "xbox360",
@@ -1181,12 +1151,6 @@
     "id": "blood-wake",
     "title": "Blood Wake",
     "console": "xbox",
-    "titleIds": []
-  },
-  {
-    "id": "devil-may-cry-switch",
-    "title": "Devil May Cry",
-    "console": "switch",
     "titleIds": []
   },
   {
@@ -1475,12 +1439,6 @@
     "id": "timesplitters-2",
     "title": "TimeSplitters 2",
     "console": "xbox",
-    "titleIds": []
-  },
-  {
-    "id": "fire-emblem-engage",
-    "title": "Fire Emblem Engage",
-    "console": "switch",
     "titleIds": []
   },
   {
@@ -2454,12 +2412,6 @@
     "titleIds": []
   },
   {
-    "id": "lego-batman-2-dc-super-heroes",
-    "title": "LEGO Batman 2: DC Super Heroes",
-    "console": "xbox360",
-    "titleIds": []
-  },
-  {
     "id": "armored-core-v",
     "title": "Armored Core V",
     "console": "xbox360",
@@ -2874,12 +2826,6 @@
     "titleIds": []
   },
   {
-    "id": "gran-turismo-4",
-    "title": "Gran Turismo 4",
-    "console": "ps2",
-    "titleIds": []
-  },
-  {
     "id": "fight-night-champion",
     "title": "Fight Night Champion",
     "console": "xbox360",
@@ -3171,6 +3117,102 @@
     "id": "hunter-the-reckoning-redeemer",
     "title": "Hunter: The Reckoning - Redeemer",
     "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "the-legend-of-zelda-a-link-to-the-past",
+    "title": "The Legend of Zelda: A Link to the Past",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "doom",
+    "title": "Doom",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "super-bomberman-5",
+    "title": "Super Bomberman 5",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "lagoon",
+    "title": "Lagoon",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "tecmo-secret-of-the-stars",
+    "title": "Tecmo Secret of the Stars",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "final-fantasy-mystic-quest",
+    "title": "Final Fantasy Mystic Quest",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "jungle-strike",
+    "title": "Jungle Strike",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "simcity",
+    "title": "SimCity",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "magical-popn",
+    "title": "Magical Pop'n",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "disneys-aladdin",
+    "title": "Disney's Aladdin",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "stunt-race-fx",
+    "title": "Stunt Race FX",
+    "console": "snes",
+    "titleIds": []
+  },
+  {
+    "id": "final-fantasy-tactics-advance",
+    "title": "Final Fantasy Tactics Advance",
+    "console": "gba",
+    "titleIds": []
+  },
+  {
+    "id": "dragon-ball-z-buus-fury",
+    "title": "Dragon Ball Z: Buu's Fury",
+    "console": "gba",
+    "titleIds": []
+  },
+  {
+    "id": "dragon-ball-z-the-legacy-of-goku",
+    "title": "Dragon Ball Z: The Legacy of Goku",
+    "console": "gba",
+    "titleIds": []
+  },
+  {
+    "id": "dragon-ball-z-the-legacy-of-goku-ii",
+    "title": "Dragon Ball Z: The Legacy of Goku II",
+    "console": "gba",
+    "titleIds": []
+  },
+  {
+    "id": "kirby-the-amazing-mirror",
+    "title": "Kirby & The Amazing Mirror",
+    "console": "gba",
     "titleIds": []
   }
 ]

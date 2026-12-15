@@ -183,32 +183,6 @@
     "toolchain": "bbport"
   },
   {
-    "slug": "bloodborne-windows-vzeol",
-    "name": "bbport Windows (vzeol)",
-    "repo": "vzeol/bloodborne_pc",
-    "upstream": "deadinside28/bloodborne_pc",
-    "kind": "fork",
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [
-      "Vulkan"
-    ],
-    "games": [
-      {
-        "id": "bloodborne",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "Windows build with fixes, a French overlay and FSR 4 on AMD.",
-      "pt-br": "Build para Windows com correções, overlay em francês e FSR 4 em AMD."
-    },
-    "technique": "runtime",
-    "toolchain": "bbport"
-  },
-  {
     "slug": "bloodborne-windows-ptbr",
     "name": "bloodborne_windows PT-BR",
     "repo": "XandasL/bloodborne_windows-PT-BR",
@@ -1762,35 +1736,6 @@
     }
   },
   {
-    "slug": "dkr-recomp",
-    "name": "Diddy Kong Racing: Recompiled",
-    "repo": "cyscott/dkr-recomp",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "N64Recomp",
-    "platforms": [
-      "macos",
-      "steamdeck",
-      "linux"
-    ],
-    "graphics": [
-      "Metal",
-      "Vulkan"
-    ],
-    "games": [
-      {
-        "id": "diddy-kong-racing",
-        "tier": "playable",
-        "source": "README: early alpha; playable alpha on macOS and Steam Deck/Linux"
-      }
-    ],
-    "notes": {
-      "en": "Boots to the frontend and Adventure mode and completes normal races; Metal on macOS, Vulkan on Linux.",
-      "pt-br": "Chega ao menu e ao modo Aventura e completa corridas normais; Metal no macOS, Vulkan no Linux."
-    }
-  },
-  {
     "slug": "goemon64recomp",
     "name": "Goemon 64: Recompiled",
     "repo": "klorfmorf/Goemon64Recomp",
@@ -1978,33 +1923,6 @@
     "notes": {
       "en": "SH-4 ahead-of-time recompilation of the NAOMI 2 arcade game, BIOS-free with Vulkan.",
       "pt-br": "Recompilação ahead-of-time do SH-4 do jogo de fliperama NAOMI 2, sem BIOS, com Vulkan."
-    }
-  },
-  {
-    "slug": "sacredfire",
-    "name": "SacredFire",
-    "repo": "T3CHNOLOG1C/SacredFire",
-    "upstream": "deadinside28/bloodborne_pc",
-    "kind": "fork",
-    "technique": "runtime",
-    "toolchain": "bbport",
-    "platforms": [
-      "linux",
-      "steamdeck"
-    ],
-    "graphics": [
-      "Vulkan"
-    ],
-    "games": [
-      {
-        "id": "crash-team-racing-nitro-fueled",
-        "tier": "playable",
-        "source": "README: Status: playable; a full play-through has not been verified"
-      }
-    ],
-    "notes": {
-      "en": "bbport retargeted at Crash Team Racing Nitro-Fueled 1.21: races, adventure, saves and two-controller split screen, a 60 FPS patch, GTK4 launcher and Steam Deck AppImage. Tested only on the Steam Deck.",
-      "pt-br": "O bbport adaptado para o Crash Team Racing Nitro-Fueled 1.21: corridas, modo aventura, saves e tela dividida com dois controles, patch de 60 FPS, launcher GTK4 e AppImage para o Steam Deck. Testado só no Steam Deck."
     }
   },
   {
@@ -2389,41 +2307,6 @@
     "notes": {
       "en": "Features online co-op without EA servers, local split-screen, native Direct3D 12 renderer, and full mouse and keyboard controls.",
       "pt-br": "Possui coop online sem dependência dos servidores da EA, tela dividida local, renderizador nativo Direct3D 12 e suporte completo a mouse e teclado."
-    }
-  },
-  {
-    "slug": "athelas",
-    "name": "Athelas",
-    "repo": "Shagg88/Athelas",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "XboxXBE-Recomp",
-    "platforms": [
-      "linux",
-      "steamdeck",
-      "windows"
-    ],
-    "graphics": [
-      "Direct3D 12",
-      "Vulkan",
-      "Direct3D 8"
-    ],
-    "games": [
-      {
-        "id": "the-lord-of-the-rings-the-return-of-the-king",
-        "tier": "unrated",
-        "source": null
-      },
-      {
-        "id": "the-lord-of-the-rings-the-two-towers",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "Launcher bundling static recompilation ports for the Xbox versions of The Return of the King and The Two Towers created with XboxXBE-Recomp, as well as enhancements for the native PC release.",
-      "pt-br": "Launcher que inclui portas de recompilação estática das versões de Xbox de The Return of the King e The Two Towers criadas com XboxXBE-Recomp, além de melhorias para a versão nativa de PC."
     }
   },
   {
@@ -2842,30 +2725,6 @@
     "notes": {
       "en": "A native PS4 runtime port for Windows featuring DLSS-G and FSR 3 frame generation support.",
       "pt-br": "Um port nativo via runtime do PS4 para Windows com suporte a geração de quadros via DLSS-G e FSR 3."
-    }
-  },
-  {
-    "slug": "fuc-recomp",
-    "name": "FateUnlimitedCodesRecomp",
-    "repo": "elprogramadorloco-arch/fuc-recomp",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "PSPRecomp",
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [],
-    "games": [
-      {
-        "id": "fate-unlimited-codes",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "A static recompilation of Fate/unlimited codes for Windows based on PSPRecomp, aiming to combine the PSP gameplay base with PS2 assets.",
-      "pt-br": "Uma recompilação estática de Fate/unlimited codes para Windows baseada no PSPRecomp, com o objetivo de combinar a base do PSP com os elementos visuais do PS2."
     }
   },
   {
@@ -3813,30 +3672,6 @@
     "notes": {
       "en": "Static recompilation port of the original Xbox version of 007: From Russia with Love for Windows using Xbox XBE Recomp.",
       "pt-br": "Port via recompilação estática da versão de Xbox original de 007: From Russia with Love para Windows usando o Xbox XBE Recomp."
-    }
-  },
-  {
-    "slug": "ttt2-recomp",
-    "name": "Tekken Tag Tournament 2 Recomp",
-    "repo": "thatcalikid760/TTT2-Recomp",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "XenonRecomp",
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [],
-    "games": [
-      {
-        "id": "tekken-tag-tournament-2",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "A static recompilation of Tekken Tag Tournament 2 for Xbox 360, featuring rollback netcode, custom quality-of-life enhancements, and Steam integration.",
-      "pt-br": "Uma recompilação estática de Tekken Tag Tournament 2 para Xbox 360, contando com rollback netcode, melhorias de qualidade de vida e integração com a Steam."
     }
   },
   {
@@ -4977,42 +4812,6 @@
     }
   },
   {
-    "slug": "007",
-    "name": "007",
-    "repo": "furqanagwan/007",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "ReXGlue",
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [
-      "Direct3D 12"
-    ],
-    "games": [
-      {
-        "id": "quantum-of-solace",
-        "tier": "ingame",
-        "source": "README: | Quantum of Solace | In-game |"
-      },
-      {
-        "id": "james-bond-007-blood-stone",
-        "tier": "wip",
-        "source": "README: | James Bond 007: Blood Stone | Investigating |"
-      },
-      {
-        "id": "007-legends",
-        "tier": "wip",
-        "source": "README: | 007 Legends | Investigating |"
-      }
-    ],
-    "notes": {
-      "en": "Static recompilation project for Xbox 360 007 games using ReXGlue on Windows. Quantum of Solace is currently in-game, while Blood Stone and 007 Legends are undergoing investigation.",
-      "pt-br": "Projeto de recompilação estática dos jogos do 007 do Xbox 360 usando ReXGlue no Windows. Quantum of Solace já roda em jogo, enquanto Blood Stone e 007 Legends estão em fase de investigação."
-    }
-  },
-  {
     "slug": "diddykongracing",
     "name": "Diddy Kong Racing Recompiled",
     "repo": "sp00nznet/diddykongracing",
@@ -5036,32 +4835,6 @@
     "notes": {
       "en": "Native Windows port of Diddy Kong Racing created using N64Recomp and RT64. Features online and LAN multiplayer, widescreen display, high-resolution rendering, and GameShark cheat support.",
       "pt-br": "Port nativo para Windows de Diddy Kong Racing criado usando N64Recomp e RT64. Possui suporte a multijogador online e LAN, tela widescreen, renderização em alta resolução e cheats via GameShark."
-    }
-  },
-  {
-    "slug": "mcla-recomp-android-g",
-    "name": "Midnight Club: Los Angeles",
-    "repo": "gabrielbskk/mcla-recomp-android-g",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "ReXGlue",
-    "platforms": [
-      "android"
-    ],
-    "graphics": [
-      "Vulkan"
-    ],
-    "games": [
-      {
-        "id": "midnight-club-los-angeles-complete-edition",
-        "tier": "intro",
-        "source": "README: A user test reached car selection, but reported severe stutter, unrecognized gamepad input, and no clearly visible effect from graphics/resolution settings."
-      }
-    ],
-    "notes": {
-      "en": "An experimental Android ARM64 port of Midnight Club: Los Angeles built via ReXGlue static recompilation, tested on Samsung Galaxy S23 using Termux.",
-      "pt-br": "Porte estático experimental para Android ARM64 de Midnight Club: Los Angeles compilado via ReXGlue e testado no Samsung Galaxy S23 via Termux."
     }
   },
   {
@@ -5803,33 +5576,6 @@
     }
   },
   {
-    "slug": "nx2apk",
-    "name": "nx2apk",
-    "repo": "ghostyshell/nx2apk",
-    "upstream": null,
-    "kind": "port",
-    "technique": "runtime",
-    "toolchain": null,
-    "platforms": [
-      "android",
-      "arm"
-    ],
-    "graphics": [
-      "Vulkan"
-    ],
-    "games": [
-      {
-        "id": "devil-may-cry-switch",
-        "tier": "ingame",
-        "source": "README: Tested through the opening cutscenes and the first area: 60 fps in the Switch's handheld mode (720p), movies with sound, touch and controller input. Saving and later levels are not tested yet"
-      }
-    ],
-    "notes": {
-      "en": "Tool for running Nintendo Switch ARM64 binaries natively on Android devices by patching Horizon kernel instructions and translating NVN graphics to Vulkan.",
-      "pt-br": "Ferramenta para executar binários ARM64 do Nintendo Switch nativamente em dispositivos Android, corrigindo instruções do kernel Horizon e traduzindo gráficos NVN para Vulkan."
-    }
-  },
-  {
     "slug": "knowyourrolerecomp",
     "name": "Know Your Role Recomp",
     "repo": "Comfubar/KnowYourRoleRecomp",
@@ -6385,32 +6131,6 @@
     "notes": {
       "en": "Native PC port of God of War (PS2) built via static recompilation using PS2Recomp. Features an installer launcher, PGO optimization, customizable controls, in-game menu, and fan-translation support.",
       "pt-br": "Port nativo para PC de God of War (PS2) construído via recompilação estática com PS2Recomp. Conta com instalador e launcher, otimização PGO, controles customizáveis, menu no jogo e suporte a traduções."
-    }
-  },
-  {
-    "slug": "project-tandem",
-    "name": "Project Tandem",
-    "repo": "badcompany94-rcmp/project-tandem",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "gcn-recomp",
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [
-      "OpenGL"
-    ],
-    "games": [
-      {
-        "id": "mario-kart-double-dash",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "A static recompilation of Mario Kart: Double Dash!! for Windows based on gcn-recomp, featuring 2–8 player online multiplayer, widescreen support, and mouse and keyboard controls.",
-      "pt-br": "Uma recompilação estática de Mario Kart: Double Dash!! para Windows baseada no gcn-recomp, contando com multijogador online para 2–8 jogadores, suporte a widescreen e controles de mouse e teclado."
     }
   },
   {
@@ -7508,30 +7228,6 @@
     "notes": {
       "en": "Static recompilation of TimeSplitters 2 for original Xbox on Windows, macOS, and Linux/Steam Deck. Features Vulkan rendering, 60 FPS with frame interpolation, widescreen support, up to 8x resolution scaling, and System Link multiplayer.",
       "pt-br": "Recompilação estática de TimeSplitters 2 do Xbox original para Windows, macOS e Linux/Steam Deck. Possui renderização em Vulkan, 60 FPS com interpolação de quadros, suporte a widescreen, escala de resolução até 8x e multiplayer via System Link."
-    }
-  },
-  {
-    "slug": "engage-pc-recomp",
-    "name": "Fire Emblem Engage",
-    "repo": "veneito/engage-pc-recomp",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": null,
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [],
-    "games": [
-      {
-        "id": "fire-emblem-engage",
-        "tier": "ingame",
-        "source": "README: The first battle, attack cutscenes and audio work, but the full game hasn't been tested."
-      }
-    ],
-    "notes": {
-      "en": "Experimental static recompilation port of Fire Emblem Engage for Windows based on TotK Recomp. Currently reaches gameplay up to the first battle.",
-      "pt-br": "Port experimental por recompilação estática de Fire Emblem Engage para Windows baseado no TotK Recomp. Atualmente chega à jogabilidade até a primeira batalha."
     }
   },
   {
@@ -9582,32 +9278,6 @@
     "notes": {
       "en": "Static recompilation of Guitar Hero: Warriors of Rock (Xbox 360) using ReXGlue, now at version 1.2 with confirmed play on guitar, drums and vocals; features high frame rates up to 240 FPS, ultrawide support, Vulkan rendering, DLC loading, native Xbox 360 guitar support, and many graphical and modding enhancements.",
       "pt-br": "Recompilação estática de Guitar Hero: Warriors of Rock (Xbox 360) usando ReXGlue, agora na versão 1.2 com jogabilidade confirmada em guitarra, bateria e vocais; traz altas taxas de quadros de até 240 FPS, suporte a ultrawide, renderização Vulkan, carregamento de DLCs, suporte nativo a guitarras Xbox 360 e várias melhorias gráficas e de mods."
-    }
-  },
-  {
-    "slug": "stilwater-recompiled",
-    "name": "Stilwater Recompiled",
-    "repo": "DivxPlays/stilwater-recompiled",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "ReXGlue",
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [
-      "Direct3D 12"
-    ],
-    "games": [
-      {
-        "id": "saints-row",
-        "tier": "ingame",
-        "source": "README: Alpha: the first mission plays start to finish, but expect bugs."
-      }
-    ],
-    "notes": {
-      "en": "Static recompilation port of Saints Row for Windows using ReXGlue. Includes launcher auto-building from disc images, mouse look, high frame rates, and render scaling.",
-      "pt-br": "Port de recompilação estática de Saints Row para Windows usando ReXGlue. Inclui um launcher que compila o jogo a partir da imagem do disco, controle por mouse, altas taxas de quadros e dimensionamento de renderização."
     }
   },
   {
@@ -12935,30 +12605,6 @@
     }
   },
   {
-    "slug": "lego-batman2-nx",
-    "name": "LEGO Batman 2",
-    "repo": "derzhivkurse/lego-batman2-nx",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": null,
-    "platforms": [
-      "switch"
-    ],
-    "graphics": [],
-    "games": [
-      {
-        "id": "lego-batman-2-dc-super-heroes",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "Static recompilation of the Xbox 360 version running natively on Switch (ARM64); requires original USA disc files; tested on Switch Lite with occasional FPS drops in heavy scenes; installs as a HOME menu title.",
-      "pt-br": "Recompilação estática da versão de Xbox 360 executando nativamente no Switch (ARM64); requer arquivos do disco original USA; testado no Switch Lite com quedas ocasionais de FPS em cenas pesadas; instala como título no menu HOME."
-    }
-  },
-  {
     "slug": "armoredcorev-port",
     "name": "Armored Core V",
     "repo": "GrayRats/ArmoredcoreV-Port",
@@ -14258,33 +13904,6 @@
     }
   },
   {
-    "slug": "factornine-gr2-pc",
-    "name": "Gravity Rush 2 PC Port",
-    "repo": "factornine/gr2_pc",
-    "upstream": null,
-    "kind": "port",
-    "technique": "runtime",
-    "toolchain": null,
-    "platforms": [
-      "linux",
-      "windows"
-    ],
-    "graphics": [
-      "Vulkan"
-    ],
-    "games": [
-      {
-        "id": "gravity-rush-2",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "Native runtime port for Windows and Linux; uses Vulkan; requires a personal PS4 game dump; launcher is bilingual (English/Portuguese); focused on preservation with controller and graphics support.",
-      "pt-br": "Port nativo por runtime para Windows e Linux; usa Vulkan; requer dump pessoal do jogo de PS4; launcher bilíngue (inglês/português); focado em preservação com suporte a controle e gráficos."
-    }
-  },
-  {
     "slug": "god-of-war-pc",
     "name": "God of War",
     "repo": "otavix010/god-of-war-pc",
@@ -15047,32 +14666,6 @@
     "notes": {
       "en": "Native Android port (Snapdragon-focused, some Mali support) of Black Ops III multiplayer and Zombies; built from user's own Xbox 360 disc and title update 5; first release with measured performance but incomplete campaign/online testing.",
       "pt-br": "Port nativo para Android (focado em Snapdragon, com suporte limitado a Mali) de Black Ops III multiplayer e Zombies; construído a partir do disco Xbox 360 e title update 5 do usuário; primeira versão com desempenho medido, mas testes incompletos de campanha e online."
-    }
-  },
-  {
-    "slug": "gt4-switch-native-port",
-    "name": "Gran Turismo 4 Switch Native Port",
-    "repo": "MicleaChristian/gt4-switch-native-port",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "GT4Recomp",
-    "platforms": [
-      "switch"
-    ],
-    "graphics": [
-      "deko3d"
-    ],
-    "games": [
-      {
-        "id": "gran-turismo-4",
-        "tier": "wip",
-        "source": "README: Work in progress."
-      }
-    ],
-    "notes": {
-      "en": "Progressive native port replacing PS2 GS/VU1 with deko3d renderer; 0.4.2 build reaches ~23-45 FPS in races (stock/overclocked) but not yet 60 FPS locked at stock clock. Builds on GT4Recomp static recompilation.",
-      "pt-br": "Port nativo progressivo que substitui GS/VU1 do PS2 por renderizador deko3d; build 0.4.2 atinge ~23-45 FPS em corridas (stock/overclock) mas ainda não trava em 60 FPS no clock original. Baseado na recompilação estática GT4Recomp."
     }
   },
   {
@@ -16914,5 +16507,431 @@
       "en": "Static recompilation of Hunter: The Reckoning - Redeemer for Windows with Direct3D 11 rendering, widescreen support, up to 5x render scale, 4-player online multiplayer, and optional high-resolution textures.",
       "pt-br": "Recompilação estática de Hunter: The Reckoning - Redeemer para Windows com renderização Direct3D 11, suporte a widescreen, escala de renderização de até 5x, multijogador online para 4 jogadores e pacote opcional de texturas em alta resolução."
     }
+  },
+  {
+    "slug": "alttp-recomp",
+    "name": "alttp-recomp",
+    "repo": "ArgoxDevs/alttp-recomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "android"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "the-legend-of-zelda-a-link-to-the-past",
+        "tier": "ingame",
+        "source": "README: A full playthrough is not proven yet."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of the USA release with snes-recomp, with launchers for Windows, Linux and Android. Beta: the intro, file select and all 133 dungeon entrances run, but a full playthrough is not proven yet.",
+      "pt-br": "Recompilação estática da versão americana com snes-recomp, com launchers para Windows, Linux e Android. Beta: a introdução, a seleção de arquivo e todas as 133 entradas de masmorra rodam, mas uma partida completa ainda não foi comprovada."
+    },
+    "technique": "recomp",
+    "toolchain": "snes-recomp"
+  },
+  {
+    "slug": "doomsnesrecomp",
+    "name": "DoomSNESRecomp",
+    "repo": "Cacodemontube/DoomSNESRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "doom",
+        "tier": "ingame",
+        "source": "README: A still in development, native PC port of SNES Doom!"
+      }
+    ],
+    "notes": {
+      "en": "Native static recompilation of SNES Doom with Super FX support, still in development. Finishing E1M8 continues to Episode 2 and finishing E2M8 continues to Episode 3.",
+      "pt-br": "Recompilação estática nativa do Doom de SNES com suporte a Super FX, ainda em desenvolvimento. Terminar E1M8 leva ao Episódio 2, e terminar E2M8 leva ao Episódio 3."
+    },
+    "technique": "recomp",
+    "toolchain": "SNESRecomp"
+  },
+  {
+    "slug": "superbomberman5snesrecomp",
+    "name": "SuperBomberman5SNESRecomp",
+    "repo": "MauricioSuporte/SuperBomberman5SNESRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "android"
+    ],
+    "graphics": [
+      "Direct3D 11",
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "super-bomberman-5",
+        "tier": "playable",
+        "source": "README: Gameplay is verified with scripted routes on Linux LLE and maintainer play on Windows, including a full campaign playthrough"
+      }
+    ],
+    "notes": {
+      "en": "Partial SNESRecomp port of Super Bomberman 5: PPU, APU, DMA and cartridge hardware are modeled, while most game logic still runs on the interpreter. Builds for Windows, Linux and Android, with online netplay; the Android build runs entirely on the interpreter.",
+      "pt-br": "Port parcial de Super Bomberman 5 com SNESRecomp: PPU, APU, DMA e hardware de cartucho são modelados, enquanto a maior parte da lógica ainda roda no interpretador. Builds para Windows, Linux e Android, com netplay online; a versão Android roda inteiramente no interpretador."
+    },
+    "technique": "recomp",
+    "toolchain": "SNESRecomp"
+  },
+  {
+    "slug": "lagoon-snes-recomp",
+    "name": "LagoonSNESRecomp",
+    "repo": "rages4calm/LagoonSNESRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "graphics": [
+      "Direct3D 11",
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "lagoon",
+        "tier": "playable",
+        "source": "README: The SNES Windows campaign was completed start to finish by the owner."
+      }
+    ],
+    "notes": {
+      "en": "Static SNES recompilation of Lagoon with native CPU execution and a Companion launcher. The Windows SNES campaign was completed start to finish; Linux and macOS builds are SNES-only.",
+      "pt-br": "Recompilação estática de Lagoon para SNES com execução nativa na CPU e launcher Companion. A campanha de SNES no Windows foi concluída do início ao fim; as builds para Linux e macOS são somente da versão SNES."
+    },
+    "technique": "recomp",
+    "toolchain": "SNESRecomp"
+  },
+  {
+    "slug": "secret-of-the-stars-companion",
+    "name": "Secret of the Stars Companion",
+    "repo": "rages4calm/secret-of-the-stars-companion",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "android"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "tecmo-secret-of-the-stars",
+        "tier": "ingame",
+        "source": "README: The port is feature-complete and available through the ROM-free launcher/source package. Campaign playtesting and bug fixes continue."
+      }
+    ],
+    "notes": {
+      "en": "Native Windows port of Tecmo Secret of the Stars with a Companion launcher, controller support, enhanced original pixels and experimental widescreen. Native execution keeps a guarded interpreter fallback; campaign playtesting continues, with Linux x86-64 and Android previews.",
+      "pt-br": "Port nativo para Windows de Tecmo Secret of the Stars com launcher Companion, suporte a controle, pixels originais aprimorados e widescreen experimental. A execução nativa mantém um interpretador de segurança; os testes da campanha continuam, com previews para Linux x86-64 e Android."
+    },
+    "technique": "recomp",
+    "toolchain": "snesrecomp"
+  },
+  {
+    "slug": "final-fantasy-mystic-quest-snes-recomp",
+    "name": "FinalFantasyMysticQuestSNESRecomp",
+    "repo": "rages4calm/FinalFantasyMysticQuestSNESRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "final-fantasy-mystic-quest",
+        "tier": "ingame",
+        "source": "README: The whole game is meant to be playable start to finish"
+      }
+    ],
+    "notes": {
+      "en": "Native Windows static recompilation of Final Fantasy Mystic Quest with OpenGL rendering, shaders and a randomizer. Public test builds are checked against 101 rooms, all 17 boss fights and 244 conversations, but the game is still a test release.",
+      "pt-br": "Recompilação estática nativa para Windows de Final Fantasy Mystic Quest com renderização OpenGL, shaders e randomizer. As builds públicas de teste são verificadas em 101 salas, todas as 17 lutas contra chefes e 244 conversas, mas o jogo ainda é uma versão de teste."
+    },
+    "technique": "recomp",
+    "toolchain": "snesrecomp"
+  },
+  {
+    "slug": "jungle-strike-snes-static-recomp",
+    "name": "Jungle Strike SNES Static Recomp",
+    "repo": "Junior-Jones/Jungle-Strike-SNES-Static-Recomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Win32 GDI"
+    ],
+    "games": [
+      {
+        "id": "jungle-strike",
+        "tier": "ingame",
+        "source": "README: Keyboard and SDL virtual-gamepad paths were tested across nine mission starts, including movement and firing."
+      }
+    ],
+    "notes": {
+      "en": "Windows x64 static recompilation of Jungle Strike with a native launcher, optional widescreen and 60 FPS processing. Movement and firing were tested across nine mission starts; physical USB and Bluetooth controllers were not tested.",
+      "pt-br": "Recompilação estática para Windows x64 de Jungle Strike com launcher nativo, widescreen opcional e processamento a 60 FPS. Movimento e tiro foram testados em nove inícios de missão; controles físicos USB e Bluetooth não foram testados."
+    },
+    "technique": "recomp",
+    "toolchain": null
+  },
+  {
+    "slug": "simcity-snes-static-recomp",
+    "name": "SimCity SNES Static Recomp",
+    "repo": "Junior-Jones/SimCity-SNES-Static-Recomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Win32 GDI"
+    ],
+    "games": [
+      {
+        "id": "simcity",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Native Windows static recompilation of SimCity with a Win32/GDI launcher, SDL3 gamepad input and DirectSound audio. The README does not declare a completion status.",
+      "pt-br": "Recompilação estática nativa para Windows de SimCity com launcher Win32/GDI, entrada de gamepad por SDL3 e áudio DirectSound. O README não declara status de conclusão."
+    },
+    "technique": "recomp",
+    "toolchain": null
+  },
+  {
+    "slug": "magical-popn-recomp",
+    "name": "MagicalPopnRecomp",
+    "repo": "looking-glassinsects/MagicalPopnRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "magical-popn",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Magical Pop'n's 65816 code to C for Windows 10 and 11, with an OpenGL renderer, widescreen and controller support. Linux support is planned; the README does not declare a completion status.",
+      "pt-br": "Recompilação estática do código 65816 de Magical Pop'n para C no Windows 10 e 11, com renderizador OpenGL, widescreen e suporte a controle. O suporte a Linux está planejado; o README não declara status de conclusão."
+    },
+    "technique": "recomp",
+    "toolchain": null
+  },
+  {
+    "slug": "agrabahport",
+    "name": "AgrabahPort",
+    "repo": "testsenvergonha-sys/AgrabahPort",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "disneys-aladdin",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Disney's Aladdin (SNES) into native C for Windows, Linux and macOS, with SDL3 input and audio plus OpenGL presentation. Features widescreen, CRT shaders, save states and rewind; the README does not declare a completion status.",
+      "pt-br": "Recompilação estática de Disney's Aladdin (SNES) para C nativo no Windows, Linux e macOS, com entrada e áudio por SDL3 e apresentação OpenGL. Inclui widescreen, shaders de CRT, save states e rewind; o README não declara status de conclusão."
+    },
+    "technique": "recomp",
+    "toolchain": "snesrecomp"
+  },
+  {
+    "slug": "stuntrace",
+    "name": "stuntrace",
+    "repo": "sp00nznet/stuntrace",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "stunt-race-fx",
+        "tier": "ingame",
+        "source": "README: Alpha. Unversioned. Playable from boot into a race."
+      }
+    ],
+    "notes": {
+      "en": "Incremental static recompilation of Stunt Race FX: 82 routines are hand-translated to C, while the rest runs on the original CPU through snesrecomp. Alpha build, playable from boot into a race.",
+      "pt-br": "Recompilação estática incremental de Stunt Race FX: 82 rotinas foram traduzidas à mão para C, enquanto o restante roda na CPU original via snesrecomp. Build alpha, jogável do boot até uma corrida."
+    },
+    "technique": "recomp",
+    "toolchain": "snesrecomp"
+  },
+  {
+    "slug": "fftarecomp",
+    "name": "FFTARecomp",
+    "repo": "Jorge262007/FFTARecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows",
+      "linux",
+      "android",
+      "steamdeck"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "final-fantasy-tactics-advance",
+        "tier": "ingame",
+        "source": "README: Most of the game is now playable with this mode.",
+        "steamDeck": {
+          "state": "pending",
+          "quote": "Steam Deck support, with a dedicated installer (the Linux installer also works).",
+          "recordedAt": "2026-12-15",
+          "version": null,
+          "performance": null,
+          "limitations": null,
+          "stale": false
+        }
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Final Fantasy Tactics Advance for Windows, Linux, Android and Steam Deck, with mouse and touch support and a reworked save system. Work in progress; most of the game is playable with mouse and touch.",
+      "pt-br": "Recompilação estática de Final Fantasy Tactics Advance para Windows, Linux, Android e Steam Deck, com suporte a mouse e toque e sistema de save reformulado. Em desenvolvimento; a maior parte do jogo é jogável com mouse e toque."
+    },
+    "technique": "recomp",
+    "toolchain": "gba-recomp"
+  },
+  {
+    "slug": "dragon-ball-z-buus-fury-recomp",
+    "name": "Dragon Ball Z: Buu's Fury Recomp",
+    "repo": "mstan/DragonBallZBuusFuryRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "dragon-ball-z-buus-fury",
+        "tier": "ingame",
+        "source": "README: The USA release boots through its attract sequence and into gameplay."
+      }
+    ],
+    "notes": {
+      "en": "Experimental Windows x64 static recompilation of Dragon Ball Z: Buu's Fury. The USA release boots through its attract sequence into gameplay, and strict-static validation covers attract mode, gameplay and traversal fuzzing; a full playthrough has not been exhaustively tested.",
+      "pt-br": "Recompilação estática experimental para Windows x64 de Dragon Ball Z: Buu's Fury. A versão americana inicia pela sequência de atração e chega à jogabilidade, com validação estritamente estática de atração, jogabilidade e fuzzing de deslocamento; uma partida completa não foi testada exaustivamente."
+    },
+    "technique": "recomp",
+    "toolchain": "gbarecomp"
+  },
+  {
+    "slug": "dragon-ball-z-legacy-of-goku-recomp",
+    "name": "Dragon Ball Z: The Legacy of Goku Recomp",
+    "repo": "mstan/DragonBallZLegacyOfGokuRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "dragon-ball-z-the-legacy-of-goku",
+        "tier": "ingame",
+        "source": "README: The USA release boots through its attract sequence and into gameplay."
+      }
+    ],
+    "notes": {
+      "en": "Experimental Windows x64 static recompilation of Dragon Ball Z: The Legacy of Goku. The USA release boots through its attract sequence into gameplay, with adaptive view validated at 240 to 480 pixels; a full playthrough has not been exhaustively tested.",
+      "pt-br": "Recompilação estática experimental para Windows x64 de Dragon Ball Z: The Legacy of Goku. A versão americana inicia pela sequência de atração e chega à jogabilidade, com visão adaptativa validada de 240 a 480 pixels; uma partida completa não foi testada exaustivamente."
+    },
+    "technique": "recomp",
+    "toolchain": "gbarecomp"
+  },
+  {
+    "slug": "dragon-ball-z-legacy-of-goku-ii-recomp",
+    "name": "Dragon Ball Z: The Legacy of Goku II Recomp",
+    "repo": "mstan/DragonBallZLegacyofGokuIIRecomp",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "dragon-ball-z-the-legacy-of-goku-ii",
+        "tier": "ingame",
+        "source": "README: The USA release boots through its attract sequence and into gameplay."
+      }
+    ],
+    "notes": {
+      "en": "Experimental Windows x64 static recompilation of Dragon Ball Z: The Legacy of Goku II. The USA release boots through its attract sequence into gameplay, and strict-static validation covers a 6,000-frame traversal route; a full playthrough has not been exhaustively tested.",
+      "pt-br": "Recompilação estática experimental para Windows x64 de Dragon Ball Z: The Legacy of Goku II. A versão americana inicia pela sequência de atração e chega à jogabilidade, com validação estritamente estática de uma rota de deslocamento de 6.000 quadros; uma partida completa não foi testada exaustivamente."
+    },
+    "technique": "recomp",
+    "toolchain": "gbarecomp"
+  },
+  {
+    "slug": "kamo",
+    "name": "KAMO",
+    "repo": "OmegaElMegadivo/KAMO",
+    "upstream": null,
+    "kind": "upstream",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "kirby-the-amazing-mirror",
+        "tier": "ingame",
+        "source": "README: | Single player | ✅ Playable |"
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Kirby & The Amazing Mirror for Windows, with widescreen and online co-op for up to four players. Single player is playable; macOS and Linux builds are untested.",
+      "pt-br": "Recompilação estática de Kirby & The Amazing Mirror para Windows, com widescreen e coop online para até quatro jogadores. O modo um jogador é jogável; as builds para macOS e Linux não foram testadas."
+    },
+    "technique": "recomp",
+    "toolchain": "GBARecomp"
   }
 ]

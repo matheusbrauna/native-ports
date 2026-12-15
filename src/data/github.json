@@ -507,17 +507,6 @@
       "unavailable": false,
       "partial": true
     },
-    "cyscott/dkr-recomp": {
-      "stars": 3,
-      "pushedAt": "2026-07-28T01:06:58Z",
-      "archived": false,
-      "license": "GPL-3.0",
-      "description": "Experimental native recompilation of Diddy Kong Racing using N64: Recompiled and RT64. Requires a user-supplied US Rev 1 ROM.",
-      "release": null,
-      "ahead": null,
-      "unavailable": false,
-      "partial": true
-    },
     "klorfmorf/Goemon64Recomp": {
       "stars": 312,
       "pushedAt": "2026-09-19T19:36:05Z",
@@ -685,17 +674,6 @@
       "description": null,
       "release": null,
       "ahead": 6,
-      "unavailable": false,
-      "partial": true
-    },
-    "vzeol/bloodborne_pc": {
-      "stars": 2,
-      "pushedAt": "2026-10-05T12:00:00Z",
-      "archived": false,
-      "license": "GPL-2.0",
-      "description": null,
-      "release": null,
-      "ahead": 12,
       "unavailable": false,
       "partial": true
     },

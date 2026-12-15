@@ -1178,5 +1178,17 @@
   {
     "repo": "ibuhs/Xenith",
     "reason": "Triage: This is a multi-game launcher app that runs ports built in separate repositories and also bundles Switch and streaming features, so it is a tool rather than a single game port."
+  },
+  {
+    "repo": "AlekayDevs/alttp-recomp",
+    "reason": "Rejected on review: duplicate of ArgoxDevs/alttp-recomp (same repository after rename)"
+  },
+  {
+    "repo": "james2doyle/ffta-recomp",
+    "reason": "Rejected on review: ships a GBA BIOS file; firmware is out of scope under the current policy"
+  },
+  {
+    "repo": "thebabyhippo303/nimbus-recompilation-project",
+    "reason": "Rejected on review: release distros only; no source code"
   }
 ]

@@ -3214,5 +3214,77 @@
     "title": "Kirby & The Amazing Mirror",
     "console": "gba",
     "titleIds": []
+  },
+  {
+    "id": "new-super-mario-bros-u",
+    "title": "New Super Mario Bros. U",
+    "console": "wiiu",
+    "titleIds": []
+  },
+  {
+    "id": "muscle-march",
+    "title": "Muscle March",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "armored-core-v-ps3",
+    "title": "Armored Core V",
+    "console": "ps3",
+    "titleIds": []
+  },
+  {
+    "id": "legaia-2-duel-saga",
+    "title": "Legaia 2: Duel Saga",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "kessen-ii",
+    "title": "Kessen II",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "uno-2006",
+    "title": "UNO (2006)",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "the-simpsons-road-rage",
+    "title": "The Simpsons: Road Rage",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "grabbed-by-the-ghoulies",
+    "title": "Grabbed by the Ghoulies",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "billy-hatcher-and-the-giant-egg",
+    "title": "Billy Hatcher and the Giant Egg",
+    "console": "gamecube",
+    "titleIds": []
+  },
+  {
+    "id": "the-punisher",
+    "title": "The Punisher",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "nba-jam-on-fire-edition",
+    "title": "NBA JAM: On Fire Edition",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "breath-of-fire-dragon-quarter",
+    "title": "Breath of Fire: Dragon Quarter",
+    "console": "ps2",
+    "titleIds": []
   }
 ]

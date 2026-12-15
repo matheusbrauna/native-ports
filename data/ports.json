@@ -16933,5 +16933,394 @@
     },
     "technique": "recomp",
     "toolchain": "GBARecomp"
+  },
+  {
+    "slug": "nsmbu-recomp",
+    "name": "New Super Mario Bros. U: Native Port / Recompilation",
+    "repo": "nsmbu-recomp/nsmbu-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan",
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "new-super-mario-bros-u",
+        "tier": "ingame",
+        "source": "README: The USA and Europe base discs alone (title version 0) are playable."
+      }
+    ],
+    "notes": {
+      "en": "A Wii U recompilation that builds the native game from the user's own dump, with Windows, macOS, Linux, Android and iOS builds, Vulkan and Metal renderers, up to four players, save states, and mods. The README calls the base discs playable but does not say the game can be finished, and it does not mention the Steam Deck.",
+      "pt-br": "Uma recompilação do Wii U que gera o jogo nativo a partir da cópia do próprio usuário, com builds para Windows, macOS, Linux, Android e iOS, renderizadores Vulkan e Metal, até quatro jogadores, save states e mods. O README diz que os discos base são jogáveis, mas não afirma que o jogo pode ser terminado, e não menciona o Steam Deck."
+    }
+  },
+  {
+    "slug": "muscle-march-recomp",
+    "name": "Muscle March Recomp",
+    "repo": "tmcleroy/muscle-march-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "wiiparty-recomp",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows",
+      "macos",
+      "android"
+    ],
+    "graphics": [
+      "Metal",
+      "Vulkan",
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "muscle-march",
+        "tier": "playable",
+        "source": "README: It plays the whole game, but it hasn't been tested on many machines or controllers yet.",
+        "steamDeck": {
+          "state": "pending",
+          "quote": "Steam Deck / Linux performance is sometimes uneven while it's smooth on macOS; we're still narrowing it down.",
+          "recordedAt": "2026-12-15",
+          "version": null,
+          "performance": null,
+          "limitations": "Steam Deck / Linux performance is sometimes uneven while it's smooth on macOS",
+          "stale": false
+        }
+      }
+    ],
+    "notes": {
+      "en": "Beta port of the WiiWare game Muscle March, built with the wiiparty-recomp recompiler and runtime and requiring the user's own WAD and Wii common key. The README reports uneven performance on Linux and Steam Deck compared with macOS.",
+      "pt-br": "Port beta do jogo de WiiWare Muscle March, feito com o recompilador e runtime wiiparty-recomp e que exige o WAD e a common key do Wii do próprio usuário. O README relata desempenho irregular no Linux e no Steam Deck em comparação com o macOS."
+    }
+  },
+  {
+    "slug": "overedv",
+    "name": "OveredV",
+    "repo": "shameless-vibecoder/OveredV",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps3recomp",
+    "platforms": [
+      "linux",
+      "steamdeck",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan",
+      "DirectX 12"
+    ],
+    "games": [
+      {
+        "id": "armored-core-v-ps3",
+        "tier": "ingame",
+        "source": "README: Current release: v0.3.8-beta — Campaign, Order Missions, World Bosses, Workshop/Paint/Emblem, FMVs, 60 FPS (Offline), Ultrawide, OveredV ↔ RPCS3 crossplay, and World Mode are playable.",
+        "steamDeck": {
+          "state": "pending",
+          "quote": "Developed and tested primarily on CachyOS and SteamOS (Steam Deck).",
+          "recordedAt": "2026-12-15",
+          "version": null,
+          "performance": null,
+          "limitations": null,
+          "stale": false
+        }
+      }
+    ],
+    "notes": {
+      "en": "A clean-room static recompilation of the US PS3 release (BLUS30516 v01.03) for Linux and Windows, requiring the user's own dump and firmware. The README calls the campaign and several modes playable but states no finish line, and it names Vulkan on Linux and DirectX 12 on Windows.",
+      "pt-br": "Uma recompilação estática limpa da versão americana do PS3 (BLUS30516 v01.03) para Linux e Windows, que exige o dump próprio do jogo e o firmware. O README diz que a campanha e vários modos são jogáveis, mas não informa um fim de jogo, e cita Vulkan no Linux e DirectX 12 no Windows."
+    }
+  },
+  {
+    "slug": "mystics",
+    "name": "Mystics",
+    "repo": "WeAreTommyBruh/Mystics",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2-native-recomp",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "graphics": [
+      "Vulkan",
+      "Direct3D 12"
+    ],
+    "games": [
+      {
+        "id": "legaia-2-duel-saga",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "The README calls this an early community playtest with expected bugs and says PCSX2 or a real PS2 is still the better way to finish the game. An experimental Android build, dev-build only, is also described. The Steam Deck is not mentioned.",
+      "pt-br": "O README descreve este projeto como um teste comunitário inicial, com bugs esperados, e diz que PCSX2 ou um PS2 real ainda são a melhor forma de jogar o jogo inteiro. Também descreve uma versão experimental para Android, apenas na versão de desenvolvimento. O Steam Deck não é mencionado."
+    }
+  },
+  {
+    "slug": "kessen2-recomp",
+    "name": "Kessen II PC",
+    "repo": "nacholuver1/Kessen2-Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "PS2Recomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "kessen-ii",
+        "tier": "unrated",
+        "source": null,
+        "steamDeck": {
+          "state": "pending",
+          "quote": "The Windows zip may run on a Steam Deck through Proton, but nobody has tried it yet: we have no Deck, so we cannot say it starts, how long the first-start build takes under Proton, or how fast it runs.",
+          "recordedAt": "2026-12-15",
+          "version": null,
+          "performance": null,
+          "limitations": "nobody has tried it yet",
+          "stale": false
+        }
+      }
+    ],
+    "notes": {
+      "en": "A Windows port of Kessen II built by statically recompiling the PS2 executable with PS2Recomp, using a user-supplied US disc image and building the game code on first start. Battles reportedly run at about 28-30 fps, and the README gives no finish-line status; Steam Deck use is untested.",
+      "pt-br": "Um port para Windows de Kessen II feito por recompilação estática do executável de PS2 com o PS2Recomp, usando uma imagem de disco US fornecida pelo usuário e gerando o código do jogo na primeira execução. As batalhas rodam, segundo o README, em cerca de 28-30 fps, e o README não informa status de conclusão do jogo; o uso no Steam Deck não foi testado."
+    }
+  },
+  {
+    "slug": "uno-2006-xbox-360-recompilation",
+    "name": "UNO (2006) Xbox 360 Recompilation",
+    "repo": "BlashtedPC/Uno-2006-Xbox-360-Recompilation",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "uno-2006",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Recompiles the Xbox Live Arcade UNO (2006) for Windows 10 or later, adding RexLiveless online play, leaderboards, cosmetics, custom music and HDR. The README states no completion or playability status.",
+      "pt-br": "Recompila o UNO (2006) da Xbox Live Arcade para Windows 10 ou superior, com jogo online pela RexLiveless, placares, cosméticos, música personalizada e HDR. O README não informa nenhum status de conclusão ou jogabilidade."
+    }
+  },
+  {
+    "slug": "simsponsroadrage-qilinrecomp",
+    "name": "The Simpsons: Road Rage",
+    "repo": "Qilin1066/SimsponsRoadRage--QilinRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "qilin",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos",
+      "ios",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan",
+      "MoltenVK"
+    ],
+    "games": [
+      {
+        "id": "the-simpsons-road-rage",
+        "tier": "ingame",
+        "source": "README: It plays from start-up into a race."
+      }
+    ],
+    "notes": {
+      "en": "The port is an original Xbox static recompilation with a Vulkan 1.3 renderer, adding ultrawide support, SMAA, FSR and texture packs, and it also covers Macs and iPads through MoltenVK. The README says the game runs from power-on into a race, but it does not claim the game can be finished.",
+      "pt-br": "O port é uma recompilação estática original do Xbox, com renderizador Vulkan 1.3, suporte a ultrawide, SMAA, FSR e pacotes de texturas, e também funciona em Macs e iPads via MoltenVK. O README diz que o jogo vai do boot até uma corrida, mas não afirma que ele pode ser zerado."
+    }
+  },
+  {
+    "slug": "gbtghoulies-qilinrecomp",
+    "name": "GBTGhoulies--QilinRecomp",
+    "repo": "Qilin1066/GBTGhoulies--QilinRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "Qilin",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos",
+      "ios",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "grabbed-by-the-ghoulies",
+        "tier": "ingame",
+        "source": "README: Plays from the attract sequence and save-slot menu through Chapter 1's story and first fight into the mansion, with sound, controllers and saves."
+      }
+    ],
+    "notes": {
+      "en": "A static recompilation of the original Xbox game into C++23 with a Vulkan 1.3 renderer, running on Windows, Linux, Raspberry Pi, macOS and iPad/iPhone via MoltenVK. It offers ultrawide, higher frame rates, SMAA, FSR 1 and FSR 3, and texture packs; the README says the game currently reaches Chapter 1's first fight, not the full game.",
+      "pt-br": "Uma recompilação estática do jogo original do Xbox para C++23, com renderizador Vulkan 1.3, rodando em Windows, Linux, Raspberry Pi, macOS e iPad/iPhone via MoltenVK. Oferece ultrawide, taxas de quadros mais altas, SMAA, FSR 1 e FSR 3 e texture packs; o README diz que o jogo chega atualmente ao primeiro combate do Capítulo 1, não ao jogo inteiro."
+    }
+  },
+  {
+    "slug": "billyhatcher-qilinrecomp",
+    "name": "Billy Hatcher and the Giant Egg QilinRecomp",
+    "repo": "Qilin1066/BillyHatcher--QilinRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "QilinRecomp",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos",
+      "ios",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "billy-hatcher-and-the-giant-egg",
+        "tier": "ingame",
+        "source": "README: The game boots and gets as far as the start of the first stage:"
+      }
+    ],
+    "notes": {
+      "en": "The port is generated from the game's own PowerPC code and uses a Vulkan 1.3 renderer, with wider aspect ratios, high frame rates and MSAA. The README says it reaches the start of stage 1, so the game is not yet finished end to end.",
+      "pt-br": "O port é gerado a partir do próprio código PowerPC do jogo e usa um renderizador Vulkan 1.3, com proporções de tela mais amplas, altas taxas de quadros e MSAA. O README diz que ele chega ao início da fase 1, então o jogo ainda não pode ser terminado de ponta a ponta."
+    }
+  },
+  {
+    "slug": "the-punisher-uncensored-recomped",
+    "name": "The Punisher (2005) UNCENSORED",
+    "repo": "8bitninja64/The-Punisher-Uncensored-Recomped",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XboxRecomp",
+    "platforms": [
+      "windows",
+      "linux",
+      "steamdeck"
+    ],
+    "graphics": [
+      "Direct3D 11",
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "the-punisher",
+        "tier": "ingame",
+        "source": "README: Plays from the main menu through gameplay; all 16 missions load and play.",
+        "steamDeck": {
+          "state": "pending",
+          "quote": "Linux and Steam Deck: run tar xf Punisher-linux-x64.tar.xz, then Punisher/Punisher.sh.",
+          "recordedAt": "2026-12-15",
+          "version": null,
+          "performance": null,
+          "limitations": null,
+          "stale": false
+        }
+      }
+    ],
+    "notes": {
+      "en": "An uncensored fan port of the 2005 Xbox game that restores full-colour kills, keeps the camera on the victim and brings back blood, with a locked 60 fps by default. The README states it has not yet been played through end to end by a person.",
+      "pt-br": "Um port sem censura feito por fãs do jogo de Xbox de 2005, que restaura as execuções em cores, mantém a câmera no alvo e devolve o sangue, com 60 fps travados por padrão. O README afirma que ainda não foi jogado de ponta a ponta por uma pessoa."
+    }
+  },
+  {
+    "slug": "nbajam-ofe-plus",
+    "name": "NBA JAM: On Fire Edition",
+    "repo": "DockingOnly/nbajam-ofe-plus",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Direct3D 12"
+    ],
+    "games": [
+      {
+        "id": "nba-jam-on-fire-edition",
+        "tier": "ingame",
+        "source": "README: Every offline mode plays to its end; saves and unlocks persist"
+      }
+    ],
+    "notes": {
+      "en": "A ReXGlue static recompilation of the 2011 Xbox Live Arcade game for Windows 10 and 11, with Direct3D 12, up to 4K, frame rates up to 240 fps, achievements, Discord status and a launcher that builds the game from the user's own copy. The README doesn't mention the Steam Deck.",
+      "pt-br": "Uma recompilação estática com ReXGlue do jogo de 2011 da Xbox Live Arcade para Windows 10 e 11, com Direct3D 12, até 4K, taxas de quadros de até 240 fps, conquistas, status no Discord e um launcher que monta o jogo a partir da cópia do próprio usuário. O README não menciona o Steam Deck."
+    }
+  },
+  {
+    "slug": "breath-of-fire-dragon-quarter-recomp",
+    "name": "Breath of Fire: Dragon Quarter Recomp",
+    "repo": "TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "BozoEngine",
+    "platforms": [
+      "windows",
+      "linux",
+      "steamdeck"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "breath-of-fire-dragon-quarter",
+        "tier": "ingame",
+        "source": "README: \"CONGRATULATIONS! THANK YOU FOR YOUR PLAYING\": the game finished by the bot",
+        "steamDeck": {
+          "state": "pending",
+          "quote": "On a Steam Deck (SteamOS), whose packages come without their development files, build and play inside a distrobox container (distrobox create -n bofdq -i archlinux:latest, distrobox enter bofdq, then the Arch packages there): Prepare the game says so too.",
+          "recordedAt": "2026-12-15",
+          "version": null,
+          "performance": null,
+          "limitations": "whose packages come without their development files",
+          "stale": false
+        }
+      }
+    ],
+    "notes": {
+      "en": "The port recompiles the NTSC-U PS2 executable (SLUS-20499) to C++ on BozoEngine and needs the player's own disc, with no game files distributed. The README's screenshots show the game finished by a bot, but the README gives no explicit status line, and the Steam Deck instructions call for a distrobox build.",
+      "pt-br": "O port recompila o executável PS2 NTSC-U (SLUS-20499) para C++ no BozoEngine e exige o disco original do próprio jogador, sem distribuir arquivos do jogo. As capturas mostram o jogo zerado por um bot, mas o README não traz uma linha de status explícita, e as instruções para o Steam Deck pedem um build em container distrobox."
+    }
   }
 ]

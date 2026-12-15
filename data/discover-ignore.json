@@ -1190,5 +1190,21 @@
   {
     "repo": "thebabyhippo303/nimbus-recompilation-project",
     "reason": "Rejected on review: release distros only; no source code"
+  },
+  {
+    "repo": "sunryze-git/rpxrecomp",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "etroimcasso/Kirpich",
+    "reason": "Triage: The README calls it a native reimplementation that explicitly avoids translating the assembly, and it runs some original machine code on an emulated CPU, so it is neither a static recompilation nor a native-execution runtime port."
+  },
+  {
+    "repo": "TimBuckrue/RETUBED",
+    "reason": "Triage: The source game is a Meta Quest standalone VR title rather than a console game, and the port targets Windows PC VR, so it falls outside the catalog's console scope."
+  },
+  {
+    "repo": "anthoo582/golden-eye-007-ps2",
+    "reason": "Triage: This is a source port built from a decompilation (decomp) with a hand-written PS2 compatibility layer, not a static recompilation or native-execution port, and its only target is PS2 rather than Nintendo Switch."
   }
 ]

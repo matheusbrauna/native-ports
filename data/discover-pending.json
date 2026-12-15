@@ -526,5 +526,25 @@
   {
     "repo": "andrlshk/bpr_nx2android",
     "reason": "Triage was unsure: The README describes a Switch-to-Android port built on nx2android but never states whether the game code is statically recompiled or run through a runtime, so the technique would have to be guessed."
+  },
+  {
+    "repo": "Mcm190/FZFr",
+    "reason": "Triage accepted it, but: Console \"switch2\" is not in the catalog yet (FAST Fusion)"
+  },
+  {
+    "repo": "krixsan/Sengoku-Basara-2-Heroes-Port-PC",
+    "reason": "Triage was unsure: The README links to RecompLauncher and calls this a native PC port wrapper, but it never states whether the PS2 code is statically recompiled or how it runs, so the technique would have to be guessed."
+  },
+  {
+    "repo": "K1ngst0m/Dagda",
+    "reason": "Triage was unsure: The README says Dagda \"rebuilds\" the game in Rust and mentions RecompLauncher, but it never states whether the game code is statically recompiled or rewritten by hand, so the technique cannot be confirmed."
+  },
+  {
+    "repo": "NassCT/ie-recomp",
+    "reason": "Triage accepted it, but: Console \"nds\" is not in the catalog yet (Inazuma Eleven 2: Firestorm and Blizzard)"
+  },
+  {
+    "repo": "ibuhs/Horizon2iOS",
+    "reason": "Triage accepted it, but: new status quote has no status signal for Forza Horizon 2: \"The open world drives at the game's 30 FPS cap on an iPhone Duo.\""
   }
 ]

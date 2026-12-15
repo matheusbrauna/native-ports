@@ -183,32 +183,6 @@
     "toolchain": "bbport"
   },
   {
-    "slug": "bloodborne-windows-vzeol",
-    "name": "bbport Windows (vzeol)",
-    "repo": "vzeol/bloodborne_pc",
-    "upstream": "deadinside28/bloodborne_pc",
-    "kind": "fork",
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [
-      "Vulkan"
-    ],
-    "games": [
-      {
-        "id": "bloodborne",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "Windows build with fixes, a French overlay and FSR 4 on AMD.",
-      "pt-br": "Build para Windows com correções, overlay em francês e FSR 4 em AMD."
-    },
-    "technique": "runtime",
-    "toolchain": "bbport"
-  },
-  {
     "slug": "bloodborne-windows-ptbr",
     "name": "bloodborne_windows PT-BR",
     "repo": "XandasL/bloodborne_windows-PT-BR",
@@ -1762,35 +1736,6 @@
     }
   },
   {
-    "slug": "dkr-recomp",
-    "name": "Diddy Kong Racing: Recompiled",
-    "repo": "cyscott/dkr-recomp",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "N64Recomp",
-    "platforms": [
-      "macos",
-      "steamdeck",
-      "linux"
-    ],
-    "graphics": [
-      "Metal",
-      "Vulkan"
-    ],
-    "games": [
-      {
-        "id": "diddy-kong-racing",
-        "tier": "playable",
-        "source": "README: early alpha; playable alpha on macOS and Steam Deck/Linux"
-      }
-    ],
-    "notes": {
-      "en": "Boots to the frontend and Adventure mode and completes normal races; Metal on macOS, Vulkan on Linux.",
-      "pt-br": "Chega ao menu e ao modo Aventura e completa corridas normais; Metal no macOS, Vulkan no Linux."
-    }
-  },
-  {
     "slug": "goemon64recomp",
     "name": "Goemon 64: Recompiled",
     "repo": "klorfmorf/Goemon64Recomp",
@@ -1978,33 +1923,6 @@
     "notes": {
       "en": "SH-4 ahead-of-time recompilation of the NAOMI 2 arcade game, BIOS-free with Vulkan.",
       "pt-br": "Recompilação ahead-of-time do SH-4 do jogo de fliperama NAOMI 2, sem BIOS, com Vulkan."
-    }
-  },
-  {
-    "slug": "sacredfire",
-    "name": "SacredFire",
-    "repo": "T3CHNOLOG1C/SacredFire",
-    "upstream": "deadinside28/bloodborne_pc",
-    "kind": "fork",
-    "technique": "runtime",
-    "toolchain": "bbport",
-    "platforms": [
-      "linux",
-      "steamdeck"
-    ],
-    "graphics": [
-      "Vulkan"
-    ],
-    "games": [
-      {
-        "id": "crash-team-racing-nitro-fueled",
-        "tier": "playable",
-        "source": "README: Status: playable; a full play-through has not been verified"
-      }
-    ],
-    "notes": {
-      "en": "bbport retargeted at Crash Team Racing Nitro-Fueled 1.21: races, adventure, saves and two-controller split screen, a 60 FPS patch, GTK4 launcher and Steam Deck AppImage. Tested only on the Steam Deck.",
-      "pt-br": "O bbport adaptado para o Crash Team Racing Nitro-Fueled 1.21: corridas, modo aventura, saves e tela dividida com dois controles, patch de 60 FPS, launcher GTK4 e AppImage para o Steam Deck. Testado só no Steam Deck."
     }
   },
   {
@@ -2389,41 +2307,6 @@
     "notes": {
       "en": "Features online co-op without EA servers, local split-screen, native Direct3D 12 renderer, and full mouse and keyboard controls.",
       "pt-br": "Possui coop online sem dependência dos servidores da EA, tela dividida local, renderizador nativo Direct3D 12 e suporte completo a mouse e teclado."
-    }
-  },
-  {
-    "slug": "athelas",
-    "name": "Athelas",
-    "repo": "Shagg88/Athelas",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "XboxXBE-Recomp",
-    "platforms": [
-      "linux",
-      "steamdeck",
-      "windows"
-    ],
-    "graphics": [
-      "Direct3D 12",
-      "Vulkan",
-      "Direct3D 8"
-    ],
-    "games": [
-      {
-        "id": "the-lord-of-the-rings-the-return-of-the-king",
-        "tier": "unrated",
-        "source": null
-      },
-      {
-        "id": "the-lord-of-the-rings-the-two-towers",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "Launcher bundling static recompilation ports for the Xbox versions of The Return of the King and The Two Towers created with XboxXBE-Recomp, as well as enhancements for the native PC release.",
-      "pt-br": "Launcher que inclui portas de recompilação estática das versões de Xbox de The Return of the King e The Two Towers criadas com XboxXBE-Recomp, além de melhorias para a versão nativa de PC."
     }
   },
   {
@@ -2842,30 +2725,6 @@
     "notes": {
       "en": "A native PS4 runtime port for Windows featuring DLSS-G and FSR 3 frame generation support.",
       "pt-br": "Um port nativo via runtime do PS4 para Windows com suporte a geração de quadros via DLSS-G e FSR 3."
-    }
-  },
-  {
-    "slug": "fuc-recomp",
-    "name": "FateUnlimitedCodesRecomp",
-    "repo": "elprogramadorloco-arch/fuc-recomp",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "PSPRecomp",
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [],
-    "games": [
-      {
-        "id": "fate-unlimited-codes",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "A static recompilation of Fate/unlimited codes for Windows based on PSPRecomp, aiming to combine the PSP gameplay base with PS2 assets.",
-      "pt-br": "Uma recompilação estática de Fate/unlimited codes para Windows baseada no PSPRecomp, com o objetivo de combinar a base do PSP com os elementos visuais do PS2."
     }
   },
   {
@@ -3813,30 +3672,6 @@
     "notes": {
       "en": "Static recompilation port of the original Xbox version of 007: From Russia with Love for Windows using Xbox XBE Recomp.",
       "pt-br": "Port via recompilação estática da versão de Xbox original de 007: From Russia with Love para Windows usando o Xbox XBE Recomp."
-    }
-  },
-  {
-    "slug": "ttt2-recomp",
-    "name": "Tekken Tag Tournament 2 Recomp",
-    "repo": "thatcalikid760/TTT2-Recomp",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "XenonRecomp",
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [],
-    "games": [
-      {
-        "id": "tekken-tag-tournament-2",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "A static recompilation of Tekken Tag Tournament 2 for Xbox 360, featuring rollback netcode, custom quality-of-life enhancements, and Steam integration.",
-      "pt-br": "Uma recompilação estática de Tekken Tag Tournament 2 para Xbox 360, contando com rollback netcode, melhorias de qualidade de vida e integração com a Steam."
     }
   },
   {
@@ -4977,42 +4812,6 @@
     }
   },
   {
-    "slug": "007",
-    "name": "007",
-    "repo": "furqanagwan/007",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "ReXGlue",
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [
-      "Direct3D 12"
-    ],
-    "games": [
-      {
-        "id": "quantum-of-solace",
-        "tier": "ingame",
-        "source": "README: | Quantum of Solace | In-game |"
-      },
-      {
-        "id": "james-bond-007-blood-stone",
-        "tier": "wip",
-        "source": "README: | James Bond 007: Blood Stone | Investigating |"
-      },
-      {
-        "id": "007-legends",
-        "tier": "wip",
-        "source": "README: | 007 Legends | Investigating |"
-      }
-    ],
-    "notes": {
-      "en": "Static recompilation project for Xbox 360 007 games using ReXGlue on Windows. Quantum of Solace is currently in-game, while Blood Stone and 007 Legends are undergoing investigation.",
-      "pt-br": "Projeto de recompilação estática dos jogos do 007 do Xbox 360 usando ReXGlue no Windows. Quantum of Solace já roda em jogo, enquanto Blood Stone e 007 Legends estão em fase de investigação."
-    }
-  },
-  {
     "slug": "diddykongracing",
     "name": "Diddy Kong Racing Recompiled",
     "repo": "sp00nznet/diddykongracing",
@@ -5036,32 +4835,6 @@
     "notes": {
       "en": "Native Windows port of Diddy Kong Racing created using N64Recomp and RT64. Features online and LAN multiplayer, widescreen display, high-resolution rendering, and GameShark cheat support.",
       "pt-br": "Port nativo para Windows de Diddy Kong Racing criado usando N64Recomp e RT64. Possui suporte a multijogador online e LAN, tela widescreen, renderização em alta resolução e cheats via GameShark."
-    }
-  },
-  {
-    "slug": "mcla-recomp-android-g",
-    "name": "Midnight Club: Los Angeles",
-    "repo": "gabrielbskk/mcla-recomp-android-g",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "ReXGlue",
-    "platforms": [
-      "android"
-    ],
-    "graphics": [
-      "Vulkan"
-    ],
-    "games": [
-      {
-        "id": "midnight-club-los-angeles-complete-edition",
-        "tier": "intro",
-        "source": "README: A user test reached car selection, but reported severe stutter, unrecognized gamepad input, and no clearly visible effect from graphics/resolution settings."
-      }
-    ],
-    "notes": {
-      "en": "An experimental Android ARM64 port of Midnight Club: Los Angeles built via ReXGlue static recompilation, tested on Samsung Galaxy S23 using Termux.",
-      "pt-br": "Porte estático experimental para Android ARM64 de Midnight Club: Los Angeles compilado via ReXGlue e testado no Samsung Galaxy S23 via Termux."
     }
   },
   {
@@ -5803,33 +5576,6 @@
     }
   },
   {
-    "slug": "nx2apk",
-    "name": "nx2apk",
-    "repo": "ghostyshell/nx2apk",
-    "upstream": null,
-    "kind": "port",
-    "technique": "runtime",
-    "toolchain": null,
-    "platforms": [
-      "android",
-      "arm"
-    ],
-    "graphics": [
-      "Vulkan"
-    ],
-    "games": [
-      {
-        "id": "devil-may-cry-switch",
-        "tier": "ingame",
-        "source": "README: Tested through the opening cutscenes and the first area: 60 fps in the Switch's handheld mode (720p), movies with sound, touch and controller input. Saving and later levels are not tested yet"
-      }
-    ],
-    "notes": {
-      "en": "Tool for running Nintendo Switch ARM64 binaries natively on Android devices by patching Horizon kernel instructions and translating NVN graphics to Vulkan.",
-      "pt-br": "Ferramenta para executar binários ARM64 do Nintendo Switch nativamente em dispositivos Android, corrigindo instruções do kernel Horizon e traduzindo gráficos NVN para Vulkan."
-    }
-  },
-  {
     "slug": "knowyourrolerecomp",
     "name": "Know Your Role Recomp",
     "repo": "Comfubar/KnowYourRoleRecomp",
@@ -6385,32 +6131,6 @@
     "notes": {
       "en": "Native PC port of God of War (PS2) built via static recompilation using PS2Recomp. Features an installer launcher, PGO optimization, customizable controls, in-game menu, and fan-translation support.",
       "pt-br": "Port nativo para PC de God of War (PS2) construído via recompilação estática com PS2Recomp. Conta com instalador e launcher, otimização PGO, controles customizáveis, menu no jogo e suporte a traduções."
-    }
-  },
-  {
-    "slug": "project-tandem",
-    "name": "Project Tandem",
-    "repo": "badcompany94-rcmp/project-tandem",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "gcn-recomp",
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [
-      "OpenGL"
-    ],
-    "games": [
-      {
-        "id": "mario-kart-double-dash",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "A static recompilation of Mario Kart: Double Dash!! for Windows based on gcn-recomp, featuring 2–8 player online multiplayer, widescreen support, and mouse and keyboard controls.",
-      "pt-br": "Uma recompilação estática de Mario Kart: Double Dash!! para Windows baseada no gcn-recomp, contando com multijogador online para 2–8 jogadores, suporte a widescreen e controles de mouse e teclado."
     }
   },
   {
@@ -7508,30 +7228,6 @@
     "notes": {
       "en": "Static recompilation of TimeSplitters 2 for original Xbox on Windows, macOS, and Linux/Steam Deck. Features Vulkan rendering, 60 FPS with frame interpolation, widescreen support, up to 8x resolution scaling, and System Link multiplayer.",
       "pt-br": "Recompilação estática de TimeSplitters 2 do Xbox original para Windows, macOS e Linux/Steam Deck. Possui renderização em Vulkan, 60 FPS com interpolação de quadros, suporte a widescreen, escala de resolução até 8x e multiplayer via System Link."
-    }
-  },
-  {
-    "slug": "engage-pc-recomp",
-    "name": "Fire Emblem Engage",
-    "repo": "veneito/engage-pc-recomp",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": null,
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [],
-    "games": [
-      {
-        "id": "fire-emblem-engage",
-        "tier": "ingame",
-        "source": "README: The first battle, attack cutscenes and audio work, but the full game hasn't been tested."
-      }
-    ],
-    "notes": {
-      "en": "Experimental static recompilation port of Fire Emblem Engage for Windows based on TotK Recomp. Currently reaches gameplay up to the first battle.",
-      "pt-br": "Port experimental por recompilação estática de Fire Emblem Engage para Windows baseado no TotK Recomp. Atualmente chega à jogabilidade até a primeira batalha."
     }
   },
   {
@@ -9582,32 +9278,6 @@
     "notes": {
       "en": "Static recompilation of Guitar Hero: Warriors of Rock (Xbox 360) using ReXGlue, now at version 1.2 with confirmed play on guitar, drums and vocals; features high frame rates up to 240 FPS, ultrawide support, Vulkan rendering, DLC loading, native Xbox 360 guitar support, and many graphical and modding enhancements.",
       "pt-br": "Recompilação estática de Guitar Hero: Warriors of Rock (Xbox 360) usando ReXGlue, agora na versão 1.2 com jogabilidade confirmada em guitarra, bateria e vocais; traz altas taxas de quadros de até 240 FPS, suporte a ultrawide, renderização Vulkan, carregamento de DLCs, suporte nativo a guitarras Xbox 360 e várias melhorias gráficas e de mods."
-    }
-  },
-  {
-    "slug": "stilwater-recompiled",
-    "name": "Stilwater Recompiled",
-    "repo": "DivxPlays/stilwater-recompiled",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "ReXGlue",
-    "platforms": [
-      "windows"
-    ],
-    "graphics": [
-      "Direct3D 12"
-    ],
-    "games": [
-      {
-        "id": "saints-row",
-        "tier": "ingame",
-        "source": "README: Alpha: the first mission plays start to finish, but expect bugs."
-      }
-    ],
-    "notes": {
-      "en": "Static recompilation port of Saints Row for Windows using ReXGlue. Includes launcher auto-building from disc images, mouse look, high frame rates, and render scaling.",
-      "pt-br": "Port de recompilação estática de Saints Row para Windows usando ReXGlue. Inclui um launcher que compila o jogo a partir da imagem do disco, controle por mouse, altas taxas de quadros e dimensionamento de renderização."
     }
   },
   {
@@ -12935,30 +12605,6 @@
     }
   },
   {
-    "slug": "lego-batman2-nx",
-    "name": "LEGO Batman 2",
-    "repo": "derzhivkurse/lego-batman2-nx",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": null,
-    "platforms": [
-      "switch"
-    ],
-    "graphics": [],
-    "games": [
-      {
-        "id": "lego-batman-2-dc-super-heroes",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "Static recompilation of the Xbox 360 version running natively on Switch (ARM64); requires original USA disc files; tested on Switch Lite with occasional FPS drops in heavy scenes; installs as a HOME menu title.",
-      "pt-br": "Recompilação estática da versão de Xbox 360 executando nativamente no Switch (ARM64); requer arquivos do disco original USA; testado no Switch Lite com quedas ocasionais de FPS em cenas pesadas; instala como título no menu HOME."
-    }
-  },
-  {
     "slug": "armoredcorev-port",
     "name": "Armored Core V",
     "repo": "GrayRats/ArmoredcoreV-Port",
@@ -14258,33 +13904,6 @@
     }
   },
   {
-    "slug": "factornine-gr2-pc",
-    "name": "Gravity Rush 2 PC Port",
-    "repo": "factornine/gr2_pc",
-    "upstream": null,
-    "kind": "port",
-    "technique": "runtime",
-    "toolchain": null,
-    "platforms": [
-      "linux",
-      "windows"
-    ],
-    "graphics": [
-      "Vulkan"
-    ],
-    "games": [
-      {
-        "id": "gravity-rush-2",
-        "tier": "unrated",
-        "source": null
-      }
-    ],
-    "notes": {
-      "en": "Native runtime port for Windows and Linux; uses Vulkan; requires a personal PS4 game dump; launcher is bilingual (English/Portuguese); focused on preservation with controller and graphics support.",
-      "pt-br": "Port nativo por runtime para Windows e Linux; usa Vulkan; requer dump pessoal do jogo de PS4; launcher bilíngue (inglês/português); focado em preservação com suporte a controle e gráficos."
-    }
-  },
-  {
     "slug": "god-of-war-pc",
     "name": "God of War",
     "repo": "otavix010/god-of-war-pc",
@@ -15047,32 +14666,6 @@
     "notes": {
       "en": "Native Android port (Snapdragon-focused, some Mali support) of Black Ops III multiplayer and Zombies; built from user's own Xbox 360 disc and title update 5; first release with measured performance but incomplete campaign/online testing.",
       "pt-br": "Port nativo para Android (focado em Snapdragon, com suporte limitado a Mali) de Black Ops III multiplayer e Zombies; construído a partir do disco Xbox 360 e title update 5 do usuário; primeira versão com desempenho medido, mas testes incompletos de campanha e online."
-    }
-  },
-  {
-    "slug": "gt4-switch-native-port",
-    "name": "Gran Turismo 4 Switch Native Port",
-    "repo": "MicleaChristian/gt4-switch-native-port",
-    "upstream": null,
-    "kind": "port",
-    "technique": "recomp",
-    "toolchain": "GT4Recomp",
-    "platforms": [
-      "switch"
-    ],
-    "graphics": [
-      "deko3d"
-    ],
-    "games": [
-      {
-        "id": "gran-turismo-4",
-        "tier": "wip",
-        "source": "README: Work in progress."
-      }
-    ],
-    "notes": {
-      "en": "Progressive native port replacing PS2 GS/VU1 with deko3d renderer; 0.4.2 build reaches ~23-45 FPS in races (stock/overclocked) but not yet 60 FPS locked at stock clock. Builds on GT4Recomp static recompilation.",
-      "pt-br": "Port nativo progressivo que substitui GS/VU1 do PS2 por renderizador deko3d; build 0.4.2 atinge ~23-45 FPS em corridas (stock/overclock) mas ainda não trava em 60 FPS no clock original. Baseado na recompilação estática GT4Recomp."
     }
   },
   {

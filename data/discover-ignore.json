@@ -1190,5 +1190,81 @@
   {
     "repo": "thebabyhippo303/nimbus-recompilation-project",
     "reason": "Rejected on review: release distros only; no source code"
+  },
+  {
+    "repo": "sunryze-git/rpxrecomp",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "etroimcasso/Kirpich",
+    "reason": "Triage: The README calls it a native reimplementation that explicitly avoids translating the assembly, and it runs some original machine code on an emulated CPU, so it is neither a static recompilation nor a native-execution runtime port."
+  },
+  {
+    "repo": "TimBuckrue/RETUBED",
+    "reason": "Triage: The source game is a Meta Quest standalone VR title rather than a console game, and the port targets Windows PC VR, so it falls outside the catalog's console scope."
+  },
+  {
+    "repo": "anthoo582/golden-eye-007-ps2",
+    "reason": "Triage: This is a source port built from a decompilation (decomp) with a hand-written PS2 compatibility layer, not a static recompilation or native-execution port, and its only target is PS2 rather than Nintendo Switch."
+  },
+  {
+    "repo": "Producdevity/gekko-recomp",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "abhishekraj038252-byte/recompstore-ps5-homebrew-store",
+    "reason": "Triage: This repository is a Windows desktop client for a PS5 homebrew store, not a native port of a console game."
+  },
+  {
+    "repo": "steelseniormomentum/kingdom-guard",
+    "reason": "Triage: The README describes a Windows 10/11 utility application for tuning and optimizing a game, not a native port of a console game built by static recompilation or native runtime execution."
+  },
+  {
+    "repo": "RetroWave64/re3-recomp",
+    "reason": "Triage: The source is the 1999 Windows PC release of Resident Evil 3, not a console game, and the port targets Android rather than Nintendo Switch."
+  },
+  {
+    "repo": "Joshspeakman/gta-classics-mac",
+    "reason": "Triage: The three games are Windows PC originals (Steam PC releases, recompiled from their Windows executables) and the port targets macOS, so it falls under the out-of-scope Windows PC games."
+  },
+  {
+    "repo": "Saamz09/PES5Vita",
+    "reason": "Triage: The port targets only the PS Vita, and its source game is a Windows PC title (PES 5 for PC), so it falls outside the catalog's scope."
+  },
+  {
+    "repo": "GaetanVigner/Any360",
+    "reason": "Triage: Any360 is a toolkit and system layer for building Xbox 360 ports, and the README points to separate per-game repositories rather than shipping a playable port itself."
+  },
+  {
+    "repo": "GaetanVigner/CrackdownRewrite",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "Charliebear31/borderlands2-vr-standalone",
+    "reason": "Triage: The port targets Borderlands 2 VR, a Windows PC original from Steam, which is outside the catalog's console scope."
+  },
+  {
+    "repo": "saulob/stonekeep-recomp",
+    "reason": "Triage: Stonekeep is a 1995 DOS PC game, and PC games are out of scope for the catalog."
+  },
+  {
+    "repo": "Vorlain/PSRecomp-AutoToolkits",
+    "reason": "Triage: This is a monorepo of static recompilation toolkits and launchers for many consoles, not a port of a specific game, so it falls under tools on their own."
+  },
+  {
+    "repo": "eendor/bookworm-adventures-android-recomp",
+    "reason": "Triage: Bookworm Adventures is a Windows PC game (Win32, DirectDraw) and this recompilation targets Android, so it does not port a console game."
+  },
+  {
+    "repo": "LinkFarore/PH-PC-Recomp",
+    "reason": "Triage: The port targets Nintendo DS games on Windows and Linux, and the catalog only accepts ports whose only target is Nintendo Switch or a supported console outside that exclusion."
+  },
+  {
+    "repo": "Fiqiri-Arifi/MHGURecomp-PS5",
+    "reason": "Triage: The port's only target is the PlayStation 5, which is a console other than Nintendo Switch, so it is out of scope."
+  },
+  {
+    "repo": "plaught-armor/ps-recomp",
+    "reason": "Triage: This is a general-purpose PS1/PS2 static recompiler and runtime (a tool), not a port of a specific game, and its targets are Linux and the browser rather than Nintendo Switch."
   }
 ]

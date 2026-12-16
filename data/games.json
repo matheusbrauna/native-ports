@@ -3214,5 +3214,167 @@
     "title": "Kirby & The Amazing Mirror",
     "console": "gba",
     "titleIds": []
+  },
+  {
+    "id": "new-super-mario-bros-u",
+    "title": "New Super Mario Bros. U",
+    "console": "wiiu",
+    "titleIds": []
+  },
+  {
+    "id": "muscle-march",
+    "title": "Muscle March",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "armored-core-v-ps3",
+    "title": "Armored Core V",
+    "console": "ps3",
+    "titleIds": []
+  },
+  {
+    "id": "legaia-2-duel-saga",
+    "title": "Legaia 2: Duel Saga",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "kessen-ii",
+    "title": "Kessen II",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "uno-2006",
+    "title": "UNO (2006)",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "the-simpsons-road-rage",
+    "title": "The Simpsons: Road Rage",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "grabbed-by-the-ghoulies",
+    "title": "Grabbed by the Ghoulies",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "billy-hatcher-and-the-giant-egg",
+    "title": "Billy Hatcher and the Giant Egg",
+    "console": "gamecube",
+    "titleIds": []
+  },
+  {
+    "id": "the-punisher",
+    "title": "The Punisher",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "nba-jam-on-fire-edition",
+    "title": "NBA JAM: On Fire Edition",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "breath-of-fire-dragon-quarter",
+    "title": "Breath of Fire: Dragon Quarter",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "ace-combat-04-shattered-skies",
+    "title": "Ace Combat 04: Shattered Skies",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "fast-fusion",
+    "title": "FAST Fusion",
+    "console": "switch",
+    "titleIds": []
+  },
+  {
+    "id": "deathrow",
+    "title": "Deathrow",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "iron-man",
+    "title": "Iron Man",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "beat-the-beat-rhythm-paradise",
+    "title": "Beat the Beat: Rhythm Paradise",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "the-beatles-rock-band",
+    "title": "The Beatles: Rock Band",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "the-cat-in-the-hat",
+    "title": "The Cat in the Hat",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "shin-megami-tensei-persona",
+    "title": "Shin Megami Tensei: Persona",
+    "console": "psp",
+    "titleIds": []
+  },
+  {
+    "id": "dantes-inferno",
+    "title": "Dante's Inferno",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "digimon-world-4",
+    "title": "Digimon World 4",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "jade-cocoon-2",
+    "title": "Jade Cocoon 2",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "lego-the-lord-of-the-rings",
+    "title": "LEGO The Lord of the Rings",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "gran-turismo-4",
+    "title": "Gran Turismo 4",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "super-mario-galaxy-2-switch",
+    "title": "Super Mario Galaxy 2",
+    "console": "switch",
+    "titleIds": []
+  },
+  {
+    "id": "fifa-street-2",
+    "title": "FIFA Street 2",
+    "console": "xbox",
+    "titleIds": []
   }
 ]

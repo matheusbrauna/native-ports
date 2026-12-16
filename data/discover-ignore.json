@@ -1234,5 +1234,37 @@
   {
     "repo": "GaetanVigner/Any360",
     "reason": "Triage: Any360 is a toolkit and system layer for building Xbox 360 ports, and the README points to separate per-game repositories rather than shipping a playable port itself."
+  },
+  {
+    "repo": "GaetanVigner/CrackdownRewrite",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "Charliebear31/borderlands2-vr-standalone",
+    "reason": "Triage: The port targets Borderlands 2 VR, a Windows PC original from Steam, which is outside the catalog's console scope."
+  },
+  {
+    "repo": "saulob/stonekeep-recomp",
+    "reason": "Triage: Stonekeep is a 1995 DOS PC game, and PC games are out of scope for the catalog."
+  },
+  {
+    "repo": "Vorlain/PSRecomp-AutoToolkits",
+    "reason": "Triage: This is a monorepo of static recompilation toolkits and launchers for many consoles, not a port of a specific game, so it falls under tools on their own."
+  },
+  {
+    "repo": "eendor/bookworm-adventures-android-recomp",
+    "reason": "Triage: Bookworm Adventures is a Windows PC game (Win32, DirectDraw) and this recompilation targets Android, so it does not port a console game."
+  },
+  {
+    "repo": "LinkFarore/PH-PC-Recomp",
+    "reason": "Triage: The port targets Nintendo DS games on Windows and Linux, and the catalog only accepts ports whose only target is Nintendo Switch or a supported console outside that exclusion."
+  },
+  {
+    "repo": "Fiqiri-Arifi/MHGURecomp-PS5",
+    "reason": "Triage: The port's only target is the PlayStation 5, which is a console other than Nintendo Switch, so it is out of scope."
+  },
+  {
+    "repo": "plaught-armor/ps-recomp",
+    "reason": "Triage: This is a general-purpose PS1/PS2 static recompiler and runtime (a tool), not a port of a specific game, and its targets are Linux and the browser rather than Nintendo Switch."
   }
 ]

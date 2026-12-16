@@ -558,5 +558,9 @@
   {
     "repo": "ReXecProject/divax-native",
     "reason": "Triage accepted it, but: Console \"psvita\" is not in the catalog yet (Hatsune Miku: Project DIVA X)"
+  },
+  {
+    "repo": "7v0biscuit/OpenKai2",
+    "reason": "Triage accepted it, but: Tier \"ingame\" for Dragon Ball Z: Budokai 3 cites a quote that is not in the README: \"In testing.\""
   }
 ]

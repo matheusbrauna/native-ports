@@ -3328,5 +3328,53 @@
     "title": "The Cat in the Hat",
     "console": "xbox",
     "titleIds": []
+  },
+  {
+    "id": "shin-megami-tensei-persona",
+    "title": "Shin Megami Tensei: Persona",
+    "console": "psp",
+    "titleIds": []
+  },
+  {
+    "id": "dantes-inferno",
+    "title": "Dante's Inferno",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "digimon-world-4",
+    "title": "Digimon World 4",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "jade-cocoon-2",
+    "title": "Jade Cocoon 2",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "lego-the-lord-of-the-rings",
+    "title": "LEGO The Lord of the Rings",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "gran-turismo-4",
+    "title": "Gran Turismo 4",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "super-mario-galaxy-2-switch",
+    "title": "Super Mario Galaxy 2",
+    "console": "switch",
+    "titleIds": []
+  },
+  {
+    "id": "fifa-street-2",
+    "title": "FIFA Street 2",
+    "console": "xbox",
+    "titleIds": []
   }
 ]

@@ -17028,7 +17028,7 @@
       {
         "id": "armored-core-v-ps3",
         "tier": "ingame",
-        "source": "README: Current release: v0.4.0-beta — Campaign, Order Missions, World Bosses, Workshop/Paint/Emblem, FMVs, 60 FPS, Ultrawide, OveredV ↔ RPCS3 crossplay, and World Mode are playable.",
+        "source": "README: Current release: v0.4.1-beta — Campaign, Order Missions, World Bosses, Workshop/Paint/Emblem, FMVs, 60 FPS, Ultrawide, OveredV ↔ RPCS3 crossplay, and World Mode are playable.",
         "steamDeck": {
           "state": "pending",
           "quote": "Developed and tested primarily on CachyOS and SteamOS (Steam Deck).",
@@ -17041,8 +17041,8 @@
       }
     ],
     "notes": {
-      "en": "The current release is now v0.4.0-beta, but the README still names the campaign and several modes as playable with no finish line, so the entry stays at ingame. Vulkan on Linux and DirectX 12 on Windows are unchanged.",
-      "pt-br": "A versão atual agora é a v0.4.0-beta, mas o README continua citando a campanha e vários modos como jogáveis sem informar um fim de jogo, por isso a entrada segue em ingame. Vulkan no Linux e DirectX 12 no Windows continuam iguais."
+      "en": "The current release is v0.4.1-beta, and support is limited to the US BLUS30516 v01.03 dump. The README still describes the campaign and modes as playable without a finish line, so the entry stays at ingame.",
+      "pt-br": "A versão atual é a v0.4.1-beta, com suporte apenas ao dump americano BLUS30516 v01.03. O README ainda descreve a campanha e os modos como jogáveis sem um fim de jogo, por isso a entrada segue em ingame."
     }
   },
   {
@@ -17650,6 +17650,345 @@
     "notes": {
       "en": "Native Apple Silicon Mac port of the 2003 original Xbox game, built from the user's own disc, with widescreen, up to 4x resolution, optional HD textures and Metal rendering through MoltenVK. The README calls it an early test build but does not state a playable tier.",
       "pt-br": "Port nativo para Mac Apple Silicon do jogo original de Xbox de 2003, gerado a partir do disco próprio do usuário, com widescreen, até 4x de resolução, texturas HD opcionais e renderização em Metal via MoltenVK. O README chama de build de teste inicial, mas não declara um nível de jogabilidade."
+    }
+  },
+  {
+    "slug": "mhgurecomp-ios",
+    "name": "MHGU Recomp for iOS",
+    "repo": "cerroverb/MHGURecomp-iOS",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "ios"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "monster-hunter-generations-ultimate",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "An iOS fork of morerokk/MHGURecomp for iPad and iPhone that keeps the whole HUD visible on iPad's 4:3 screen. The README states no playability status, requires the user's own MHGU 1.4.0 dump, and the project is looking for maintainers.",
+      "pt-br": "Um fork para iOS do morerokk/MHGURecomp, para iPad e iPhone, que mantém todo o HUD visível na tela 4:3 do iPad. O README não informa nenhum status de jogabilidade, exige a sua própria dump do MHGU 1.4.0, e o projeto está procurando mantenedores."
+    }
+  },
+  {
+    "slug": "persona-psp-recomp",
+    "name": "Persona PSP recomp",
+    "repo": "vVKamiVv/persona-psp-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "psprecomp",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos",
+      "steamdeck"
+    ],
+    "graphics": [
+      "Direct3D 12",
+      "Vulkan",
+      "Metal"
+    ],
+    "games": [
+      {
+        "id": "shin-megami-tensei-persona",
+        "tier": "ingame",
+        "source": "README: Tested from a new game into the other world's St. Hermelin.",
+        "steamDeck": {
+          "state": "pending",
+          "quote": "Linux, Steam Deck or Mac? Yes: an AppImage for Linux and an app for Apple Silicon Macs, both new and not played through yet.",
+          "recordedAt": "2026-12-16",
+          "version": null,
+          "performance": null,
+          "limitations": null,
+          "stale": false
+        }
+      }
+    ],
+    "notes": {
+      "en": "The README labels the project work in progress and says the story has been tested from a new game into St. Hermelin, but not past SEBEC. It targets Windows, Linux and Apple Silicon Macs, with a GPU renderer and RetroAchievements support.",
+      "pt-br": "O README classifica o projeto como trabalho em andamento e diz que a história foi testada de um novo jogo até St. Hermelin, mas não além de SEBEC. Tem como alvo Windows, Linux e Macs com Apple Silicon, com renderizador por GPU e suporte ao RetroAchievements."
+    }
+  },
+  {
+    "slug": "dantesinferno-android",
+    "name": "Dante's Inferno Native Android Port",
+    "repo": "moralesrenzo31-dot/DantesInferno-Android",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "android"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "dantes-inferno",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "The README describes an ARM64 Android launcher and runtime that statically recompiles the Xbox 360 executable with ReXGlue, using SDL3, Vulkan and ADPF, and requires the user's own game backup. It states no completion status, and its device table lists a single test device as \"Playable\", which is not a finish line.",
+      "pt-br": "O README descreve um launcher e runtime para Android ARM64 que faz recompilação estática do executável do Xbox 360 com ReXGlue, usando SDL3, Vulkan e ADPF, e exige a cópia de jogo do próprio usuário. Não declara estado de conclusão; a tabela de dispositivos marca um único aparelho de teste como \"Playable\", o que não indica que o jogo pode ser zerado."
+    }
+  },
+  {
+    "slug": "digimon-world-4-recomp",
+    "name": "Digimon World 4 Recomp",
+    "repo": "lorransouzaaguiar/Digimon-World-4-Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "xboxrecomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan",
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "digimon-world-4",
+        "tier": "ingame",
+        "source": "README: Playable and smooth on Linux and Windows, from boot to the ending: the author finished the game on Windows 11.",
+        "steamDeck": {
+          "state": "pending",
+          "quote": "Steam Deck | ⬜ not tested",
+          "recordedAt": "2026-12-16",
+          "version": null,
+          "performance": null,
+          "limitations": "not tested",
+          "stale": false
+        }
+      }
+    ],
+    "notes": {
+      "en": "A static recompilation of Digimon World 4 (original Xbox) using xboxrecomp, with Vulkan as the default renderer and OpenGL 3.3 as an option; the author reports finishing the game on Windows 11. The Steam Deck is listed as not tested and macOS as planned, and the repository ships no game data.",
+      "pt-br": "Uma recompilação estática de Digimon World 4 (Xbox original) usando xboxrecomp, com Vulkan como renderizador padrão e OpenGL 3.3 como opção; o autor relata ter zerado o jogo no Windows 11. O Steam Deck aparece como não testado e o macOS como planejado, e o repositório não inclui dados do jogo."
+    }
+  },
+  {
+    "slug": "jc2-recomp",
+    "name": "Jade Cocoon 2 (PC Port)",
+    "repo": "TheBozos/JC2_Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "BozoEngine",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "jade-cocoon-2",
+        "tier": "ingame",
+        "source": "README: Bring-up, the story plays to the end."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of the NTSC-U PS2 release built on BozoEngine, with no PS2 emulation and no game files in the repo. The README says the story was played through to the ending credits, though with debug cheats and teleports and with some effects still being ported.",
+      "pt-br": "Recompilação estática da versão NTSC-U para PS2 feita com o BozoEngine, sem emulação de PS2 e sem arquivos do jogo no repositório. O README diz que a história foi jogada até os créditos finais, mas com truques de depuração e teletransportes, e alguns efeitos ainda estão sendo portados."
+    }
+  },
+  {
+    "slug": "lego-lord-of-the-rings-nx",
+    "name": "LEGO The Lord of the Rings",
+    "repo": "g-brrzzn/lego-lord-of-the-rings-nx",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XenonRecomp",
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "lego-the-lord-of-the-rings",
+        "tier": "ingame",
+        "source": "README: It plays: the game boots, loads and is playable, with sound, saves, cutscenes and two-player local co-op."
+      }
+    ],
+    "notes": {
+      "en": "Test release 0.1.1 of a homebrew Switch port that recompiles the Xbox 360 game's code with XenonRecomp; the README says it has not been played end to end. Performance is about 34 fps handheld, with some visual glitches and a rare crash.",
+      "pt-br": "Versão de teste 0.1.1 de um port caseiro para Switch que recompila o código do jogo de Xbox 360 com o XenonRecomp; o README diz que ele ainda não foi jogado do início ao fim. O desempenho fica em cerca de 34 fps no modo portátil, com alguns glitches visuais e um crash raro."
+    }
+  },
+  {
+    "slug": "buffy-tvs-xbox-pc",
+    "name": "Buffy the Vampire Slayer PC Port",
+    "repo": "KaikoClanworth1/buffy-tvs-xbox-pc",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "xboxrecomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Direct3D 11"
+    ],
+    "games": [
+      {
+        "id": "buffy-the-vampire-slayer",
+        "tier": "ingame",
+        "source": "README: The game starts and levels can be played, but the port isn't finished and no level has been played through to its end yet."
+      }
+    ],
+    "notes": {
+      "en": "The launcher builds the PC version on the user's machine from their own PAL Xbox disc image, with Direct3D 11 rendering, widescreen, high frame rate options and XAudio2 sound. The README says no level has been finished yet, and the port is an early release.",
+      "pt-br": "O launcher gera a versão para PC na máquina do usuário a partir da imagem de disco PAL do Xbox que ele fornece, com renderização em Direct3D 11, widescreen, opções de alta taxa de quadros e áudio por XAudio2. O README diz que nenhuma fase foi concluída ainda, e o port é uma versão inicial."
+    }
+  },
+  {
+    "slug": "sm3dl-switch",
+    "name": "sm3dl-switch",
+    "repo": "starboard-nx/sm3dl-switch",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "starboard-recomp",
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "deko3d",
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "super-mario-3d-land",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "The port is recompiled with starboard-recomp and targets Switch at 1080p docked or 720p handheld, with a deko3d renderer and an OpenGL fallback. The README states no completion status, and it supports the EU v0, JP v0 and NA v0.3.0 dumps that the user supplies.",
+      "pt-br": "O port é recompilado com o starboard-recomp e roda no Switch com resolução de 1080p no dock ou 720p no modo portátil, usando o renderizador deko3d e um fallback em OpenGL. O README não informa nenhum status de conclusão, e aceita as dumps EU v0, JP v0 e NA v0.3.0 fornecidas pelo próprio usuário."
+    }
+  },
+  {
+    "slug": "gt4-vr",
+    "name": "GT4 VR",
+    "repo": "SgtBilko76/gt4-vr",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2-web-recomp",
+    "platforms": [
+      "linux",
+      "windows",
+      "android"
+    ],
+    "graphics": [
+      "Direct3D 12",
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "gran-turismo-4",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Gran Turismo 4 (PS2) to C++ for x64 and ARM64, with a standalone VR mode for Meta Quest 3 and Pico 4 and a native Linux build. The README states no completion or playability status, and it does not mention the Steam Deck.",
+      "pt-br": "Recompilação estática de Gran Turismo 4 (PS2) para C++ em x64 e ARM64, com modo VR independente para Meta Quest 3 e Pico 4 e build nativo para Linux. O README não informa nenhum status de conclusão ou jogabilidade, e não menciona o Steam Deck."
+    }
+  },
+  {
+    "slug": "smg2-pc-recomp",
+    "name": "Galaxy Recomp",
+    "repo": "Lucas-blip-png/smg2-pc-recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "DKB Recomp",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "super-mario-galaxy-2-switch",
+        "tier": "ingame",
+        "source": "README: Playable into the first galaxy; a first test build, 0.1.0-rc1, is out as a pre-release."
+      }
+    ],
+    "notes": {
+      "en": "Recompiles the Switch release of Super Mario Galaxy 2 (update 1.3.1) and forwards the game's own Vulkan calls to the host driver. The README reports play through the prologue into Sky Station Galaxy, with no finished run yet.",
+      "pt-br": "Recompila a versão para Switch de Super Mario Galaxy 2 (atualização 1.3.1) e envia as chamadas Vulkan do próprio jogo para o driver do computador. O README relata jogo até o prólogo e o início de Sky Station Galaxy, sem uma partida concluída ainda."
+    }
+  },
+  {
+    "slug": "fs2-android",
+    "name": "FIFA Street 2 for Android",
+    "repo": "PrdnID/FS2-Android",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "XboxXBE-Recomp",
+    "platforms": [
+      "android"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "fifa-street-2",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Unofficial Android port of FIFA Street 2 (USA) for Xbox, statically recompiled with XboxXBE-Recomp, using Vulkan 1.1 and SDL3, and requiring the player's own ISO. The README tested several phones with 60 FPS badges but never states whether the game can be finished, so the tier is unrated.",
+      "pt-br": "Port Android não oficial de FIFA Street 2 (EUA) para Xbox, recompilado estaticamente com XboxXBE-Recomp, usando Vulkan 1.1 e SDL3, e exigindo a ISO do próprio jogador. O README testou vários celulares com selos de 60 FPS, mas nunca diz se o jogo pode ser zerado, então o status fica sem classificação."
+    }
+  },
+  {
+    "slug": "dantes-inferno-pc",
+    "name": "Dante's Inferno PC Port",
+    "repo": "otavix010/dantes-inferno-pc",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Direct3D 12"
+    ],
+    "games": [
+      {
+        "id": "dantes-inferno",
+        "tier": "ingame",
+        "source": "README: Jogo novo (Clássico), Acre em chamas, na engine 1.0.1: cutscene, combate e caminhada por 7,5 minutos a 60 fps estáveis em 2x (média 60,6; mínimo 55 por um segundo; GPU em 27%)."
+      }
+    ],
+    "notes": {
+      "en": "Static recompilation of Dante's Inferno with a ReXGlue-derived runtime (Otavix Engine 360) and Direct3D 12, with upscaling, FPS options and 120 fps support. The README reports gameplay tests but no finish line, and Linux and SteamOS are not supported.",
+      "pt-br": "Recompilação estática de Dante's Inferno com um runtime derivado do ReXGlue (Otavix Engine 360) e Direct3D 12, com ampliação, opções de fps e suporte a 120 fps. O README relata testes de gameplay sem indicar que o jogo pode ser zerado, e Linux e SteamOS não são suportados."
     }
   }
 ]

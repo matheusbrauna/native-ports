@@ -546,5 +546,17 @@
   {
     "repo": "ibuhs/Horizon2iOS",
     "reason": "Triage accepted it, but: new status quote has no status signal for Forza Horizon 2: \"The open world drives at the game's 30 FPS cap on an iPhone Duo.\""
+  },
+  {
+    "repo": "Dittobyte/Crest",
+    "reason": "Triage accepted it, but: Console \"switch2\" is not in the catalog yet (Fire Emblem: Fortune's Weave)"
+  },
+  {
+    "repo": "wellingtonraam/PicaPauRecomp",
+    "reason": "Triage accepted it, but: Console \"megadrive\" is not in the catalog yet (Férias Frustradas do Pica-Pau)"
+  },
+  {
+    "repo": "ReXecProject/divax-native",
+    "reason": "Triage accepted it, but: Console \"psvita\" is not in the catalog yet (Hatsune Miku: Project DIVA X)"
   }
 ]

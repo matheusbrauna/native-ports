@@ -3024,13 +3024,13 @@
     "games": [
       {
         "id": "monster-hunter-freedom-unite",
-        "tier": "playable",
-        "source": "README: On the Freedom games, single player can be played from start to finish."
+        "tier": "ingame",
+        "source": "README: Monster Hunter Freedom Unite | Europe (ULES01213, v1.01), North America (ULUS10391, v1.01) | Playable"
       }
     ],
     "notes": {
-      "en": "Static recompilation ports of PSP Monster Hunter games and 3DS previews to Windows, Linux, Steam Deck, and Android, with single-player playable from start to finish on Freedom titles.",
-      "pt-br": "Ports por recompilação estática de jogos Monster Hunter do PSP e prévias de 3DS para Windows, Linux, Steam Deck e Android, com modo um jogador jogável do início ao fim nos títulos Freedom."
+      "en": "The README now gives only a bare \"Playable\" status for Freedom Unite and no longer states that the game can be finished from start to finish, so the entry is downgraded to ingame. The project describes itself as early software with rough edges.",
+      "pt-br": "O README agora traz apenas o status \"Playable\" para Freedom Unite e não afirma mais que o jogo pode ser concluído do início ao fim, então a entrada foi rebaixada para ingame. O projeto se descreve como software inicial, com arestas a aparar."
     }
   },
   {
@@ -5358,12 +5358,12 @@
       {
         "id": "tekken-6",
         "tier": "wip",
-        "source": "README: The game is not playable and the title screen and menus have not been reached."
+        "source": "README: The tested Android package has not reached this Windows checkpoint."
       }
     ],
     "notes": {
-      "en": "Azazel6 is an experimental native Android port of Tekken 6 for PSP using PSPRecomp static recompilation; a hybrid debug APK executes limited code under ARM64 emulation, but remains far from playable.",
-      "pt-br": "Azazel6 é um port nativo experimental para Android de Tekken 6 para PSP usando recompilação estática via PSPRecomp; um APK híbrido de debug executa código limitado sob emulação ARM64, mas ainda está longe de ser jogável."
+      "en": "The README now describes a signed Android ARM64 debug APK with a 75.9-second guest-time run that still stops before title boot. A Windows hybrid run reached an Alisa versus Panda match, but Android menus and gameplay remain unverified.",
+      "pt-br": "O README agora descreve um APK Android ARM64 de debug assinado, com uma execução de 75,9 segundos de tempo de convidado que ainda para antes do boot da tela-título. Uma execução híbrida no Windows chegou a uma partida Alisa contra Panda, mas menus e jogabilidade no Android continuam não verificados."
     }
   },
   {
@@ -15797,12 +15797,12 @@
       {
         "id": "tatsunoko-vs-capcom-ultimate-all-stars",
         "tier": "ingame",
-        "source": "README: Versión 0.4.3: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback."
+        "source": "README: Versión 0.5.1: el juego completo es jugable (arcade, versus, entrenamiento, supervivencia, galería, vídeos, guardado) y online con rollback."
       }
     ],
     "notes": {
-      "en": "Version 0.4.3 is now reported as completable end to end, with arcade, versus, training, survival, gallery, videos and saves, and it adds online play with GGPO-style rollback netcode. The port still runs natively on Windows and needs the user's own PAL (STKP08) disc.",
-      "pt-br": "A versão 0.4.3 agora é descrita como zerável do início ao fim, com arcade, versus, treino, sobrevivência, galeria, vídeos e save, e acrescenta jogo online com netcode de rollback estilo GGPO. O port continua rodando nativamente no Windows e exige um disco PAL (STKP08) próprio do usuário."
+      "en": "Version 0.5.1 is now described as having the full game playable, with arcade, versus, training, survival, gallery, videos, saves and online rollback. The port still runs natively on Windows and needs the user's own PAL (STKP08) disc, and the license moved to PolyForm Noncommercial from 0.5.0.",
+      "pt-br": "A versão 0.5.1 agora é descrita como tendo o jogo completo jogável, com arcade, versus, treino, sobrevivência, galeria, vídeos, save e online com rollback. O port continua rodando nativamente no Windows e exige um disco PAL (STKP08) próprio do usuário, e a licença passou para PolyForm Noncommercial a partir da 0.5.0."
     }
   },
   {
@@ -17028,7 +17028,7 @@
       {
         "id": "armored-core-v-ps3",
         "tier": "ingame",
-        "source": "README: Current release: v0.3.8-beta — Campaign, Order Missions, World Bosses, Workshop/Paint/Emblem, FMVs, 60 FPS (Offline), Ultrawide, OveredV ↔ RPCS3 crossplay, and World Mode are playable.",
+        "source": "README: Current release: v0.4.0-beta — Campaign, Order Missions, World Bosses, Workshop/Paint/Emblem, FMVs, 60 FPS, Ultrawide, OveredV ↔ RPCS3 crossplay, and World Mode are playable.",
         "steamDeck": {
           "state": "pending",
           "quote": "Developed and tested primarily on CachyOS and SteamOS (Steam Deck).",
@@ -17041,8 +17041,8 @@
       }
     ],
     "notes": {
-      "en": "A clean-room static recompilation of the US PS3 release (BLUS30516 v01.03) for Linux and Windows, requiring the user's own dump and firmware. The README calls the campaign and several modes playable but states no finish line, and it names Vulkan on Linux and DirectX 12 on Windows.",
-      "pt-br": "Uma recompilação estática limpa da versão americana do PS3 (BLUS30516 v01.03) para Linux e Windows, que exige o dump próprio do jogo e o firmware. O README diz que a campanha e vários modos são jogáveis, mas não informa um fim de jogo, e cita Vulkan no Linux e DirectX 12 no Windows."
+      "en": "The current release is now v0.4.0-beta, but the README still names the campaign and several modes as playable with no finish line, so the entry stays at ingame. Vulkan on Linux and DirectX 12 on Windows are unchanged.",
+      "pt-br": "A versão atual agora é a v0.4.0-beta, mas o README continua citando a campanha e vários modos como jogáveis sem informar um fim de jogo, por isso a entrada segue em ingame. Vulkan no Linux e DirectX 12 no Windows continuam iguais."
     }
   },
   {
@@ -17321,6 +17321,335 @@
     "notes": {
       "en": "The port recompiles the NTSC-U PS2 executable (SLUS-20499) to C++ on BozoEngine and needs the player's own disc, with no game files distributed. The README's screenshots show the game finished by a bot, but the README gives no explicit status line, and the Steam Deck instructions call for a distrobox build.",
       "pt-br": "O port recompila o executável PS2 NTSC-U (SLUS-20499) para C++ no BozoEngine e exige o disco original do próprio jogador, sem distribuir arquivos do jogo. As capturas mostram o jogo zerado por um bot, mas o README não traz uma linha de status explícita, e as instruções para o Steam Deck pedem um build em container distrobox."
+    }
+  },
+  {
+    "slug": "infamous-2-port",
+    "name": "Infamous 2 Port: Static Recompilation & Vulkan Windows Desktop Client",
+    "repo": "sifdinnafaa15-lang/infamous-2-port",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "infamous-2",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "The README claims static recompilation of a user-supplied PS3 copy with Vulkan rendering, DLSS/FSR upscaling and remappable mouse/controller input, but it names no recompiler toolchain and gives no progress status. The requirements list only Windows 10/11, the download points to an external site, and the page carries cryptocurrency donation addresses, so the install source needs checking.",
+      "pt-br": "O README afirma uma recompilação estática de uma cópia de PS3 fornecida pelo usuário, com renderização em Vulkan, upscaling DLSS/FSR e controles de mouse e controle remapeáveis, mas não cita nenhuma cadeia de ferramentas de recompilação nem informa o estado de progresso. Os requisitos citam apenas Windows 10/11, o download aponta para um site externo e a página traz endereços de doação em criptomoedas, então a origem da instalação precisa ser verificada."
+    }
+  },
+  {
+    "slug": "jsrf-encore-nx",
+    "name": "JSRF Encore",
+    "repo": "Eladerino/jsrf-encore-nx",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "switch"
+    ],
+    "graphics": [
+      "Deko3D"
+    ],
+    "games": [
+      {
+        "id": "jet-set-radio-future",
+        "tier": "ingame",
+        "source": "README: It boots and plays on real hardware: logos, title, saving and loading, character select and gameplay all work."
+      }
+    ],
+    "notes": {
+      "en": "A Switch port built on JSRF Unleashed, with custom soundtrack support and camera options, and it runs on Deko3D. The README says nobody has finished the game yet, so later areas are untested.",
+      "pt-br": "Um port para Switch baseado no JSRF Unleashed, com suporte a trilha sonora personalizada e opções de câmera, rodando com Deko3D. O README diz que ninguém ainda terminou o jogo, então as fases finais não foram testadas."
+    }
+  },
+  {
+    "slug": "ace-combat-04-pc-port",
+    "name": "Ace Combat 04: Shattered Skies",
+    "repo": "PresidentRaptor/Ace-Combat-04-PC-Port",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2recomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "ace-combat-04-shattered-skies",
+        "tier": "ingame",
+        "source": "README: Mission 01 completed in live play."
+      }
+    ],
+    "notes": {
+      "en": "Beta Windows port of the US PS2 release, built from the recompiled executable with a Vulkan GS renderer and HD texture packs. The README says the campaign is not fully validated, and only Mission 01 has been completed in live play.",
+      "pt-br": "Port beta para Windows da versão americana do PS2, gerado a partir do executável recompilado, com renderizador Vulkan GS e pacotes de texturas HD. O README diz que a campanha não está totalmente validada, e só a Missão 01 foi concluída em jogo real."
+    }
+  },
+  {
+    "slug": "fastfusion-recomp",
+    "name": "FAST Fusion Recomp",
+    "repo": "hcc35980-ai/FASTFusion-Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "windows",
+      "android",
+      "linux",
+      "steamdeck",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan",
+      "AMD FSR 4",
+      "FSR 3.1"
+    ],
+    "games": [
+      {
+        "id": "fast-fusion",
+        "tier": "unrated",
+        "source": null,
+        "steamDeck": {
+          "state": "pending",
+          "quote": "Steam Deck | Experimental Linux profile. Hardware testing pending.",
+          "recordedAt": "2026-12-16",
+          "version": null,
+          "performance": null,
+          "limitations": "Hardware testing pending.",
+          "stale": false
+        }
+      }
+    ],
+    "notes": {
+      "en": "Windows, Android ARM64 and experimental Linux builds of FAST Fusion 1.4, which the launcher builds locally from the user's own copy. The README names Vulkan 1.3, FSR 4/3.1 and ultrawide output, and states that online play is unavailable and Steam Deck hardware testing is pending.",
+      "pt-br": "Builds para Windows, Android ARM64 e Linux experimental do FAST Fusion 1.4, que o launcher monta localmente a partir da cópia do próprio usuário. O README cita Vulkan 1.3, FSR 4/3.1 e saída ultrawide, e informa que o online não está disponível e que os testes em hardware do Steam Deck ainda estão pendentes."
+    }
+  },
+  {
+    "slug": "mmxcmrecomp",
+    "name": "Mega Man X: Command Mission",
+    "repo": "desmou/MMXCMRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "mega-man-x-command-mission",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "A Windows x64 preview that builds the game from a European GameCube disc, with an OpenGL 4.1 requirement, widescreen (Ultrawide), frame interpolation, HDR output and texture packs. The README does not state a completion status, and it lists a full campaign playthrough as still untested.",
+      "pt-br": "Uma prévia para Windows x64 que monta o jogo a partir de um disco europeu de GameCube, com exigência de OpenGL 4.1, widescreen (Ultrawide), interpolação de quadros, saída HDR e packs de texturas. O README não declara um estado de conclusão e lista a campanha completa como ainda não testada."
+    }
+  },
+  {
+    "slug": "exonerated",
+    "name": "Exonerated",
+    "repo": "AsukaNeo/Exonerated",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "xboxrecomp",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan",
+      "Direct3D 11"
+    ],
+    "games": [
+      {
+        "id": "deathrow",
+        "tier": "ingame",
+        "source": "README: Full matches play from start to finish and Conquest works.",
+        "steamDeck": {
+          "state": "pending",
+          "quote": "Linux and Steam Deck through Proton or Wine are untested.",
+          "recordedAt": "2026-12-16",
+          "version": null,
+          "performance": null,
+          "limitations": "Linux and Steam Deck through Proton or Wine are untested.",
+          "stale": false
+        }
+      }
+    ],
+    "notes": {
+      "en": "A Windows recompilation of the North American Deathrow (version 3) for the original Xbox, built on xboxrecomp, with Vulkan or Direct3D 11 renderers and a requirement for the player's own game copy. The README says full matches and Conquest work, but it does not say the whole game can be finished, so the tier is ingame.",
+      "pt-br": "Uma recompilação para Windows da versão norte-americana de Deathrow (versão 3) do Xbox original, feita com xboxrecomp, com renderizadores Vulkan ou Direct3D 11 e exigência de uma cópia própria do jogo. O README diz que partidas completas e Conquest funcionam, mas não diz que o jogo inteiro pode ser zerado, por isso o estado é ingame."
+    }
+  },
+  {
+    "slug": "iron-man-recomp",
+    "name": "Iron Man",
+    "repo": "NitroGear504-1/Iron-Man-Recomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Direct3D 12"
+    ],
+    "games": [
+      {
+        "id": "iron-man",
+        "tier": "wip",
+        "source": "README: The project is a work in progress, aiming to develop a maintainable native rendering and input stack, improve gameplay compatibility, and reduce performance overhead on modest hardware."
+      }
+    ],
+    "notes": {
+      "en": "An unofficial static recompilation of the 2008 Xbox 360 Iron Man for Windows, built on a customized ReXGlue SDK with a custom D3D12 renderer and native keyboard and mouse input. The README calls it an early alpha, with campaign compatibility not fully validated.",
+      "pt-br": "Uma recompilação estática não oficial do Iron Man de 2008 para Xbox 360, voltada ao Windows, construída sobre um SDK ReXGlue customizado, com renderizador D3D12 próprio e entrada nativa de teclado e mouse. O README descreve o projeto como um alfa inicial, com a compatibilidade da campanha ainda não totalmente validada."
+    }
+  },
+  {
+    "slug": "openoutbreak",
+    "name": "OpenOutbreak",
+    "repo": "HAB3X/OpenOutbreak",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": null,
+    "platforms": [
+      "linux",
+      "macos",
+      "windows",
+      "arm"
+    ],
+    "graphics": [
+      "Metal",
+      "OpenGL"
+    ],
+    "games": [
+      {
+        "id": "biohazard-outbreak-file-1",
+        "tier": "unrated",
+        "source": null
+      },
+      {
+        "id": "biohazard-outbreak-file-2",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Recompiles both Japanese PS2 releases of Resident Evil Outbreak into native PC code, with an English patch and online play through obsrv.org. The README calls this a 0.3.0 test build, and only the Apple-silicon Mac build was actually played.",
+      "pt-br": "Recompila as duas versões japonesas do PS2 de Resident Evil Outbreak para código nativo de PC, com patch em inglês e jogo online pelo obsrv.org. O README chama isso de build de teste 0.3.0, e só a versão para Mac Apple silicon foi de fato jogada."
+    }
+  },
+  {
+    "slug": "rhythmheavenfever-qilinrecomp",
+    "name": "Beat the Beat: Rhythm Paradise",
+    "repo": "Qilin1066/RhythmHeavenFever--QilinRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "qilin",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos",
+      "ios",
+      "android",
+      "arm"
+    ],
+    "graphics": [
+      "Vulkan",
+      "MoltenVK"
+    ],
+    "games": [
+      {
+        "id": "beat-the-beat-rhythm-paradise",
+        "tier": "ingame",
+        "source": "README: Finished: it plays with sound, saves, the keyboard or a gamepad, and a settings menu; small improvements may still come."
+      }
+    ],
+    "notes": {
+      "en": "A Wii recompilation of the PAL release with a Vulkan 1.3 renderer, up to 8x internal resolution, texture packs and low-latency sound; the game must be supplied by the user. It also builds for iPad/iPhone via a Mac, and Android is experimental and untested on a device.",
+      "pt-br": "Uma recompilação do Wii da versão PAL com renderizador Vulkan 1.3, resolução interna de até 8x, pacotes de texturas e som de baixa latência; o usuário precisa fornecer o jogo. Também gera build para iPad/iPhone por meio de um Mac, e o Android é experimental e ainda não foi testado em aparelho."
+    }
+  },
+  {
+    "slug": "tbrbrecomp",
+    "name": "TBRBRecomp",
+    "repo": "ElGuslml/TBRBRecomp",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ReXGlue",
+    "platforms": [
+      "windows"
+    ],
+    "graphics": [
+      "Vulkan"
+    ],
+    "games": [
+      {
+        "id": "the-beatles-rock-band",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "A static recompilation of The Beatles: Rock Band (Xbox 360, 2009) for Windows, drawn with Vulkan, with ultrawide support, high frame-rate options, and guitar, drum and microphone support. The README states no finish-line status, and the user must supply their own disc ISO.",
+      "pt-br": "Uma recompilação estática de The Beatles: Rock Band (Xbox 360, 2009) para Windows, renderizada com Vulkan, com suporte a tela ultrawide, opções de alta taxa de quadros e suporte a guitarra, bateria e microfone. O README não declara nenhum status de conclusão do jogo, e o usuário precisa fornecer a própria imagem ISO do disco."
+    }
+  },
+  {
+    "slug": "cat-in-the-hat-mac-port",
+    "name": "The Cat in the Hat Mac Port",
+    "repo": "pushbackgames/cat-in-the-hat-mac-port",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "Recompose",
+    "platforms": [
+      "macos"
+    ],
+    "graphics": [
+      "Metal",
+      "Vulkan",
+      "MoltenVK"
+    ],
+    "games": [
+      {
+        "id": "the-cat-in-the-hat",
+        "tier": "unrated",
+        "source": null
+      }
+    ],
+    "notes": {
+      "en": "Native Apple Silicon Mac port of the 2003 original Xbox game, built from the user's own disc, with widescreen, up to 4x resolution, optional HD textures and Metal rendering through MoltenVK. The README calls it an early test build but does not state a playable tier.",
+      "pt-br": "Port nativo para Mac Apple Silicon do jogo original de Xbox de 2003, gerado a partir do disco próprio do usuário, com widescreen, até 4x de resolução, texturas HD opcionais e renderização em Metal via MoltenVK. O README chama de build de teste inicial, mas não declara um nível de jogabilidade."
     }
   }
 ]

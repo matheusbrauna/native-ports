@@ -3286,5 +3286,47 @@
     "title": "Breath of Fire: Dragon Quarter",
     "console": "ps2",
     "titleIds": []
+  },
+  {
+    "id": "ace-combat-04-shattered-skies",
+    "title": "Ace Combat 04: Shattered Skies",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "fast-fusion",
+    "title": "FAST Fusion",
+    "console": "switch",
+    "titleIds": []
+  },
+  {
+    "id": "deathrow",
+    "title": "Deathrow",
+    "console": "xbox",
+    "titleIds": []
+  },
+  {
+    "id": "iron-man",
+    "title": "Iron Man",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "beat-the-beat-rhythm-paradise",
+    "title": "Beat the Beat: Rhythm Paradise",
+    "console": "wii",
+    "titleIds": []
+  },
+  {
+    "id": "the-beatles-rock-band",
+    "title": "The Beatles: Rock Band",
+    "console": "xbox360",
+    "titleIds": []
+  },
+  {
+    "id": "the-cat-in-the-hat",
+    "title": "The Cat in the Hat",
+    "console": "xbox",
+    "titleIds": []
   }
 ]

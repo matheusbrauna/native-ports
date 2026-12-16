@@ -1206,5 +1206,33 @@
   {
     "repo": "anthoo582/golden-eye-007-ps2",
     "reason": "Triage: This is a source port built from a decompilation (decomp) with a hand-written PS2 compatibility layer, not a static recompilation or native-execution port, and its only target is PS2 rather than Nintendo Switch."
+  },
+  {
+    "repo": "Producdevity/gekko-recomp",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "abhishekraj038252-byte/recompstore-ps5-homebrew-store",
+    "reason": "Triage: This repository is a Windows desktop client for a PS5 homebrew store, not a native port of a console game."
+  },
+  {
+    "repo": "steelseniormomentum/kingdom-guard",
+    "reason": "Triage: The README describes a Windows 10/11 utility application for tuning and optimizing a game, not a native port of a console game built by static recompilation or native runtime execution."
+  },
+  {
+    "repo": "RetroWave64/re3-recomp",
+    "reason": "Triage: The source is the 1999 Windows PC release of Resident Evil 3, not a console game, and the port targets Android rather than Nintendo Switch."
+  },
+  {
+    "repo": "Joshspeakman/gta-classics-mac",
+    "reason": "Triage: The three games are Windows PC originals (Steam PC releases, recompiled from their Windows executables) and the port targets macOS, so it falls under the out-of-scope Windows PC games."
+  },
+  {
+    "repo": "Saamz09/PES5Vita",
+    "reason": "Triage: The port targets only the PS Vita, and its source game is a Windows PC title (PES 5 for PC), so it falls outside the catalog's scope."
+  },
+  {
+    "repo": "GaetanVigner/Any360",
+    "reason": "Triage: Any360 is a toolkit and system layer for building Xbox 360 ports, and the README points to separate per-game repositories rather than shipping a playable port itself."
   }
 ]

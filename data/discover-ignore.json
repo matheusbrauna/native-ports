@@ -1266,5 +1266,13 @@
   {
     "repo": "plaught-armor/ps-recomp",
     "reason": "Triage: This is a general-purpose PS1/PS2 static recompiler and runtime (a tool), not a port of a specific game, and its targets are Linux and the browser rather than Nintendo Switch."
+  },
+  {
+    "repo": "heaven-hm/awesome-project-igi",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "gamingnews5/awesome-decomp-games",
+    "reason": "Likely a tool, list or emulator (matched its description)"
   }
 ]

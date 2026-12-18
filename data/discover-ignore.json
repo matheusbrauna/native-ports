@@ -1274,5 +1274,9 @@
   {
     "repo": "gamingnews5/awesome-decomp-games",
     "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "GaetanVigner/TheSimpsonsGameRewrite",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
   }
 ]

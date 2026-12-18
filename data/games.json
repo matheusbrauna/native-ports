@@ -3376,5 +3376,59 @@
     "title": "FIFA Street 2",
     "console": "xbox",
     "titleIds": []
+  },
+  {
+    "id": "r-racing-evolution",
+    "title": "R: Racing Evolution",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "sega-rally-2006",
+    "title": "Sega Rally 2006",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "toca-race-driver-2",
+    "title": "TOCA Race Driver 2",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "toca-race-driver-3",
+    "title": "TOCA Race Driver 3",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "tokyo-xtreme-racer-3",
+    "title": "Tokyo Xtreme Racer 3",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "tokyo-xtreme-racer-drift",
+    "title": "Tokyo Xtreme Racer Drift",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "tokyo-xtreme-racer-drift-2",
+    "title": "Tokyo Xtreme Racer Drift 2",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "tokyo-xtreme-racer-zero",
+    "title": "Tokyo Xtreme Racer Zero",
+    "console": "ps2",
+    "titleIds": []
+  },
+  {
+    "id": "wrc-rally-evolved",
+    "title": "WRC: Rally Evolved",
+    "console": "ps2",
+    "titleIds": []
   }
 ]

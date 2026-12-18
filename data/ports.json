@@ -17990,5 +17990,239 @@
       "en": "Static recompilation of Dante's Inferno with a ReXGlue-derived runtime (Otavix Engine 360) and Direct3D 12, with upscaling, FPS options and 120 fps support. The README reports gameplay tests but no finish line, and Linux and SteamOS are not supported.",
       "pt-br": "Recompilação estática de Dante's Inferno com um runtime derivado do ReXGlue (Otavix Engine 360) e Direct3D 12, com ampliação, opções de fps e suporte a 120 fps. O README relata testes de gameplay sem indicar que o jogo pode ser zerado, e Linux e SteamOS não são suportados."
     }
+  },
+  {
+    "slug": "r-racing-evolution-recomp",
+    "name": "R: Racing Evolution Recomp",
+    "repo": "PipeKnight/r-racing-evolution",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2-native-recomp",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "r-racing-evolution",
+        "tier": "ingame",
+        "source": "README: Windows checks on SLUS-20721 covered the starts at Twin Ring Motegi, Green Field and Circuit de Monaco."
+      }
+    ],
+    "notes": {
+      "en": "AI-assisted PS2 project. Windows Easy Setup builds a runner from the player's own disc image. Linux and macOS packages are available.",
+      "pt-br": "Projeto de PS2 com auxílio de IA. O Easy Setup para Windows compila o jogo a partir da imagem de disco do jogador. Há pacotes para Linux e macOS."
+    }
+  },
+  {
+    "slug": "sega-rally-2006-recomp",
+    "name": "Sega Rally 2006 Recomp",
+    "repo": "PipeKnight/sega-rally-2006",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2-native-recomp",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "sega-rally-2006",
+        "tier": "ingame",
+        "source": "README: I compared a race camera at 21:9 with the same scene at 4:3 on Windows."
+      }
+    ],
+    "notes": {
+      "en": "AI-assisted PS2 project. Windows Easy Setup builds a runner from the player's own disc image. Linux and macOS packages are available.",
+      "pt-br": "Projeto de PS2 com auxílio de IA. O Easy Setup para Windows compila o jogo a partir da imagem de disco do jogador. Há pacotes para Linux e macOS."
+    }
+  },
+  {
+    "slug": "toca-race-driver-2-recomp",
+    "name": "TOCA Race Driver 2 Recomp",
+    "repo": "PipeKnight/toca-race-driver-2",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2-native-recomp",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "toca-race-driver-2",
+        "tier": "ingame",
+        "source": "README: It completed the opening Hockenheimring event and both laps of the Road America career round on Direct3D 12 with recorded pad input."
+      }
+    ],
+    "notes": {
+      "en": "AI-assisted PS2 project. Windows Easy Setup builds a runner from the player's own disc image. Linux and macOS packages are available.",
+      "pt-br": "Projeto de PS2 com auxílio de IA. O Easy Setup para Windows compila o jogo a partir da imagem de disco do jogador. Há pacotes para Linux e macOS."
+    }
+  },
+  {
+    "slug": "toca-race-driver-3-recomp",
+    "name": "TOCA Race Driver 3 Recomp",
+    "repo": "PipeKnight/toca-race-driver-3",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2-native-recomp",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "toca-race-driver-3",
+        "tier": "ingame",
+        "source": "README: The Windows 11 build has reached races, saved championship results, and restored progress after restarting."
+      }
+    ],
+    "notes": {
+      "en": "AI-assisted PS2 project. Windows Easy Setup builds a runner from the player's own disc image. Linux and macOS packages are available.",
+      "pt-br": "Projeto de PS2 com auxílio de IA. O Easy Setup para Windows compila o jogo a partir da imagem de disco do jogador. Há pacotes para Linux e macOS."
+    }
+  },
+  {
+    "slug": "tokyo-xtreme-racer-3-recomp",
+    "name": "Tokyo Xtreme Racer 3 Recomp",
+    "repo": "PipeKnight/tokyo-xtreme-racer-3",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2-native-recomp",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "tokyo-xtreme-racer-3",
+        "tier": "ingame",
+        "source": "README: A separate upgrade test restored day 2, one loss and 20,320 CP on C1 from a copy of an earlier test card."
+      }
+    ],
+    "notes": {
+      "en": "AI-assisted PS2 project. Windows Easy Setup builds a runner from the player's own disc image. Linux and macOS packages are available.",
+      "pt-br": "Projeto de PS2 com auxílio de IA. O Easy Setup para Windows compila o jogo a partir da imagem de disco do jogador. Há pacotes para Linux e macOS."
+    }
+  },
+  {
+    "slug": "tokyo-xtreme-racer-drift-recomp",
+    "name": "Tokyo Xtreme Racer Drift Recomp",
+    "repo": "PipeKnight/tokyo-xtreme-racer-drift",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2-native-recomp",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "tokyo-xtreme-racer-drift",
+        "tier": "ingame",
+        "source": "README: A separate upgrade test restored the 00:23.366 Category Challenge replay at Hakone from a copy of an earlier test card."
+      }
+    ],
+    "notes": {
+      "en": "AI-assisted PS2 project. Windows Easy Setup builds a runner from the player's own disc image. Linux and macOS packages are available.",
+      "pt-br": "Projeto de PS2 com auxílio de IA. O Easy Setup para Windows compila o jogo a partir da imagem de disco do jogador. Há pacotes para Linux e macOS."
+    }
+  },
+  {
+    "slug": "tokyo-xtreme-racer-drift-2-recomp",
+    "name": "Tokyo Xtreme Racer Drift 2 Recomp",
+    "repo": "PipeKnight/tokyo-xtreme-racer-drift-2",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2-native-recomp",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "tokyo-xtreme-racer-drift-2",
+        "tier": "ingame",
+        "source": "README: A separate upgrade test restored both the Hakone Downhill ranking and replay at 07:44.808 from a copy of an earlier test card."
+      }
+    ],
+    "notes": {
+      "en": "AI-assisted PS2 project. Windows Easy Setup builds a runner from the player's own disc image. Linux and macOS packages are available.",
+      "pt-br": "Projeto de PS2 com auxílio de IA. O Easy Setup para Windows compila o jogo a partir da imagem de disco do jogador. Há pacotes para Linux e macOS."
+    }
+  },
+  {
+    "slug": "tokyo-xtreme-racer-zero-recomp",
+    "name": "Tokyo Xtreme Racer Zero Recomp",
+    "repo": "PipeKnight/tokyo-xtreme-racer-zero",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2-native-recomp",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "tokyo-xtreme-racer-zero",
+        "tier": "ingame",
+        "source": "README: A separate C1 drive reached the Tanimachi and Ichino Bridge junctions."
+      }
+    ],
+    "notes": {
+      "en": "AI-assisted PS2 project. Windows Easy Setup builds a runner from the player's own disc image. Linux and macOS packages are available.",
+      "pt-br": "Projeto de PS2 com auxílio de IA. O Easy Setup para Windows compila o jogo a partir da imagem de disco do jogador. Há pacotes para Linux e macOS."
+    }
+  },
+  {
+    "slug": "wrc-rally-evolved-recomp",
+    "name": "WRC: Rally Evolved Recomp",
+    "repo": "PipeKnight/wrc-rally-evolved",
+    "upstream": null,
+    "kind": "port",
+    "technique": "recomp",
+    "toolchain": "ps2-native-recomp",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "graphics": [],
+    "games": [
+      {
+        "id": "wrc-rally-evolved",
+        "tier": "ingame",
+        "source": "README: Both tested European revisions finished Monte Carlo SS1 on Windows 11."
+      }
+    ],
+    "notes": {
+      "en": "AI-assisted PS2 project. Windows Easy Setup builds a runner from the player's own disc image. Linux and macOS packages are available.",
+      "pt-br": "Projeto de PS2 com auxílio de IA. O Easy Setup para Windows compila o jogo a partir da imagem de disco do jogador. Há pacotes para Linux e macOS."
+    }
   }
 ]

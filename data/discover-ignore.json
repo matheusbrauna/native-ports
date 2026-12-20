@@ -1282,5 +1282,17 @@
   {
     "repo": "anthonyhfm/psprism",
     "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "dariusaTUFFjr/openwse2",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "Anant-Siwach/wintomac",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "Kavsta/NativeU",
+    "reason": "Likely a tool, list or emulator (matched its description)"
   }
 ]

@@ -1294,5 +1294,17 @@
   {
     "repo": "Kavsta/NativeU",
     "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "OpenPhantom/OpenPhantom",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "MannyMor112/arm64-game-port",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "GaetanVigner/CoDBoRewrite",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
   }
 ]

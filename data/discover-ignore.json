@@ -1306,5 +1306,9 @@
   {
     "repo": "GaetanVigner/CoDBoRewrite",
     "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "starboard-nx/starboard-recomp",
+    "reason": "Likely a tool, list or emulator (matched its description)"
   }
 ]

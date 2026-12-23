@@ -1310,5 +1310,9 @@
   {
     "repo": "starboard-nx/starboard-recomp",
     "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "GaetanVigner/TDURewrite",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
   }
 ]

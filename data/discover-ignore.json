@@ -1314,5 +1314,17 @@
   {
     "repo": "GaetanVigner/TDURewrite",
     "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "rages4calm/BreathOfFireSNESRecomp",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "iCosiSenpai/Deluxe8",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "GaetanVigner/SplitSecondRewrite",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
   }
 ]

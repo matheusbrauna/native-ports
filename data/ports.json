@@ -12114,7 +12114,7 @@
           "version": "v0.2.7 beta",
           "performance": null,
           "limitations": null,
-          "stale": false
+          "stale": true
         }
       }
     ],
@@ -17496,7 +17496,7 @@
           "version": null,
           "performance": null,
           "limitations": "Linux and Steam Deck through Proton or Wine are untested.",
-          "stale": false
+          "stale": true
         }
       }
     ],

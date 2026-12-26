@@ -1274,5 +1274,65 @@
   {
     "repo": "gamingnews5/awesome-decomp-games",
     "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "GaetanVigner/TheSimpsonsGameRewrite",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "anthonyhfm/psprism",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "dariusaTUFFjr/openwse2",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "Anant-Siwach/wintomac",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "Kavsta/NativeU",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "OpenPhantom/OpenPhantom",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "MannyMor112/arm64-game-port",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "GaetanVigner/CoDBoRewrite",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "starboard-nx/starboard-recomp",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "GaetanVigner/TDURewrite",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "rages4calm/BreathOfFireSNESRecomp",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "iCosiSenpai/Deluxe8",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "GaetanVigner/SplitSecondRewrite",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "JukeNews/Castlevania-GoS-Android",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "ChrisPachulski/recask",
+    "reason": "Likely a tool, list or emulator (matched its description)"
   }
 ]

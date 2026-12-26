@@ -1326,5 +1326,13 @@
   {
     "repo": "GaetanVigner/SplitSecondRewrite",
     "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "JukeNews/Castlevania-GoS-Android",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "ChrisPachulski/recask",
+    "reason": "Likely a tool, list or emulator (matched its description)"
   }
 ]

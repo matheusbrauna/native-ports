@@ -1334,5 +1334,13 @@
   {
     "repo": "ChrisPachulski/recask",
     "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "LinkFarore/Fusion3DS",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "ChunMargin/aeroee-android",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
   }
 ]

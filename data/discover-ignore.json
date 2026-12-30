@@ -1342,5 +1342,9 @@
   {
     "repo": "ChunMargin/aeroee-android",
     "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "Native-Game-S/Snap",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
   }
 ]

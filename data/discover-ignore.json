@@ -1346,5 +1346,13 @@
   {
     "repo": "Native-Game-S/Snap",
     "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "GeneralAtrox/PortPipeline",
+    "reason": "Likely a tool, list or emulator (matched its description)"
+  },
+  {
+    "repo": "GaetanVigner/BurnoutParadiseRewrite",
+    "reason": "Likely a reimplementation or rewrite (matched its description)"
   }
 ]

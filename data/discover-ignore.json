@@ -1354,5 +1354,9 @@
   {
     "repo": "GaetanVigner/BurnoutParadiseRewrite",
     "reason": "Likely a reimplementation or rewrite (matched its description)"
+  },
+  {
+    "repo": "giogosgame8/AnyPSP",
+    "reason": "Likely a tool, list or emulator (matched its description)"
   }
 ]
